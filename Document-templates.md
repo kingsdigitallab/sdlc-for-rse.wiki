@@ -9,3 +9,5 @@ The following documents should be used to record the various stages of the SDLC 
 [L3 Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L3-Project-Review-Record)
 
 [K3 Evolving Solution](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K3-Evolving-Solution)
+
+[P3 Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K3-Evolving-Solution)
