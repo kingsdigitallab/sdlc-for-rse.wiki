@@ -10,7 +10,7 @@
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates
 [guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance
 
-[a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A3-Terms-of-Reference
+[a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/a3_reference
 [f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates/f3_feasibility
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance/a2_reference
