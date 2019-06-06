@@ -6,11 +6,11 @@ Terms of Reference  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp
 
 |  |  |
 --- | --- 
-| **Author**      | --- | 
-| **Date**      | --- | 
-| **Contact(s)** | --- | 
-| **Participants** | --- | 
-| **Funding (W Dates)** | --- | 
+| **Author**      | ---------- | 
+| **Date**      | ---------- | 
+| **Contact(s)** | ---------- | 
+| **Participants** | ---------- | 
+| **Funding (W Dates)** | ---------- | 
 
 <br>
 
