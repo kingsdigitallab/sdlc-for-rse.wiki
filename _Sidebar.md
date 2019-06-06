@@ -14,4 +14,4 @@
 [f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F3-Feasibility
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2-Terms-of-Reference-Guidelines
-[b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance/b2_feasibility
+[b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2-Feasibility-guidance
