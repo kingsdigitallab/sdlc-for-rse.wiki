@@ -7,11 +7,11 @@
     * [B2 Feasibility guidance][b2_feasibility]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
-[templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates
-[guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance
+[templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
+[guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-guidance
 
-[a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/a3_reference
-[f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates/f3_feasibility
+[a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A3-Terms-of-Reference
+[f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F3-Feasibility
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance/a2_reference
 [b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance/b2_feasibility
