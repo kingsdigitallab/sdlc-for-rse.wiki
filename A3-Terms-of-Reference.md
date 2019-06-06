@@ -1,8 +1,8 @@
-[project logo here]
-##### Terms of Reference - Project Name 
+Terms of Reference    [Address of institution]    [project logo here]
+<br>[Project Name]
+ 
 ---
-# PROJECT NAME
-##### Terms of Reference test
+# Terms of Reference test - Project name
 
 |  |  |
 --- | --- 
@@ -24,13 +24,12 @@
 
 List of requirements (functionalities, software and infrastructure)
 
-|  |  |
-|--|--|
-| **M** | ------------------------------ |
-| **M** | ------------------------------ |
-| **S** | ------------------------------ |
-| **S** | ------------------------------ |
-| **S** | ------------------------------ |
+| ID | Priority | Description |
+|--|--|--|
+| 01 | **M** | ------------------------------ |
+| 02 | **S** | ------------------------------ |
+| 03 | **C** | ------------------------------ |
+| 04 | **W** | ------------------------------ |
 
 <br>
   
