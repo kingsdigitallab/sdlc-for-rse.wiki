@@ -10,4 +10,4 @@ The following documents should be used to record the various stages of the SDLC 
 
 [K3 Evolving Solution](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K3-Evolving-Solution)
 
-[P3 Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K3-Evolving-Solution)
+[P3 Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P3-Benefits-Assessment)
