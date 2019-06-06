@@ -3,6 +3,7 @@
     * [A3 Terms of Reference][a3_reference]
     * [F3 Feasibility][f3_feasibility]
     * [C3 Business Case][c3_business]
+    * [L3 Project Review Record][l3_project_review]
 * [Document guidance][guidance]
     * [A2 Terms of Reference guidance][a2_reference]
     * [B2 Feasibility guidance][b2_feasibility]
@@ -14,6 +15,7 @@
 [a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A3-Terms-of-Reference
 [f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F3-Feasibility
 [c3_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C3-Business-Case
+[l3_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L3-Project-Review-Record
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2-Terms-of-Reference-Guidelines
 [b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2-Feasibility-guidance
