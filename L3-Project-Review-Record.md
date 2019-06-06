@@ -6,14 +6,14 @@ Project Review Record  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &n
 
 |  |  |
 --- | --- 
-| **Author**      | --- | 
-| **KDL Lead**      | --- | 
-| **Date** | --- | 
-| **Contact(s)** | --- | 
-| **PI** | --- |
-| **Department or Client organisation** | --- |
-| **Funder & Scheme** | --- |
-| **Size of overall grant** | --- |
+| **Author**      | ---------- | 
+| **KDL Lead**      | ---------- | 
+| **Date** | ---------- | 
+| **Contact(s)** | ---------- | 
+| **PI** | ---------- |
+| **Department or Client organisation** | ---------- |
+| **Funder & Scheme** | ---------- |
+| **Size of overall grant** | ---------- |
 
 
 _This document is updated incrementally at the end of each increment. It is used to capture feedback from the review of the solution; to capture learning points; and, if appropriate, to describe benefits._
