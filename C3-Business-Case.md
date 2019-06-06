@@ -6,12 +6,12 @@ Business Case  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nb
 
 |  |  |
 --- | --- 
-| **Author**      | --- | 
-| **Last Modified**      | --- | 
-| **Version** | --- | 
-| **Client organisation/Department** | --- | 
-| **Reviewers** | --- |
-| **Related documents** | --- |
+| **Author**      | ---------- | 
+| **Last Modified**      | ---------- | 
+| **Version** | ---------- | 
+| **Client organisation/Department** | ---------- | 
+| **Reviewers** | ---------- |
+| **Related documents** | ---------- |
 
 <br/><br/>
 
