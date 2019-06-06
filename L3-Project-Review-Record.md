@@ -23,7 +23,7 @@ _This document is updated incrementally at the end of each increment. It is used
 If applicable, a list of links to other documents or resources
 <br/><br/>
 
-## INCREMENT #
+## INCREMENT `#`
 ### Review of the delivered solution
 Confirm what has been delivered and what has not
 <br/>
@@ -36,7 +36,7 @@ Focussed on the process, practices employed and contributing roles and responsib
 The benefits that should now accrue from the solution delivered
 <br/><br/>
 
-## INCREMENT #
+## INCREMENT `#`
 ### Review of the delivered solution
 Confirm what has been delivered and what has not
 <br/><br/>
