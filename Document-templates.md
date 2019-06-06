@@ -10,4 +10,6 @@ The following documents should be used to record the various stages of the SDLC 
 
 [K3 Evolving Solution](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K3-Evolving-Solution)
 
+[O3 Budget Overrun](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O3-Budget-Overrun)
+
 [P3 Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P3-Benefits-Assessment)
