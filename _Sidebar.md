@@ -1,7 +1,7 @@
 * [Home][home]
 * [Document templates][templates]
-    * [A1 Terms of Reference][a1_reference]
-    * [F2 Feasibility][f2_feasibility]
+    * [A3 Terms of Reference][a3_reference]
+    * [F3 Feasibility][f3_feasibility]
 * [Document guidance][guidance]
     * [A2 Terms of Reference guidance][a2_reference]
     * [B2 Feasibility guidance][b2_feasibility]
@@ -10,8 +10,8 @@
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates
 [guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance
 
-[a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates/a1_reference
-[f2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates/f2_feasibility
+[a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates/a3_reference
+[f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_templates/f3_feasibility
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance/a2_reference
 [b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/document_guidance/b2_feasibility
