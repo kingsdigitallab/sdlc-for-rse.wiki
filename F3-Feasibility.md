@@ -1,4 +1,4 @@
-Terms of Reference    [Address of institution]    [project logo here]
+Feasibility  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
 <br>[Project Name]
 <br/><br/>
 
