@@ -5,6 +5,7 @@
     * [C3 Business Case][c3_business]
     * [L3 Project Review Record][l3_project_review]
     * [K3 Evolving Solution][k3_evolving_solution]
+    * [P3 Benefits Assessment][p3_benefits_assessment]
 * [Document guidance][guidance]
     * [A2 Terms of Reference guidance][a2_reference]
     * [B2 Feasibility guidance][b2_feasibility]
@@ -18,6 +19,7 @@
 [c3_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C3-Business-Case
 [l3_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L3-Project-Review-Record
 [k3_evolving_solution]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K3-Evolving-Solution
+[p3_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P3-Benefits-Assessment
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2-Terms-of-Reference-Guidelines
 [b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2-Feasibility-guidance
