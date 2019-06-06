@@ -17,7 +17,6 @@ Terms of Reference  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp
 ## OVERVIEW
 ##### Project overview
 <br/><br/>
-  
 
 ## BACKGROUND CONTEXT
 ### REQUIREMENTS
@@ -37,22 +36,16 @@ List of requirements (functionalities, software and infrastructure)
 
 Risks identified at this point, including identified issues
 <br/><br/>
-  
 
 ## TECHNICAL CONSIDERATIONS  
-  
  <br/><br/>
   
-
 ## RESEARCH OUTPUTS
 <br/><br/>
 
 ## IMPACT
 <br/><br/>
   
-
 ## RELATED RESOURCES
-
 A list of links to other documents or resources
-
 <br/><br/>
