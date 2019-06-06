@@ -4,4 +4,4 @@ The following documents should be used to record the various stages of the SDLC 
 
 [F3 Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F3-Feasibility)
 
-[C3 Business Case](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C3-Business_Case)
+[C3 Business Case](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C3-Business-Case)
