@@ -6,14 +6,14 @@ Budget Overrun  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &n
 
 |  |  |
 --- | --- 
-| **Author**      | --- | 
-| **KDL Lead**      | --- | 
-| **Date** | --- | 
-| **Contact(s)** | --- | 
-| **PI** | --- |
-| **Department or Client organisation** | --- |
-| **Funder & Scheme** | --- |
-| **Size of overall grant** | --- |
+| **Author**      | ---------- | 
+| **KDL Lead**      | ---------- | 
+| **Date** | ---------- | 
+| **Contact(s)** | ---------- | 
+| **PI** | ---------- |
+| **Department or Client organisation** | ---------- |
+| **Funder & Scheme** | ---------- |
+| **Size of overall grant** | ---------- |
 
 <br/>
 
