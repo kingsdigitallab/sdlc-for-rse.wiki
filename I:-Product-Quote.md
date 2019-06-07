@@ -1,0 +1,147 @@
+Product Quote  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
+<br>[Project Name]
+<br/><br/>
+
+# Product Quote - Project name
+
+|  |  |
+--- | --- 
+| **Author**      | ---------- | 
+| **KDL Lead**      | ---------- | 
+| **Date** | ---------- | 
+| **Contact(s)** | ---------- | 
+| **PI** | ---------- |
+| **Department or Client organisation** | ---------- |
+| **Funder & Scheme** | ---------- |
+| **Size of overall grant** | ---------- |
+
+<br/>
+
+## OVERVIEW
+<br/><br/>
+
+## REQUIREMENTS
+In the table below requirements are labelled using an industry-standard approach known as ‘MoSCoW’ where: <br/>
+
+M = must have; S = should have; C = could have; W = won’t have this time <br/>
+
+_**Please note:** KDL commits to delivering the must have requirements.  Delivery of should have and could have requirements will be dependent upon budgetary and time constraints following the delivery of must have requirements. This model allows the development team to prioritise requirements, as software development is inevitably iterative and evolves in the face of project understanding and external factors._ <br/>
+
+| ID | Priority | Description |
+|--|--|--|
+| 01 | **M** | ------------------------------ |
+| 02 | **S** | ------------------------------ |
+| 03 | **C** | ------------------------------ |
+| 04 | **W** | ------------------------------ |
+
+<br/><br/>
+
+## SOLUTION ARCHITECTURE
+<br/><br/>
+
+## DEVELOPMENT APPROACH 
+The project will make use of the server infrastructure available at KDL for storing the data, and hosting and publishing the resources mentioned above, for the duration of the project and any inclusive period of hosting and maintenance (normally a period of five years, if the project is funded by one of the main research funding bodies). At the end of the support period KDL will discuss options for ongoing archiving, maintenance and/or preservation, as outlined in the ‘Forward Planning’ section, below, and develop a Service Level Agreement (SLA) to define ongoing management of the website. The infrastructure is based on VMware virtualisation technology and is current, and is regularly upgraded to ensure sustained levels of performance and reliability. A dedicated full time member of staff is responsible for the management of server infrastructure, backed up by KCL’s institutional Information Technology Services department. Daily backup procedures are in place, with each backup being retained for 30 days. Backups can be used not only for data recovery but also to fully recover a virtual server into an operational state.
+<br/><br/>
+
+## DELIVERY PLAN
+<br/><br/>
+
+## MANAGEMENT APPROACH
+Work will progress using an Agile methodology, whereby the project Analyst will manage the scope of requirements and work is performed in a series of targeted, dedicated timeboxes. 
+<br/><br/>
+
+## LICENSING APPROACH
+### Software
+Unless otherwise specified or agreed with commissioning partners, legal copyright for software developed by KDL lies with King’s College London.<sup name="a1">[1](#f1)</sup> KDL makes any project application source code freely accessible at [KDL’s GitHub repository](https://github.com/kingsdigitallab/). Unless otherwise specified, users can download this material and reuse it under the terms of the [MIT License](https://opensource.org/licenses/MIT).
+<br/>
+
+### Research data and content
+With respect to project datasets and other research content, project data are usually released gradually over the course of the project period under a licence agreed with partners. KDL can offer advice and recommends an open attribution licence (such as https://creativecommons.org/licenses/by-nc/4.0/) whenever possible; however, it is the Principal Investigator’s responsibilities to comply with funding schemes requirements as appropriate. 
+<br/>
+
+If agreed as part of archiving and sustainability planning for a project, KDL can assist partners to deposit datasets with project metadata and associated resources in its [CKAN catalogue](https://data.kdl.kcl.ac.uk/) where standard open licences can be selected as needed.
+<br/><br/>
+
+_<b name="f1">1</b> For more information see [KCL Code of Practice for Intellectual Property, Commercial Exploitation and Financial Benefits](https://www.kcl.ac.uk/governancezone/Assets/Research/Code-of-Practice-for-Intellectual-Property-Commercial-Exploitation-and-Financial-Benefits.pdf). [↩](#a1)_
+<br/><br/>
+
+## CREDITS, CITATION AND IDENTIFIERS
+KDL contribution to scholarly outputs and other research products should be credited appropriately. Here are KDL recommendations and practices:
+
+* Responsibility of the PI: ‘About’ page with names of KDL team members and roles in the project (see list of KDL team members: https://www.kdl.kcl.ac.uk/who-we-are/)’; ‘How to cite this website’ section.
+
+* Responsibility of KDL: Website footer; ‘Technical overview’ page describing the technical development and design processes; project description page with KDL roles on KDL website; humans.txt file integrated with project website templates.
+<br/><br/>
+
+## FORWARD PLANNING
+If outputs from the work quoted for here will include an online resource and/or digital data, then KDL will contact the partner(s) in good time before completion of the work to discuss available post-completion options. These options are summarized below. <br/>
+
+### Web Hosting and Infrastructure Service Level Agreement (SLA)
+If the output is an online resource, after delivery and sign-off of the final increment KDL can - if required - host the resource on KDL’s server infrastructure under a Service Level Agreement (SLA). Please note that if the work quoted for here is carried out under a grant from a major funding agency, the costings include a five-year post-funded-period SLA for KDL hosting and maintenance by default. <br/>
+
+### Archiving and Sustainability
+If the output is an online resource and either KDL hosting is not required or the resource has reached end-of-life, KDL will discuss available archiving options with the project partners during the requirements gathering phase. Such options might include, for example, generating a static site from the resource or packaging the resource in a suitable container for transferral to another host. KDL will contact the project owner before the SLA expires, to remind them of their options, help them seek additional funding, or scope their chosen archiving option. When an option is chosen, then KDL will draw up a Statement of Work specifying the requirements and costings for the work involved to be agreed and signed-off by the partner, and discuss funding options with the partner.  Note that code created as part of the project will also be accessible on the Github-based repository that KDL will set up as part of the development process. <br/>
+
+### Research Data Management
+As a major research institution King’s College London (KCL) treats preserving and promulgating research data as a high priority. It has an official Research Data Management Policy<sup name="a2">[2](#f2)</sup> and to support the policy the KCL library service has established a comprehensive Research Data Management service (RDMS) including facilities for depositing project-generated data and metadata. If outputs from the work quoted for here include digital data appropriate for deposit in the KCL RDMS and the partner wishes to use that service, then KDL can provide help and advice with respect to preparing and depositing the data.<sup name="a3">[3](#f3)</sup> Please note that if the work quoted for here is to be carried out under a grant from a major funding agency, then the costings include one day of KDL assistance with RDMS work by default. <br/>
+
+At the end of the project, data which supports published research and/or has long term value will be deposited via the Library with the King's RDM System to ensure long term preservation and accessibility. King’s is committed to preserving research data for a minimum of five years after the end of the project. Where there are no restrictions on data sharing, datasets deposited with King’s will be issued with a DOI. A metadata record for the dataset will also be published in the university’s data catalogue to further increase discoverability and impact.
+<br/><br/>
+_<b name="f2">2</b> https://www.kcl.ac.uk/governancezone/Research/Research-Data-Management-Policy [↩](#a2)_ <br/>
+_<b name="f3">3</b> The scope of KDL assistance will be determined in discussion with the partner. Please note that the partner has primary responsibility for cleaning and organizing data and creating metadata in preparation for depositing in the KCL RDMS. [↩](#a3)_
+<br/><br/>
+
+## COSTINGS<sup name="a4">[4](#f4)</sup>
+
+| | | |
+|--|--|--|
+| Network visualisation | 16 days over 8 months | ----- |
+| Administration | 0.5 day over 8 months | ----- |
+| Infrastructure | Post-project archival strategy (0.5 day assistance with RDMS deposit and Internet Archive snapshot) | ----- |
+| TOTAL (note the set up/development of a website is not included | | ----- |
+
+<br/><br/>
+_<b name="f4">4</b> These costs were derived from preliminary discussions with the client about their high level requirements. Detailed costings are available on request. KDL’s software development process follows Agile best practice in revisiting budget requirements on a regular basis, in close consultation with the client, as work proceeds. [↩](#a4)_
+<br/><br/>
+
+## APPROVAL
+| | | 
+|--|--|
+| Name | |
+| Role | Director, King’s Digital Lab (KDL) |
+| Signature | | 
+| Date | |
+
+<br/><br/>
+
+## TERMS & CONDITIONS
+### The Services
+The services supplied under this Agreement to fulfil the attached Product Quote (the ‘Services’) are provided by King’s College London (‘KCL’), acting through one of its academic departments, King’s Digital Lab. <br/>
+ 
+KCL shall carry out the Services in accordance with Good Industry Practice.  ‘Good Industry Practice’ means standards, practices, methods and procedures conforming to the law and the degree of skill and care, diligence, prudence and foresight that would reasonably and ordinarily be expected from a skilled and experienced person or body engaged in a similar type of undertaking under the same or similar circumstances. <br/>
+ 
+If the Client reasonably believes that the way in which KCL is performing the Services is deficient, it shall notify KCL in writing at the earliest possible opportunity, giving full details of the perceived deficiencies.  The parties shall then discuss the matter in good faith to establish where any deficiencies may lie and an appropriate course of action to deal with them, as part of which KCL shall remedy any agreed faults within an agreed, reasonable period generally not exceeding 21 working days.  If the parties are unable to agree on a course of action, they shall initiate the dispute resolution process set out in this Agreement. <br/>
+ 
+In the event that KCL is delayed, prevented or hindered from performing any of its obligations in this Agreement by circumstances beyond its reasonable and direct control, KCL shall be excused from that performance for as long as such circumstances reasonably persist, but shall take all reasonable steps to minimise the effects on the performance of this Agreement.  Should KCL be so delayed, prevented or impeded, it shall promptly inform the Client of the nature of the relevant cause and its likely duration. <br/>
+ 
+### Confidentiality & Intellectual Property
+Any data, information or materials which the Client supplies to KCL in the course of this Agreement shall represent Confidential Information and/or Background IP (as defined below) belonging to the Client.  KCL shall keep confidential all information supplied to it by the Client in connection with the Services (‘Confidential Information’), and shall not disclose Confidential Information to third parties or members of its staff or students outside the team performing the Services without the Client’s prior written consent; where consent is granted, KCL shall only disclose Confidential Information under legally-binding confidentiality agreements on terms no less onerous than those in this Agreement  The obligations of confidentiality herein shall survive expiry or termination of this Agreement by 5 years and shall not apply to information which KCL can clearly demonstrate by written record: (i)  enters the public domain through no fault of KCL; (ii) becomes lawfully available to KCL from an unconnected third  party under no obligations of confidentiality or with the lawful right to make such a disclosure; (iii) has been independently developed or conceived for or by KCL without reference to the the Client‘s Confidential Information; or (iv)  KCL is required to disclose by law or a regulation, in which circumstances it shall wherever practicable give reasonable advance notice of the intended disclosure to the Client, and the relaxation of the obligations of confidentiality shall apply only for as long as necessary to comply with the relevant law or regulation and solely for the purposes of such compliance. <br/>
+ 
+Nothing in this Agreement shall affect the ownership of intellectual property rights existing prior to this Agreement or generated outside of its scope (‘Background IP’). Any developments and/or modifications to Background IP belonging to a party made in the course of carrying out the Services shall be the property of the party owning that Background IP.
+<br/>
+
+### Liability
+KCL shall assume liability, including liability for financial reimbursement, towards the Client for any act, omission or default for which it may become liable under the terms of this Agreement to the extent that such liability is the result of an act, omission or default of KCL. The Client shall nevertheless use its reasonable endeavours to mitigate any losses it may incur.  Neither party can be liable to the other for any claims or demands arising out of this Agreement for loss of income, profits, turnover, business, opportunity, goodwill, economic loss, indirect loss or consequential loss, no matter how arising and whether by breach or by negligence and whether in contract, tort or otherwise.  To the maximum extent permitted by law, the terms and conditions in this Agreement are in place of any warranties, obligations or conditions implied by law, trade usage or custom.  This clause shall not limit or exclude any liability that may not be limited or excluded in law, such as solely by way of example, liability for death or personal injury. <br/>
+
+### General
+Neither party shall use the other’s name, crest, logo or trademarks, or the name of any of its staff or students, nor imply their identity, in connection with this Agreement without the express written permission of that party or individual, except that nothing in this clause shall restrict, delay, impede or prevent a party from using the other party’s name when making disclosures under applicable freedom of information legislation or in its own reports or internal literature. <br/>
+ 
+Either party may terminate this Agreement by giving notice in writing to the other party subject to a minimum of 30 working days’ notice; KCL will refund fees on a pro rata basis once its costs and uncancellable commitments have been taken into account. Termination of this Agreement shall not affect the survival of any clauses or provisions herein which are stated, or which by their nature are intended, to continue after termination or expiry. <br/>
+ 
+This Agreement supersedes and terminates all other agreements, terms, understandings and representations regarding the Services between the parties and constitutes the entire agreement between them concerning the Services.  This clause shall not exclude liability for fraudulent representation or concealment made prior to this Agreement coming into force.  No failure to exercise or delay in the exercise of any right or remedy which any party may have under this Agreement or in connection with this Agreement shall operate as a waiver that right or remedy. <br/>
+ 
+This Agreement is made and shall be interpreted in accordance with the laws of England and Wales. In the event of any difference or dispute arising from this Agreement, the parties will endeavour to settle such matters between themselves in good faith, initially at an operational level, but if this is not successful within 14 days, through their appropriate responsible senior officers.  Should the parties be unable to resolve matters within a further period of 25 working days, they shall refer the matter promptly for final, binding resolution using Alternative Dispute Resolution techniques by either (i) the Centre for Effective Dispute Resolution if both parties are based in the UK or (ii) the International Chamber of Commerce if one of the parties is based outside the UK.  The language of any such proceedings shall be English. <br/>
+ 
+Nothing in this Agreement shall confer or purport to confer on any third party any benefit or any right to enforce any term of this Agreement. <br/> 
+ 
+Each party shall fully comply with applicable anti-bribery legislation and neither party shall engage in any activity, practice or conduct which would constitute an offence under that legislation. <br/><br/>
