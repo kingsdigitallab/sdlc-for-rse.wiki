@@ -9,7 +9,7 @@
     * [P: Benefits Assessment][p3_benefits_assessment]
 * [Document guidance][guidance]
     * [A: Terms of Reference guidance][a2_reference]
-    * [B: Feasibility guidance][b2_feasibility]
+    * [F: Feasibility guidance][b2_feasibility]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
@@ -24,4 +24,4 @@
 [p3_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P:-Benefits-Assessment
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A:-Terms-of-Reference-Guidelines
-[b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B:-Feasibility-guidance
+[b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility-guidance
