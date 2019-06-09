@@ -7,7 +7,7 @@ Benefits Assessment  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbs
 |  |  |
 --- | --- 
 | **Author**      | ---------- | 
-| **KDL Lead**      | ---------- | 
+| **[institution-name-here] Lead**      | ---------- | 
 | **Date** | ---------- | 
 | **Contact(s)** | ---------- | 
 | **PI** | ---------- |
