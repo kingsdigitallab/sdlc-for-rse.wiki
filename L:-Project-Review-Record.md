@@ -7,7 +7,7 @@ Project Review Record  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &n
 |  |  |
 --- | --- 
 | **Author**      | ---------- | 
-| **KDL Lead**      | ---------- | 
+| **[institution-name-here] Lead**      | ---------- | 
 | **Date** | ---------- | 
 | **Contact(s)** | ---------- | 
 | **PI** | ---------- |
