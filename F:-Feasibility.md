@@ -7,7 +7,7 @@ Feasibility  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp
 |  |  |
 --- | --- 
 | **Author**      | ---------- | 
-| **KDL Lead**      | ---------- | 
+| **[institution-name-here] Lead**      | ---------- | 
 | **Date** | ---------- | 
 | **Contact(s)** | ---------- | 
 | **PI** | ---------- |
