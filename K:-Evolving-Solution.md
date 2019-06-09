@@ -7,7 +7,7 @@ Evolving Solution  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp;
 |  |  |
 --- | --- 
 | **Author**      | ---------- | 
-| **KDL Lead**      | ---------- | 
+| **[institution-name-here] Lead**      | ---------- | 
 | **Date** | ---------- | 
 | **Contact(s)** | ---------- | 
 | **PI** | ---------- |
