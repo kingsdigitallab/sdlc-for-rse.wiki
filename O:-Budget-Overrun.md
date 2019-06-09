@@ -7,7 +7,7 @@ Budget Overrun  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &n
 |  |  |
 --- | --- 
 | **Author**      | ---------- | 
-| **KDL Lead**      | ---------- | 
+| **[institution-name-here] Lead**      | ---------- | 
 | **Date** | ---------- | 
 | **Contact(s)** | ---------- | 
 | **PI** | ---------- |
