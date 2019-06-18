@@ -2,7 +2,7 @@
 
 1. Purpose of the document
 
-The Terms of Reference (ToR) document is created based on initial contact with the potential partner(s). It can be produced by any member of the Research Software Engineering (RSE) team, though it will usually be created by the team member occupying the [Research Software Analyst](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/RSE_Roles/Research_Software_Analyst.md) (RSA) role. It is not intended to be a customer facing document but rather a record for the RSE team of the main requirements identified in the project and it will be used for regular referral during the early stages of the project.
+The Terms of Reference (ToR) document is created based on initial contact with the potential partner(s). It can be produced by any member of the Research Software Engineering (RSE) team, though it will usually be created by the team member occupying the [Research Software Analyst][RSEAnalyst] (RSA) role. It is not intended to be a customer facing document but rather a record for the RSE team of the main requirements identified in the project and it will be used for regular referral during the early stages of the project.
 
 If the RSE team choose to adopt a [Project Planning](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Glossary_of_terms.md/#project-planning) stage the information in this document can be used to inform decisions about whether or not the research fits well with your institutional goals and your team remit. It may also be a helpful early indicator of feasibility.
 
@@ -112,3 +112,6 @@ The matrix below offers some prompts and key questions for effectively completin
 |Can the RSE team expect reasonable and equal collaboration with the project team and its members? What can be implemented to mitigate any identified risks?| | |
 
 <br/>
+
+
+[RSEAnalyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSEAnalyst
