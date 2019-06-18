@@ -89,15 +89,14 @@ At the end of the project, data which supports published research and/or has lon
 
 | | | |
 |--|--|--|
-| Network visualisation | 16 days over 8 months | ----- |
-| Administration | 0.5 day over 8 months | ----- |
+| Development description | x days over y months | ----- |
+| Administration | x days over y months | ----- |
 | Infrastructure | Post-project archival strategy (0.5 day assistance with RDMS deposit and Internet Archive snapshot) | ----- |
 | TOTAL (note the set up/development of a website is not included | | -----<sup name="a2">[2](#f2)</sup> |
 
 <br/><br/>
 _<b name="f1">1</b> These costs were derived from preliminary discussions with the client about their high level requirements. Detailed costings are available on request. [institution-name-here]’s software development process follows Agile best practice in revisiting budget requirements on a regular basis, in close consultation with the client, as work proceeds. [↩](#a1)_
 <br/><br/>
-
 <br/><br/>
 _<b name="f2">2</b> The costs quoted in this document will remain valid providing that the project funding application is submitted to the funding body within 6 calendar months of this Product Quote being sent. If the project funding is privately sourced, or funding is already secured the costs quoted in this document will remain valid for 3 calendar months. If submission to the funding body has not occurred within 6 calendar months, or in the case of private/secured funding, KDL development work has not commenced within 3 calendar months, the costs quoted here may need to be revised at the discretion of KDL’s Director [↩](#a2)_
 <br/><br/>
