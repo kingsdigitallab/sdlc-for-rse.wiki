@@ -11,10 +11,12 @@
 * [Document guidance][guidance]
     * [A: Terms of Reference guidance][a2_reference]
     * [F: Feasibility guidance][b2_feasibility]
+* [Research Software Roles][RSE_Roles] 
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
 [guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-guidance
+[RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE_Roles
 
 [a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A:-Terms-of-Reference
 [f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility
