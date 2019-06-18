@@ -4,3 +4,7 @@ The SDLC process described in this wiki uses role definitions drawn from the Agi
 
 Throughout this documentation suitable Roles from this list are suggested, for example, to prepare documentation, to peer review documentation, to perform development tasks, to manage infrastructure, or to manage financial business.
 
+With the exception of Director, the allocation of Roles should not suggest a hierarchy but rather an allocation of responsibilities, obligations and expertise.
+
+## RSE Director
+
