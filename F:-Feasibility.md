@@ -104,6 +104,8 @@ Justification for go or no go of the project
 ## APPROVAL
 | | |
 |--|--|
-| [Reviewer] | |
+| [Analyst] | |
+| Software Developer | |
+| UI/UX Designer | |
 | Project Manager | |
 | Director| |
