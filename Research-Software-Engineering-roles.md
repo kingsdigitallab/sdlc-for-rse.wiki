@@ -8,4 +8,4 @@ With the exception of Director, the allocation of Roles should not suggest a hie
 
 * [RSE Director][director] 
 
-[director]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/director
+[director]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-director
