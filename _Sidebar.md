@@ -12,13 +12,19 @@
     * [A2: Terms of Reference guidance][a2_reference]
     * [F2: Feasibility guidance][b2_feasibility]
 * [Administration][admin]
-* [Research Software Roles][RSE_Roles] 
+* [Research Software Roles][RSE_Roles]
+    * [RSE Director][RSE_Director]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
 [guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-guidance
+
 [admin]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Administration
+
+
 [RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Research-Software-Engineering-roles
+[RSE_Director]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Director
+
 
 [a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility
