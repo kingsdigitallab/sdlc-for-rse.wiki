@@ -1,6 +1,6 @@
 
 
-# 1. Purpose of the document
+## 1. Purpose of the Feasibility document
 
 The Feasibility document is the product of a scoping and investigation stage, which aims to:
 - Evaluate technical and methodological approaches for the RSE Lab to address project requirements
@@ -23,7 +23,7 @@ Unlike the Terms of Reference document, the Feasibility must be peer reviewed in
 
 ## 2. Completing the Feasibility
 
-### 2.1 BUSINESS CASE
+### 2.1 BUSINESS CASE section
 
 This section requires a considered justification for the project from strategic perspective. This section must demonstrate that the project has research value and is in alignment with the strategic goals of the RSE team and the wider institutions involved. The content of this section might borrow considerably from the completed Terms of Reference document, in particular the Background Context section.
 
@@ -35,7 +35,7 @@ This section requires a considered justification for the project from strategic 
 |Does the project offer an opportunity to engage with new technology and approaches?| | |
 |Does the project offer an opportunity to develop a mutually beneficial strategic relationship with an interesting partner?| | |
 
-## 2.2 REQUIREMENTS
+### 2.2 REQUIREMENTS section
 
 This section builds upon and refines the project requirements identified in the Terms of Reference. High level requirements might be broken down into more specific tasks and new requirements may emerge after consultation with Developers and UI/UX Developers that are pre-requisites for other requirements. As before, all requirements should be considered from infrastructure upwards, and it may be helpful to apply the same tests as before:
 Must Have requirements  (M) are those that would compromise the rationale of the project if not delivered. Test whether the core goals of the research can still be met, even at considerable inconvenience, if this requirement were not fulfilled.
@@ -71,6 +71,7 @@ This section should provide an overview of the stack of technologies to employed
 ## 2.4 DEVELOPMENT APPROACH DEFINITION
 
 This section may be largely boilerplate text and should be specific to the RSE team's implementation of whichever project management model is being followed. This documentation assumes by default that RSEs are using a variant of an Agile workflow.
+<p></p>
 **_Example text:_**
 [RSE Team's] _Software Development Life Cycle (SDLC) uses an Agile methodology whereby work proceeds in increments and the product is iteratively developed. Wherever possible and applicable, unit tests will be created to guarantee the quality and sustainability of the code. All the source code will be hosted in an open source repository on [versioning solution].
 Work increments will address prioritised requirements (as detailed above). Each increment of work will followed by an internal review and partner to inform the focus of the next work increment and to re-prioritise the requirements according to circumstances. Work on subsequent increments will not progress until appropriate user tests have been documented by the project team and necessary feedback has been received.
@@ -80,20 +81,21 @@ The project output will not reside on the [RSE Team's] infrastructure beyond the
 
 This text should make clear the commitments and responsibilities of the RSE Team and the Project Team in moving development forward effectively, by outlining the key stages of the development and establishing buy-in to the process.
 
-** 2.5 DELIVERY PLAN
+## 2.5 DELIVERY PLAN section
 
 This section is used to outline the first phases of development and will specify the deliverables to be expected in the first increment. Since this SDLC assumes an Agile methodology, all subsequent increments are informed by the outcomes of the previous increments. It is appropriate therefore that detailed increment plans are reserved for the intervals between increments following a review.
 Consider what essential underpinning is needed for the development to proceed; infrastructure, software configuration, data modelling, stakeholder workshops, solution scoping etc.
 
-** 2.6 MANAGEMENT APPROACH DEFINITION
+## 2.6 MANAGEMENT APPROACH DEFINITION section
 
 Building on the Development Approach Definition, this section should make clear the delegation of institutional and individual responsibilities. The Roles needed in the project should be clearly identified, though it is not necessary to specify individuals at this stage.
 
-** 2.7 FORWARD PLANNING DEFINITION
+## 2.7 FORWARD PLANNING DEFINITION section
 
 It is becoming increasingly understood how important it is to have a long-term strategy for the maintenance of digital research outputs.
 This section should address the question of archiving and assess the amenability of the digital product to archiving. Useful guidelines for this assessment are provided by Stanford University Press and have been deposited in this toolset as Amenability_to_Archiving_SUP  in the Other Useful Guidance folder.
 This section should additionally consider any requirements the funder might specify about archiving and sustainability and may contain some boilerplate text.
+<p></p>
 **_Example boilerplate text:_**
 _Where funders require, [RSE Team] makes full provision for hosting and maintaining the project’s online resource for a period of XX years beyond the funded period. This provision is included in the costings, and will be formalised in a Service Level Agreement (‘SLA’) that will be signed by [RSE Team]  and the project partners prior to the end of the funded period. Six months before the end of the initial SLA [RSE Team] will contact the partners to discuss available options, including ongoing maintenance under a new SLA, archiving and/or preservation to ensure the project is properly managed even in the event ongoing funding is unavailable._
 
