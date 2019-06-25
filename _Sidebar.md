@@ -18,7 +18,7 @@
     * [RSE Director][RSE_Director]
 * [Glossary][glossary_terms]
 * Other useful documents
-    * [SUP Amenability to archiving assessment][https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Other_useful_guidance/Amenability_to_Archiving_SUP.odt]
+    * [SUP Amenability to archiving assessment][SUP_Archives]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
@@ -31,6 +31,8 @@
 [RSE_Director]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Director
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
+
+[SUP_Archives]:https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Other_useful_guidance/Amenability_to_Archiving_SUP.odt
 
 [a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility
