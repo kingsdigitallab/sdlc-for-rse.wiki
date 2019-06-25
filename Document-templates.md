@@ -1,17 +1,17 @@
 The following documents should be used to record the various stages of the SDLC process.
 
-[A1: Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A:-Terms-of-Reference)
+[A1: Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference)
 
-[C1: Business Case](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C:-Business-Case)
+[C1: Business Case](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C1:-Business-Case)
 
-[F1: Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility)
+[F1: Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility)
 
-[I1: Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I:-Product-Quote)
+[I1: Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote)
 
-[L1: Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L:-Project-Review-Record)
+[L1: Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record)
 
-[K1: Evolving Solution](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K:-Evolving-Solution)
+[K1: Evolving Solution](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K1:-Evolving-Solution)
 
-[O1: Budget Overrun](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O:-Budget-Overrun)
+[O1: Budget Overrun](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun)
 
-[P1: Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P:-Benefits-Assessment)
+[P1: Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment)
