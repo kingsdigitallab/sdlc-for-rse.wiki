@@ -1,6 +1,6 @@
 # Terms of Reference Guidelines
 
-1. Purpose of the document
+## 1. Purpose of the document
 
 The Terms of Reference (ToR) document is created based on initial contact with the potential partner(s). It can be produced by any member of the Research Software Engineering (RSE) team, though it will usually be created by the team member occupying the [Research Software Analyst][RSEAnalyst] (RSA) role. It is not intended to be a customer facing document but rather a record for the RSE team of the main requirements identified in the project and it will be used for regular referral during the early stages of the project.
 
@@ -11,8 +11,8 @@ At a minimum it should cover the high-level concepts in sufficient detail to ena
 Although each section of the ToR is discrete there will inevitably be overlapping details and priorities between the sections.
 <br/><br/>
 
-2. Completing the ToR
-    2.1 OVERVIEW section
+## 2. Completing the ToR
+  ###   2.1 OVERVIEW section
 
 This section of the ToR is for recording an outline of the high-level concept(s) of the research and outputs being proposed. It presents an opportunity to gain an understanding of the goals of the research and the motivations of the team involved and value judgements should be avoided at this stage.
 
@@ -41,7 +41,7 @@ The matrix below offers some prompts and key questions for completing this secti
 
 <br/><br/>
   	 
-    2.2 BACKGROUND CONTEXT section
+    ### 2.2 BACKGROUND CONTEXT section
 
 This section provides a space to record information that can feed into decision making during the **Project Planning** stage.
 
@@ -66,12 +66,12 @@ The matrix below offers a selection of helpful prompts which can guide the RSE t
 
  <br/><br/>
 
-    2.3 REQUIREMENTS section
+    2### .3 REQUIREMENTS section
 
 This section is used to summarise the main deliverables of the project. Although prioritisation might not be practical or desirable at this stage, it is worth attempting to identify those outputs that, if not delivered, would compromise the rationale of embarking the project. All requirements should be considered from infrastructure upwards.
 <br/><br/>
 
-    2.3.1 MoSCoW prioritisation
+   ###  2.3.1 MoSCoW prioritisation
 
 _**Must Have** requirements are those that would compromise the rationale of the project if not delivered. Test whether the core goals of the research can still be met, even at considerable inconvenience, if this requirement were not fulfilled._
 
@@ -100,7 +100,7 @@ The matrix below offers some prompts and key questions for effectively completin
 
 <br/><br/>
 
-    2.4 RISKS AND ISSUES section
+   ###  2.4 RISKS AND ISSUES section
 
 This section attempts to direct early planning decisions toward possible difficulties and complications with the research project. Anything which represents reputational risk, or complicates achieving a successful outcome should be considered here.
 
