@@ -1,1 +1,1 @@
-SDLC Footer
+Software Development Life Cycle. King's Digital Lab. 2019
