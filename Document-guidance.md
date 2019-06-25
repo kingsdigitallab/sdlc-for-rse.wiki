@@ -1,5 +1,5 @@
 The following documents provide instructions and advice on how to complete the various document templates that support the SDLC processes.
 
-[A: Terms of Reference guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A:-Terms-of-Reference-Guidelines)
+[A2: Terms of Reference guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A:-Terms-of-Reference-Guidelines)
 
-[F: Feasibility guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility-guidance)
+[F2: Feasibility guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility-guidance)
