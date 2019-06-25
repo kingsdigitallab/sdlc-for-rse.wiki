@@ -16,6 +16,7 @@
         * [Project Planning][pp_meeting]
 * [Research Software Roles][RSE_Roles]
     * [RSE Director][RSE_Director]
+* [Glossary][glossary_terms]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
@@ -27,6 +28,7 @@
 [RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Research-Software-Engineering-roles
 [RSE_Director]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Director
 
+[glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
 [a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility
