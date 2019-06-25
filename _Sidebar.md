@@ -17,8 +17,8 @@
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
 [guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-guidance
-[admin]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Admin
-[RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE_Roles
+[admin]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Administration
+[RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Research-Software-Engineering-roles
 
 [a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A:-Terms-of-Reference
 [f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility
