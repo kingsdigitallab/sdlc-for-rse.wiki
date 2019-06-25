@@ -1,4 +1,3 @@
-# Project Planning meeting
 
 The RSE Lab receives many requests and expressions of interest or invitations to tender.
 The Project Planning (**PP**) meeting format is an opportunity to convene the entire RSE team and promote a collective vision of the RSE Labs activity and goals. To some extent these goals will be driven by external factors, but one way in which an RSE Lab is differentiated from a commercial developer is its focus on supporting novel and innovative digital research.
