@@ -17,8 +17,8 @@
 * [Research Software Roles][RSE_Roles]
     * [RSE Director][RSE_Director]
 * [Glossary][glossary_terms]
-* [Useful documents]
-    * [SUP Archiving Assessment][SUP Amenability to archiving assessment][https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Other_useful_guidance/Amenability_to_Archiving_SUP.odt]
+* Other useful documents
+    * [SUP Amenability to archiving assessment][https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Other_useful_guidance/Amenability_to_Archiving_SUP.odt]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
