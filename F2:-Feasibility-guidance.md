@@ -59,7 +59,7 @@ The matrix below offers some prompts and key questions for effectively completin
 |Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc.| | |
 Categorise these requirements into the MoSCoW classification	
 
-## 2.3 SOLUTION ARCHITECTURE DEFINITION
+## 2.3 SOLUTION ARCHITECTURE DEFINITION section
 This section should provide an overview of the stack of technologies to employed and justification for their applicability. 
 
 |Actions|Check| |
@@ -68,7 +68,7 @@ This section should provide an overview of the stack of technologies to employed
 |If possible, suggest a fallback solution for each requirement.	| |
 |Make clear the level of RSE team experience in building solutions from the suggested software stack.| |
 
-## 2.4 DEVELOPMENT APPROACH DEFINITION
+## 2.4 DEVELOPMENT APPROACH DEFINITION section
 
 This section may be largely boilerplate text and should be specific to the RSE team's implementation of whichever project management model is being followed. This documentation assumes by default that RSEs are using a variant of an Agile workflow.
 <p></p>
