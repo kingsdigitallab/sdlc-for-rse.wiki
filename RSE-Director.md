@@ -21,4 +21,4 @@ The Director does not (by default) need to contribute to:
 [f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility
 [i3_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I:-Product-Quote
 
-[meetings_pp]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/meetings_pp
+[meetings_pp]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/project-planning-meeting
