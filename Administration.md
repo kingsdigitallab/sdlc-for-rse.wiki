@@ -1,4 +1,3 @@
-# Administration
 
 ## Meetings
 * [Project Planning][meetings_pp]
