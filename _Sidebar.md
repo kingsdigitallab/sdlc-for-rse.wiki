@@ -12,6 +12,8 @@
     * [A2: Terms of Reference guidance][a2_reference]
     * [F2: Feasibility guidance][b2_feasibility]
 * [Administration][admin]
+    * Meetings
+        * [Project Planning][pp_meeting]
 * [Research Software Roles][RSE_Roles]
     * [RSE Director][RSE_Director]
 
@@ -20,7 +22,7 @@
 [guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-guidance
 
 [admin]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Administration
-
+[pp_meeting]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Project-planning-meeting
 
 [RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Research-Software-Engineering-roles
 [RSE_Director]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Director
