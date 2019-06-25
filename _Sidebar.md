@@ -1,16 +1,16 @@
 * [Home][home]
 * [Document templates][templates]
-    * [A: Terms of Reference][a3_reference]
-    * [F: Feasibility][f3_feasibility]
-    * [C: Business Case][c3_business]
-    * [I: Product Quote][i3_product_quote]
-    * [L: Project Review Record][l3_project_review]
-    * [K: Evolving Solution][k3_evolving_solution]
-    * [O: Budget Overrun][o3_budget_overrun]
-    * [P: Benefits Assessment][p3_benefits_assessment]
+    * [A1: Terms of Reference][a1_reference]
+    * [F1: Feasibility][f1_feasibility]
+    * [C1: Business Case][c1_business]
+    * [I1: Product Quote][i1_product_quote]
+    * [L1: Project Review Record][l1_project_review]
+    * [K1: Evolving Solution][k1_evolving_solution]
+    * [O1: Budget Overrun][o1_budget_overrun]
+    * [P1: Benefits Assessment][p1_benefits_assessment]
 * [Document guidance][guidance]
-    * [A: Terms of Reference guidance][a2_reference]
-    * [F: Feasibility guidance][b2_feasibility]
+    * [A2: Terms of Reference guidance][a2_reference]
+    * [F2: Feasibility guidance][b2_feasibility]
 * [Administration][admin]
 * [Research Software Roles][RSE_Roles] 
 
@@ -20,14 +20,14 @@
 [admin]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Administration
 [RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Research-Software-Engineering-roles
 
-[a3_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A:-Terms-of-Reference
-[f3_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility
-[c3_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C:-Business-Case
-[i3_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I:-Product-Quote
-[l3_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L:-Project-Review-Record
-[k3_evolving_solution]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K:-Evolving-Solution
-[o3_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O:-Budget-Overrun
-[p3_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P:-Benefits-Assessment
+[a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
+[f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility
+[c1_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C1:-Business-Case
+[i1_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote
+[l1_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record
+[k1_evolving_solution]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K1:-Evolving-Solution
+[o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
+[p1_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment
 
-[a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A:-Terms-of-Reference-Guidelines
-[b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F:-Feasibility-guidance
+[a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines
+[b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance
