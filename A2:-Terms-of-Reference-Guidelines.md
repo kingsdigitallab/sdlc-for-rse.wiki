@@ -134,4 +134,10 @@ As is the nature of research projects, many months may pass between meetings or 
 |What other online resources most closely represent the aims of this project?| |
 |What research papers or other publications might help the non-domain expert become acquainted with the research topic? | |
 
+## 3. NEXT STEPS
+
+Typically the stage following the preparation of the ToR would be to prepare;
+a) Feasibility report (in the case of new projects)
+b) Statement of Work (in the case of extant projects requiring maintenance or new development)
+
 [RSEAnalyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSEAnalyst
