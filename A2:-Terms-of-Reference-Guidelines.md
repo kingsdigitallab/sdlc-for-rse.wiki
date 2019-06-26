@@ -110,8 +110,30 @@ The matrix below offers some prompts and key questions for effectively completin
 | Example questions and prompts |Check| 
 |--|--|
 |Can the RSE team expect reasonable and equal collaboration with the project team and its members? What can be implemented to mitigate any identified risks?| | 
-
 <br/>
 
+### 2.5 TECHNICAL CONSIDERATIONS section
+
+This section should summarise the technical constraints of the project.
+
+| Example questions and prompts |Check| 
+|--|--|
+|Does the potential partner require that a particular software solution is used? If so, why?| |
+|Does a finished resource need to be hosted externally?| |
+|What level of use/traffic should be planned for?| |
+|Are there data standards, either _de facto_ or _de jure_, that the resource must comply with? What are they?| |  
+
+### 2.6 IMPACT section
+
+This section encourages consideration of the likely impact of the research project and may help to inform a collective decision about whether or not the RSE team should pursue the project.
+
+### 2.7 RELATED RESOURCES section
+
+As is the nature of research projects, many months may pass between meetings or waiting for the right funding call to come along. Staff may change, or similar projects may crop up. Researchers approaching the RSE Lab will often have had time to reflect on many different approaches to their research questions and can be valuable way of keeping up with the state-of-the-art in many different domains.
+
+| Example questions and prompts |Check| 
+|--|--|
+|What other online resources most closely represent the aims of this project?| |
+|What research papers or other publications might help the non-domain expert become acquainted with the research topic? | |
 
 [RSEAnalyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSEAnalyst
