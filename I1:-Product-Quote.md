@@ -14,7 +14,7 @@ Product Quote  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nb
 | **Department or Client organisation** | ---------- |
 | **Funder & Scheme** | ---------- |
 | **Size of overall grant** | ---------- |
-| **Validity** | _Depending on the funding scheme and workflow, this quote expires in: (1) 6 calendar months if the quote is to be used in a funding application; (2) in 3 calendar months if the funding is already secured. If submission to the funding body has not occurred within 6 calendar months, or in the case of private/secured funding, KDL development work has not commenced within 3 calendar months, the costs quoted here may need to be revised at the discretion of_ [Lab name].|
+| **Validity** | _Depending on the funding scheme and workflow, this quote expires in: (1) 6 calendar months if the quote is to be used in a funding application; (2) in 3 calendar months if the funding is already secured. If submission to the funding body has not occurred within 6 calendar months, or in the case of private/secured funding, KDL development work has not commenced within 3 calendar months, the costs quoted here may need to be revised at the discretion of_ [RSE Team].|
 
 <br/>
 
@@ -41,6 +41,8 @@ _**Please note:** [institution-name-here] commits to delivering the must have re
 <br/><br/>
 
 ## DEVELOPMENT APPROACH 
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 The project will make use of the server infrastructure available at [institution-name-here] for storing the data, and hosting and publishing the resources mentioned above, for the duration of the project and any inclusive period of hosting and maintenance (normally a period of five years, if the project is funded by one of the main research funding bodies). At the end of the support period [institution-name-here] will discuss options for ongoing archiving, maintenance and/or preservation, as outlined in the ‘Forward Planning’ section, below, and develop a Service Level Agreement (SLA) to define ongoing management of the website. The infrastructure is based on VMware virtualisation technology and is current, and is regularly upgraded to ensure sustained levels of performance and reliability. A dedicated full time member of staff is responsible for the management of server infrastructure, backed up by [institution-name-here] institutional Information Technology Services department. Daily backup procedures are in place, with each backup being retained for 30 days. Backups can be used not only for data recovery but also to fully recover a virtual server into an operational state.
 <br/><br/>
 
@@ -48,20 +50,28 @@ The project will make use of the server infrastructure available at [institution
 <br/><br/>
 
 ## MANAGEMENT APPROACH
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 Work will progress using an Agile methodology, whereby the project Analyst will manage the scope of requirements and work is performed in a series of targeted, dedicated timeboxes. 
 <br/><br/>
 
 ## OBLIGATIONS
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 In accepting this quote, the PI (or project equivalent) accepts responsibility for ensuring that feedback requested by [RSE Team] during the development phase is provided in a timely manner. Failing to respond to requests for user testing and review may jeopardise [RSE Team's] ability to deliver to agreed timescales and may impact the delivery of individual requirements. Project teams should nominate a primary and secondary contact to minimise any risk that urgent requests for feedback are not acknowledged and responded to quickly.
 
 During normal development time, [RSE Team] require that requests for feedback are acted on within [x] day(s) of the request being made. During the change freeze period prior to project completion, [RSE Team] require that feedback is received within [y] day(s) of being requested.
 
 ## LICENSING APPROACH
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 ### Software
 Unless otherwise specified or agreed with commissioning partners, legal copyright for software developed by [institution-name-here] lies with [institution-name-here]. [Institution-name-here] makes any project application source code freely accessible at [[institution-name-here]’s GitHub repository](https://github.com/[RSE Team repository]/). Unless otherwise specified, users can download this material and reuse it under the terms of the [MIT License](https://opensource.org/licenses/MIT).
 <br/>
 
 ### Research data and content
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 With respect to project datasets and other research content, project data are usually released gradually over the course of the project period under a licence agreed with partners. [Institution-name-here] can offer advice and recommends an open attribution licence (such as https://creativecommons.org/licenses/by-nc/4.0/) whenever possible; however, it is the Principal Investigator’s responsibilities to comply with funding schemes requirements as appropriate. 
 <br/>
 
@@ -69,6 +79,8 @@ If agreed as part of archiving and sustainability planning for a project, [insti
 <br/><br/>
 
 ## CREDITS, CITATION AND IDENTIFIERS
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 [institution-name-here] contribution to scholarly outputs and other research products should be credited appropriately. Here are [institution-name-here] recommendations and practices:
 
 * Responsibility of the PI: ‘About’ page with names of [institution-name-here] team members and roles in the project’; ‘How to cite this website’ section.
@@ -77,15 +89,23 @@ If agreed as part of archiving and sustainability planning for a project, [insti
 <br/><br/>
 
 ## FORWARD PLANNING
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 If outputs from the work quoted for here will include an online resource and/or digital data, then [institution-name-here] will contact the partner(s) in good time before completion of the work to discuss available post-completion options. These options are summarized below. <br/>
 
 ### Web Hosting and Infrastructure Service Level Agreement (SLA)
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 If the output is an online resource, after delivery and sign-off of the final increment [institution-name-here] can - if required - host the resource on [institution-name-here]’s server infrastructure under a Service Level Agreement (SLA). Please note that if the work quoted for here is carried out under a grant from a major funding agency, the costings include a five-year post-funded-period SLA for [institution-name-here] hosting and maintenance by default. <br/>
 
 ### Archiving and Sustainability
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 If the output is an online resource and either [institution-name-here] hosting is not required or the resource has reached end-of-life, [institution-name-here] will discuss available archiving options with the project partners during the requirements gathering phase. Such options might include, for example, generating a static site from the resource or packaging the resource in a suitable container for transferral to another host. [institution-name-here] will contact the project owner before the SLA expires, to remind them of their options, help them seek additional funding, or scope their chosen archiving option. When an option is chosen, then [institution-name-here] will draw up a Statement of Work specifying the requirements and costings for the work involved to be agreed and signed-off by the partner, and discuss funding options with the partner.  Note that code created as part of the project will also be accessible on the Github-based repository that [institution-name-here] will set up as part of the development process. <br/>
 
 ### Research Data Management
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 As a major research institution [institution-name-here] treats preserving and promulgating research data as a high priority. It has an official Research Data Management Policy and to support the policy the [institution-name-here] library service has established a comprehensive Research Data Management service (RDMS) including facilities for depositing project-generated data and metadata. If outputs from the work quoted for here include digital data appropriate for deposit in the [institutional] RDMS and the partner wishes to use that service, then [institution-name-here] can provide help and advice with respect to preparing and depositing the data. Please note that if the work quoted for here is to be carried out under a grant from a major funding agency, then the costings include one day of [institution-name-here] assistance with RDMS work by default. <br/>
 
 At the end of the project, data which supports published research and/or has long term value will be deposited via the Library with the [institution-name-here] RDM System to ensure long term preservation and accessibility. [institution-name-here] is committed to preserving research data for a minimum of five years after the end of the project. Where there are no restrictions on data sharing, datasets deposited with King’s will be issued with a DOI. A metadata record for the dataset will also be published in the university’s data catalogue to further increase discoverability and impact.
@@ -101,10 +121,12 @@ At the end of the project, data which supports published research and/or has lon
 | TOTAL (note the set up/development of a website is not included | | -----<sup name="a2">[2](#f2)</sup> |
 
 <br/><br/>
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
 _<b name="f1">1</b> These costs were derived from preliminary discussions with the client about their high level requirements. Detailed costings are available on request. [institution-name-here]’s software development process follows Agile best practice in revisiting budget requirements on a regular basis, in close consultation with the client, as work proceeds. [↩](#a1)_
 <br/><br/>
 <br/><br/>
-_<b name="f2">2</b> The costs quoted in this document will remain valid providing that the project funding application is submitted to the funding body within 6 calendar months of this Product Quote being sent. If the project funding is privately sourced, or funding is already secured the costs quoted in this document will remain valid for 3 calendar months. If submission to the funding body has not occurred within 6 calendar months, or in the case of private/secured funding, KDL development work has not commenced within 3 calendar months, the costs quoted here may need to be revised at the discretion of KDL’s Director [↩](#a2)_
+_<b name="f2">2</b> The costs quoted in this document will remain valid providing that the project funding application is submitted to the funding body within 6 calendar months of this Product Quote being sent. If the project funding is privately sourced, or funding is already secured the costs quoted in this document will remain valid for 3 calendar months. If submission to the funding body has not occurred within 6 calendar months, or in the case of private/secured funding, KDL development work has not commenced within 3 calendar months, the costs quoted here may need to be revised at the discretion of [RSE Team's] Director [↩](#a2)_
 <br/><br/>
 
 ## APPROVAL
@@ -118,7 +140,9 @@ _<b name="f2">2</b> The costs quoted in this document will remain valid providin
 <br/><br/>
 
 ## TERMS & CONDITIONS
-**These T&Cs are an example which you should review from your institution's perspective before including them in your own documentation. KDL cannot be held responsible for omissions or errors.**
+_**Sample boilerplate text, please edit as appropriate:**_
+<br/>
+**These T&Cs are an example which you should review from your institution's perspective before including them in your own documentation. [RSE Team and parent institution] cannot be held responsible for omissions or errors.**
 <br/>
 
 ### The Services
