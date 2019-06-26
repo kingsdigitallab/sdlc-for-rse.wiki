@@ -1,0 +1,15 @@
+## 1. Purpose of the Product Quote document
+
+The Product quote is the first document in a standard project lifecycle that is for an external audience.
+
+The Product Quote will form the basis of the contract under which development work will be undertaken by the RSE Team. As such, the suggested language is necessarily legalistic and comprehensive. Typically the Product Quote will be authored by the same team member (typically an Analyst) who authored the Feasibility study. This document makes extensive use of _boilerplate_ text segments as many of the obligations and protocols governing one project will be similar for many others.
+
+The text should be composed in such a way that, wherever possible, a project PI preparing a funding application can make direct use of the prose in the appropriate sections fo their funding application, albeit with some guidance from the RSE team.
+
+From a workload point of view much of what was prepared for the [Feasibilty](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility) report can be reused in the Product Quote. It will be appropriate however to edit out some of the more discursive elements and ensure a professional tone.
+
+## 2. Completing the Product Quote
+
+
+
+
