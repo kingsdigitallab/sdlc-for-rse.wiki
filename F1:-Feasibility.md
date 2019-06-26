@@ -87,11 +87,11 @@ _NB. give costings in two forms: (1) with a breakdown of roles, FTE percentages,
 | Web application| | | | 		
 | Administration | | | | 		
 | Infrastructure | | | |
-| | years 1- | | |	
-| | years | | | 	
+| SLA |  | | |		
 | | | TOTAL | | 		
 | | | % of overall bid | |
-<br/><br/>
+
+<br/>
 
 ## RELATED RESOURCES
 If applicable, a list of links to other documents or resources
