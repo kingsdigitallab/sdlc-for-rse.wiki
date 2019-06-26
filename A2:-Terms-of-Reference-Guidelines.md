@@ -1,5 +1,3 @@
-# Terms of Reference Guidelines
-
 ## 1. Purpose of the document
 
 The Terms of Reference (ToR) document is created based on initial contact with the potential partner(s). It can be produced by any member of the Research Software Engineering (RSE) team, though it will usually be created by the team member occupying the [Research Software Analyst][RSEAnalyst] (RSA) role. It is not intended to be a customer facing document but rather a record for the RSE team of the main requirements identified in the project and it will be used for regular referral during the early stages of the project.
