@@ -20,6 +20,7 @@ A sample agenda might follow this structure:
 
 2. Discuss active projects approaching [**Change Freeze**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary)
 
+3. Review progress of projects in [**Pre-project**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary) stage
 
 
 
