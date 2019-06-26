@@ -15,4 +15,6 @@ From a workload point of view much of what was prepared for the [Feasibility](ht
 This section is intended to provide a summary of the research project's goals and methodologies and may also include some relevant formative information about the origin of the project. Most importantly it gives the commissioning Research team another opportunity to ensure that their needs have been understood and correct any omissions or errors. Typically this content can be mostly reused from the ToR and the Feasibility report.
 <br/>
 
+### 2.2. REQUIREMENTS section
 
+In practice this section should be directly transferable from the Feasibility document, having been exhaustively reviewed by members of the RSE team. 
