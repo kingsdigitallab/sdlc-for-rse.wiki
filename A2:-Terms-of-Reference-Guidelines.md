@@ -19,25 +19,25 @@ This section of the ToR is for recording an outline of the high-level concept(s)
 The matrix below offers some prompts and key questions for completing this section effectively. It is not intended to be exhaustive but instead aims to stimulate conversation during the initial meetings.
 <br/>
 
-| Example questions and prompts | Check | | 	 
-|--|--|--|
-| What knowledge domains are being explored? | | | 	  	 
-| What disciplines does the research draw on? | | | 	  	 
-| What data sources are being considered for use? | | |  	 
-| Which established methodologies will be used? | | |  	 
-| What skills are needed within the project team? | | |  	 
-| What concrete outputs are anticipated to come from the research? | | |  	 
-| How is the project team structured in terms of institutions, responsibilities and leadership? | | |  	 
-| What other organisations are involved? | | |  	 
-| What level of funding is secured? | | |  	 
-| Who are the intended audiences for the project? | | | 	  	 
-| How will the intended audiences interact with the research outputs? | | |  	 
-| What is the time span for the project? Submission deadlines? Commencement? | | |  	 
-| What expectations are there for the project beyond the funded period?| | |  	 
-| What sort of archiving should be planned for? | | |  	 
-| **Prompts for further feedback after the meeting:** | | |  	 
-| _Ask the team to describe a number of [user journeys](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Glossary_of_terms.md/#user-journeys) through the project outputs_ | | |	  	 
-| _Encourage them to provide a 1 or 2 sentence elevator pitch to focus their vision_ | | |
+| Example questions and prompts | Check | 
+|--|--|
+| What knowledge domains are being explored? | |   	 
+| What disciplines does the research draw on? | |   	 
+| What data sources are being considered for use? | | 	 
+| Which established methodologies will be used? | | 
+| What skills are needed within the project team? | | 	 
+| What concrete outputs are anticipated to come from the research? | |  
+| How is the project team structured in terms of institutions, responsibilities and leadership? | | 
+| What other organisations are involved? | | 
+| What level of funding is secured? | |  
+| Who are the intended audiences for the project? | | 	  	 
+| How will the intended audiences interact with the research outputs? | | 	 
+| What is the time span for the project? Submission deadlines? Commencement? | |  
+| What expectations are there for the project beyond the funded period?| | 
+| What sort of archiving should be planned for? | | 
+| **Prompts for further feedback after the meeting:** | | 
+| _Ask the team to describe a number of [user journeys](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Glossary_of_terms.md/#user-journeys) through the project outputs_ | | 	 
+| _Encourage them to provide a 1 or 2 sentence elevator pitch to focus their vision_ | |
 
 <br/><br/>
   	 
@@ -48,21 +48,21 @@ This section provides a space to record information that can feed into decision 
 The matrix below offers a selection of helpful prompts which can guide the RSE team when making a decision about whether to proceed to the **Feasibility** stage.
 <br/>
 
-| Example questions and prompts | Check | |
-|--|--|--| 	 
-| Have the RSE team had previous experience of working with this project team or members of the team? | | | 	  	 
-| Will the project team fully engage with the SDLC processes? | | | 
-| What previous work (if any) is being built upon? | | |  	 
-| Has previous work in this area failed to produce quality research? If so, why? | | |  	 
-| Is there an existing resource upon which this new work depends? | | |  	 
-| What distinguishes this research as particularly ambitious or innovative? | | |  	 
-| Does the project align with current internal goals and strategies? | | |  	 
-| Does the project align with internal research interests? | | |  	 
-| Does the RSE team have access to the necessary expertise to fulfil the project requirements? | | |	  	 
-| How amenable to digitisation are the data sources being proposed? | | |  	 
-| How amenable to archiving is the project being proposed? | | |  	 
-| Are the ambitions of the team realistic? | | |	 
-| Does the project present ethical concerns? | | |
+| Example questions and prompts | Check | 
+|--|--|	 
+| Have the RSE team had previous experience of working with this project team or members of the team? | | 	  	 
+| Will the project team fully engage with the SDLC processes? | | 
+| What previous work (if any) is being built upon? | | 
+| Has previous work in this area failed to produce quality research? If so, why? | | 	 
+| Is there an existing resource upon which this new work depends? | | 	 
+| What distinguishes this research as particularly ambitious or innovative? | | 	 
+| Does the project align with current internal goals and strategies? | | 
+| Does the project align with internal research interests? | | 
+| Does the RSE team have access to the necessary expertise to fulfil the project requirements? | |   	 
+| How amenable to digitisation are the data sources being proposed? | | 
+| How amenable to archiving is the project being proposed? | |  
+| Are the ambitions of the team realistic? | |
+| Does the project present ethical concerns? | |
 
  <br/><br/>
 
@@ -84,19 +84,19 @@ _**Won’t Have** requirements are those that are aspirational in nature but pre
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive, but aims to stimulate internal conversation in a productive way.
 <br/>
 
-| Example questions and prompts | Check | |
-|--|--|--| 	 
-| Will the project require dedicated infrastructure? | | |	  	 
-| What key services will any dedicated infrastructure need to provide? e.g. Image server, Web server, High Powered Computer etc. | | |
-| How much storage is likely to be required for any source materials? | | |  	 
-| Does the project require a website? If so, what is its primary purpose? e.g. Dissemination, Research platform etc. | | |  	 
-| Does the project require bespoke data structures? If so, which forms are most suitable? e.g relational database, graph database, XML etc. | | | 	 
-| Are there domain specific conventions and standards that must be observed, such as metadata standards formats, ontologies etc? | | |  	 
-| What are the design requirements of the website? e.g. a landmark resource with a strong brand identity, or limited brand identity with a focus on specialist functionality, or a completely standard backend interface which will only ever be used by the project team etc. | | |  	 
-| For a web resource or stand-alone piece of software, what are the key user interactions that should be possible? e.g. textual search, faceted search, free browsing, data entry, moderated contributions from the public, forums, map visualisations, data visualisations, API etc. | | |
-| Will the resource draw upon third-party data or resources? | | |  	 
-| Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc. | | |  	 
-| **When this list of requirements is completed, attempt to prioritise the items using the MoSCoW classification described above** | | |  	 
+| Example questions and prompts | Check | 
+|--|--|
+| Will the project require dedicated infrastructure? | |   	 
+| What key services will any dedicated infrastructure need to provide? e.g. Image server, Web server, High Powered Computer etc. | | 
+| How much storage is likely to be required for any source materials? | |  	 
+| Does the project require a website? If so, what is its primary purpose? e.g. Dissemination, Research platform etc. | | 
+| Does the project require bespoke data structures? If so, which forms are most suitable? e.g relational database, graph database, XML etc. | | 
+| Are there domain specific conventions and standards that must be observed, such as metadata standards formats, ontologies etc? | | 
+| What are the design requirements of the website? e.g. a landmark resource with a strong brand identity, or limited brand identity with a focus on specialist functionality, or a completely standard backend interface which will only ever be used by the project team etc. | |  
+| For a web resource or stand-alone piece of software, what are the key user interactions that should be possible? e.g. textual search, faceted search, free browsing, data entry, moderated contributions from the public, forums, map visualisations, data visualisations, API etc. | | 
+| Will the resource draw upon third-party data or resources? | |  
+| Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc. | |   	 
+| **When this list of requirements is completed, attempt to prioritise the items using the MoSCoW classification described above** | | 
 
 <br/><br/>
 
@@ -107,9 +107,9 @@ This section attempts to direct early planning decisions toward possible difficu
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive, but aims to stimulate internal conversation in a productive way.
 <br/>
 
-| Example questions and prompts |Check| | 
-|--|--|--| 
-|Can the RSE team expect reasonable and equal collaboration with the project team and its members? What can be implemented to mitigate any identified risks?| | |
+| Example questions and prompts |Check| 
+|--|--|
+|Can the RSE team expect reasonable and equal collaboration with the project team and its members? What can be implemented to mitigate any identified risks?| | 
 
 <br/>
 
