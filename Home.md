@@ -49,6 +49,6 @@ Links within these documents may direct the user to:
 
 The typical steps of the SDLC in practice can be concisely represented in a flow diagram but detailed information about each stage will be provided elsewhere.
 
-
+![SDLC Process](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/SDLC_Process_diagram.jpg)
 
 
