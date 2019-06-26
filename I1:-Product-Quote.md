@@ -51,9 +51,14 @@ The project will make use of the server infrastructure available at [institution
 Work will progress using an Agile methodology, whereby the project Analyst will manage the scope of requirements and work is performed in a series of targeted, dedicated timeboxes. 
 <br/><br/>
 
+## OBLIGATIONS
+In accepting this quote, the PI (or project equivalent) accepts responsibility for ensuring that feedback requested by [RSE Team] during the development phase is provided in a timely manner. Failing to respond to requests for user testing and review may jeopardise [RSE Team's] ability to deliver to agreed timescales and may impact the delivery of individual requirements. Project teams should nominate a primary and secondary contact to minimise any risk that urgent requests for feedback are not acknowledged and responded to quickly.
+
+During normal development time, [RSE Team] require that requests for feedback are acted on within [x] day(s) of the request being made. During the change freeze period prior to project completion, [RSE Team] require that feedback is received within [y] day(s) of being requested.
+
 ## LICENSING APPROACH
 ### Software
-Unless otherwise specified or agreed with commissioning partners, legal copyright for software developed by [institution-name-here] lies with [institution-name-here]. [Institution-name-here] makes any project application source code freely accessible at [[institution-name-here]’s GitHub repository](https://github.com/kingsdigitallab/). Unless otherwise specified, users can download this material and reuse it under the terms of the [MIT License](https://opensource.org/licenses/MIT).
+Unless otherwise specified or agreed with commissioning partners, legal copyright for software developed by [institution-name-here] lies with [institution-name-here]. [Institution-name-here] makes any project application source code freely accessible at [[institution-name-here]’s GitHub repository](https://github.com/[RSE Team repository]/). Unless otherwise specified, users can download this material and reuse it under the terms of the [MIT License](https://opensource.org/licenses/MIT).
 <br/>
 
 ### Research data and content
