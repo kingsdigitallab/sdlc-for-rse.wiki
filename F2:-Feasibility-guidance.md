@@ -27,13 +27,13 @@ Unlike the Terms of Reference document, the Feasibility must be peer reviewed in
 
 This section requires a considered justification for the project from strategic perspective. This section must demonstrate that the project has research value and is in alignment with the strategic goals of the RSE team and the wider institutions involved. The content of this section might borrow considerably from the completed Terms of Reference document, in particular the Background Context section.
 
-| Example Questions and prompts	| Check | |
-|--|--|--|
-|What distinguishes this research as particularly ambitious or innovative? | | |	
-|Does the project align with current internal goals and strategies?| | |
-|Does the project align with internal research interests?| | |
-|Does the project offer an opportunity to engage with new technology and approaches?| | |
-|Does the project offer an opportunity to develop a mutually beneficial strategic relationship with an interesting partner?| | |
+| Example Questions and prompts	| Check |
+|--|--|
+|What distinguishes this research as particularly ambitious or innovative? | | 
+|Does the project align with current internal goals and strategies?| | 
+|Does the project align with internal research interests?| | 
+|Does the project offer an opportunity to engage with new technology and approaches?| | 
+|Does the project offer an opportunity to develop a mutually beneficial strategic relationship with an interesting partner?| | 
 
 ### 2.2 REQUIREMENTS section
 
@@ -44,26 +44,26 @@ Could Have requirements (C) are those that provide marginal improvements in work
 Would Have requirements (W) are those that are likely to be aspirational in nature but present significant technical and practical obstacles given the timeframe and funding proposed. They may present very marginal benefits to the overall project goal, or may be more suited to follow on research pending the successful completion of the initial project.
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive but aims to stimulate internal conversation in a productive way.
 
-|Example Questions and prompts	| Check | |
-|--|--|--|
-|Will the project require dedicated infrastructure? If so, where will it be hosted?| | |
-|What key services will any dedicated infrastructure need to provide? e.g. Image server, Web server, High Powered Computing etc.| | |
-|How much disk storage is likely to be required?| | |
-|Is there a minimum appropriate technical specification for the infrastructure?| | |
-|Does the project require a website? If so, list the essential user actions that must be accomplished.| | |
-|What are the key user interactions that should be possible? e.g. textual search, faceted search, free browsing, data entry, moderated contributions, forums, map visualisations, data visualisations, API etc?| | |
-|Does the project require bespoke data structure? If so, which forms are most suitable? e.g relational database, graph database, XML etc.| | |
-|Are there domain specific conventions and standards that must be observed, such as data formats, ontologies etc?| | |	
-|What are the design requirements of the website? e.g. a landmark resource with a strong brand identity, limited brand identity with a focus on specialist functionality, or a completely standard backend interface which will only be used by the project team etc.| | |
-|Will the resource draw upon third-party data or resources?| | |
-|Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc.| | |
+|Example Questions and prompts	| Check | 
+|--|--|
+|Will the project require dedicated infrastructure? If so, where will it be hosted?| | 
+|What key services will any dedicated infrastructure need to provide? e.g. Image server, Web server, High Powered Computing etc.| | 
+|How much disk storage is likely to be required?| | 
+|Is there a minimum appropriate technical specification for the infrastructure?| | 
+|Does the project require a website? If so, list the essential user actions that must be accomplished.| | 
+|What are the key user interactions that should be possible? e.g. textual search, faceted search, free browsing, data entry, moderated contributions, forums, map visualisations, data visualisations, API etc?| | 
+|Does the project require bespoke data structure? If so, which forms are most suitable? e.g relational database, graph database, XML etc.| | 
+|Are there domain specific conventions and standards that must be observed, such as data formats, ontologies etc?| | 
+|What are the design requirements of the website? e.g. a landmark resource with a strong brand identity, limited brand identity with a focus on specialist functionality, or a completely standard backend interface which will only be used by the project team etc.| | 
+|Will the resource draw upon third-party data or resources?| | 
+|Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc.| | 
 Categorise these requirements into the MoSCoW classification	
 
 ## 2.3 SOLUTION ARCHITECTURE DEFINITION section
 This section should provide an overview of the stack of technologies to employed and justification for their applicability. 
 
-|Actions|Check| |
-|--|--|--|
+|Actions|Check| 
+|--|--|
 |For each requirement, specify the technological solution suggested.| |	
 |If possible, suggest a fallback solution for each requirement.	| |
 |Make clear the level of RSE team experience in building solutions from the suggested software stack.| |
