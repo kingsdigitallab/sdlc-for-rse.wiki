@@ -18,7 +18,7 @@ A sample agenda might follow this structure:
 1. Project Manager or Director outlines the current funding situation with regard to targets and resources
 - This allows the rest of the meeting to take place so that all participants have a good understanding of potential resource bottlenecks, the volume of small, medium and large projects on the horizon, their relative chances of successful funding
 
-2. Discuss active projects approaching [**Change Freeze**](https://github.com/kingdigitallab/sldc-for-rse/wiki/glossary)
+2. Discuss active projects approaching [**Change Freeze**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary)
 
 
 
