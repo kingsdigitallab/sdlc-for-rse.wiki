@@ -13,7 +13,7 @@ The PP meeting format allows the whole team to discuss each project based on:
 - organisational goals and targets
 - direct experience with similar projects or potential partners
 
-A sample agenda might follow this structure:
+_A sample agenda might follow this structure:_
 
 1. Project Manager or Director outlines the current funding situation with regard to targets and resources
 - This allows the rest of the meeting to take place so that all participants have a good understanding of potential resource bottlenecks, the volume of small, medium and large projects on the horizon, their relative chances of successful funding
