@@ -12,6 +12,8 @@ Terms of Reference  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp
 | **Participants** | ---------- | 
 | **Funding (W Dates)** | ---------- | 
 
+**_For guidance in completing this documentation stage please see the [ToR guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines)_** 
+
 <br>
 
 ## OVERVIEW
