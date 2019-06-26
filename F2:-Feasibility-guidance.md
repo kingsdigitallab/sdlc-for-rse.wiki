@@ -108,3 +108,10 @@ _Where funders require, [RSE Team] makes full provision for hosting and maintain
 ### 2.8 COSTINGS section
 
 For the purposes of peer review it is recommended that the estimated costs should be itemised as clearly as possible. There is generally no need for this fine level of detail in the final Product Quote but it is essential to keep a clear record of cost calculations, for reasons of transparency, audit, and future planning.
+
+## 3. REVIEW section
+
+### 3.1. Iterative review
+
+### 3.2. Sign off
+
