@@ -47,4 +47,8 @@ Links within these documents may direct the user to:
 
 ### 2. SDLC Stages and Processes
 
-The SDLC can be concisely represented in a flow diagram, but separate details will be provided elsewhere.
+The typical steps of the SDLC in practice can be concisely represented in a flow diagram but detailed information about each stage will be provided elsewhere.
+
+
+
+
