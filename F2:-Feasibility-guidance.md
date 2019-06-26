@@ -112,7 +112,13 @@ _Where funders require, [RSE Team] makes full provision for hosting and maintain
 
 For the purposes of peer review it is recommended that the estimated costs should be itemised as clearly as possible. There is generally no need for this fine level of detail in the final Product Quote but it is essential to keep a clear record of cost calculations, for reasons of transparency, audit, and future planning.
 
-## 3. REVIEW section
+### 2.9 FEASIBILITY ASSESSMENT
+
+In practice this section should be completed after stage 3.1 detailed below. It indicates that all relevant information and all relevant expertise has been considered. At this point the RSE team will still have the option of rejecting the project as not feasible.
+
+In the event that the project is technically feasible and strategically desirable, other justifications for proceeding might include significant research impact and the nurturing of institutional relationships.
+
+## 3. APPROVAL section
 
 ### 3.1. Iterative review
 
@@ -125,4 +131,10 @@ Initially the completed Feasibility report should be circulated to:
 It will be rare that a Feasibility is acceptable in its first iteration and there will almost inevitably be recommendations to change time allocations for particular roles, to promote or demote the priority of certain requirements.
 
 ### 3.2. Sign off
+
+In its final iteration the Feasibility should be approved by the RSE team members who helped to refine its content and additionally the RSE team Director
+
+## 4. NEXT STEPS
+
+Typically the next stage of the SDLC would be move on to preparing the Product Quote.
 
