@@ -15,6 +15,8 @@ Feasibility  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp
 | **Funder & Scheme** | ---------- |
 | **Size of overall grant** | ---------- |
 
+
+**_For guidance in completing this documentation stage please see the [ToR guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-Guidelines)_** 
 <br/>
 
 The purpose of this document is to gather information to help decide if the project should be stopped, if unlikely to be viable. The level of detail required is at outline level.
