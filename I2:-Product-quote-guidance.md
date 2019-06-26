@@ -6,10 +6,13 @@ The Product Quote will form the basis of the contract under which development wo
 
 The text should be composed in such a way that, wherever possible, a project PI preparing a funding application can make direct use of the prose in the appropriate sections fo their funding application, albeit with some guidance from the RSE team.
 
-From a workload point of view much of what was prepared for the [Feasibilty](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility) report can be reused in the Product Quote. It will be appropriate however to edit out some of the more discursive elements and ensure a professional tone.
+From a workload point of view much of what was prepared for the [Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility) report can be reused in the Product Quote. It will be appropriate however to edit out some of the more discursive elements and ensure a professional tone.
 
 ## 2. Completing the Product Quote
 
+### 2.1 OVERVIEW section
 
+This section is intended to provide a summary of the research project's goals and methodologies and may also include some relevant formative information about the origin of the project. Most importantly it gives the commissioning Research team another opportunity to ensure that their needs have been understood and correct any omissions or errors. Typically this content can be mostly reused from the ToR and the Feasibility report.
+<br/>
 
 
