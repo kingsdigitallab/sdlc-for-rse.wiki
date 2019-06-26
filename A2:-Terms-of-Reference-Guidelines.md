@@ -137,7 +137,7 @@ As is the nature of research projects, many months may pass between meetings or 
 ## 3. NEXT STEPS
 
 Typically the stage following the preparation of the ToR would be to prepare;
-a) Feasibility report (in the case of new projects)
-b) Statement of Work (in the case of extant projects requiring maintenance or new development)
+- Feasibility report (in the case of new projects)
+- Statement of Work (in the case of extant projects requiring maintenance or new development)
 
 [RSEAnalyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSEAnalyst
