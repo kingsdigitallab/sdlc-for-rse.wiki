@@ -43,6 +43,9 @@ Should Have requirements (S) are those that would significantly improve workflow
 Could Have requirements (C) are those that provide marginal improvements in workflow and may be aesthetic or of tertiary importance to the core research goals.
 Would Have requirements (W) are those that are likely to be aspirational in nature but present significant technical and practical obstacles given the timeframe and funding proposed. They may present very marginal benefits to the overall project goal, or may be more suited to follow on research pending the successful completion of the initial project.
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive but aims to stimulate internal conversation in a productive way.
+<br/>
+
+
 
 |Example Questions and prompts	| Check | 
 |--|--|
@@ -60,8 +63,11 @@ The matrix below offers some prompts and key questions for effectively completin
 Categorise these requirements into the MoSCoW classification	
 
 ## 2.3 SOLUTION ARCHITECTURE DEFINITION section
-This section should provide an overview of the stack of technologies to employed and justification for their applicability. 
+This section should provide an overview of the stack of technologies to employed and justification for their applicability.
 
+### 2.3a ALTERNATIVE SOLUTIONS section
+This subsection should cover in brief the range of technical solutions  considered and a rationale for rejecting them in favour of the solution outlined in the section above should be given.
+ 
 |Actions|Check| 
 |--|--|
 |For each requirement, specify the technological solution suggested.| |	
@@ -99,4 +105,6 @@ This section should additionally consider any requirements the funder might spec
 **_Example boilerplate text:_**
 _Where funders require, [RSE Team] makes full provision for hosting and maintaining the project’s online resource for a period of XX years beyond the funded period. This provision is included in the costings, and will be formalised in a Service Level Agreement (‘SLA’) that will be signed by [RSE Team]  and the project partners prior to the end of the funded period. Six months before the end of the initial SLA [RSE Team] will contact the partners to discuss available options, including ongoing maintenance under a new SLA, archiving and/or preservation to ensure the project is properly managed even in the event ongoing funding is unavailable._
 
+### 2.8 COSTINGS section
 
+For the purposes of peer review it is recommended that the estimated costs should be itemised as clearly as possible. There is generally no need for this fine level of detail in the final Product Quote but it is essential to keep a clear record of cost calculations, for reasons of transparency, audit, and future planning.
