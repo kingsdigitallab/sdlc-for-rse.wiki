@@ -42,10 +42,13 @@ Must Have requirements  (M) are those that would compromise the rationale of the
 Should Have requirements (S) are those that would significantly improve workflow and reduce inconvenience for users attempting to achieve a core goal of the research. Additionally, these requirements, if not directly applicable to a particular M requirement, may be of secondary importance to the core research goals.
 Could Have requirements (C) are those that provide marginal improvements in workflow and may be aesthetic or of tertiary importance to the core research goals.
 Would Have requirements (W) are those that are likely to be aspirational in nature but present significant technical and practical obstacles given the timeframe and funding proposed. They may present very marginal benefits to the overall project goal, or may be more suited to follow on research pending the successful completion of the initial project.
-The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive but aims to stimulate internal conversation in a productive way.
+
 <br/>
+For the purposes of review and planning it can be very helpful to give an indication of the RSE Roles time allocation in each requirement identified. Typically, the notation A = Analyst, D = Developer, U = UI/UX, S = Systems, P = Project Manager can be very useful for a reviewer to judge whether or not sufficient time is allocated for the tasks planned. Additionally, beyond describing the high level requirements it may be necessary to provide some practical examples of how certain functional requirements might work.
 
+The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive but aims to stimulate internal conversation in a productive way.
 
+<br/>
 
 |Example Questions and prompts	| Check | 
 |--|--|
@@ -112,6 +115,14 @@ For the purposes of peer review it is recommended that the estimated costs shoul
 ## 3. REVIEW section
 
 ### 3.1. Iterative review
+
+Initially the completed Feasibility report should be circulated to:
+- Another RSE Analyst (not the document author)
+- RSE Developer
+- RSE UI/UX Designer
+- RSE Project Manager
+
+It will be rare that a Feasibility is acceptable in its first iteration and there will almost inevitably be recommendations to change time allocations for particular roles, to promote or demote the priority of certain requirements.
 
 ### 3.2. Sign off
 
