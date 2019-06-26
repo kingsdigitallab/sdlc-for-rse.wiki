@@ -115,7 +115,7 @@ At the end of the project, data which supports published research and/or has lon
 
 | | | |
 |--|--|--|
-| Development description | x days over y months | ----- |
+| [Development description] | x days over y months | ----- |
 | Administration | x days over y months | ----- |
 | Infrastructure | Post-project archival strategy (0.5 day assistance with RDMS deposit and Internet Archive snapshot) | ----- |
 | TOTAL (note the set up/development of a website is not included | | ----- |
