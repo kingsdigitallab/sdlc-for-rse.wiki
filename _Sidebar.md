@@ -21,6 +21,7 @@
         * [Project Planning][pp_meeting]
 * [Research Software Roles][RSE_Roles]
     * [RS Analyst][RS_Analyst]
+    * [RS Engineer][RS_engineer]
     * [RS Project Manager][RS_projectmanager]
     * [RS Director][RS_Director]
 * [Glossary][glossary_terms]
@@ -38,6 +39,7 @@
 [RS_Director]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Director
 [RS_projectmanager]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-manager
 [RS_Analyst]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
+[RS_engineer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-engineer
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
