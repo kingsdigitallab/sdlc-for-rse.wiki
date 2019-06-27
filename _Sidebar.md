@@ -20,7 +20,7 @@
     * Meetings
         * [Project Planning][pp_meeting]
 * [Research Software Roles][RSE_Roles]
-    * [RS Analyst][RSE_Analyst]
+    * [RS Analyst][RS_Analyst]
     * [RS Project Manager][RS_projectmanager]
     * [RS Director][RS_Director]
 * [Glossary][glossary_terms]
