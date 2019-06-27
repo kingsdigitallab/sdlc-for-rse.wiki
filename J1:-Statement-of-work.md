@@ -33,8 +33,9 @@ During normal development time, [RSE team]  require that requests for feedback a
 
 In the table below requirements are labelled using an industry-standard approach known as ‘MoSCoW’ where:
 M = must have; S = should have; C = could have; W = won’t have this time
-Note: where it seems sensible,  you may want to create separate lists for different categories such as ‘Bugs’, ‘Minor Change’, ‘Maintenance’ etc
-Please note: KDL commits to delivering the must have requirements.  Delivery of should have and could have requirements will be dependent upon budgetary and time constraints following the delivery of must have requirements. This model allows the development team to prioritise requirements, as software development is inevitably iterative and evolves in the face of project understanding and external factors. 
+**Note:** where it seems sensible,  you may want to create separate lists for different categories such as ‘Bugs’, ‘Minor Change’, ‘Maintenance’ etc
+<br/>
+_**Please note:** [RSE team] commits to delivering the must have requirements.  Delivery of should have and could have requirements will be dependent upon budgetary and time constraints following the delivery of must have requirements. This model allows the development team to prioritise requirements, as software development is inevitably iterative and evolves in the face of project understanding and external factors. _
 
 | ID | Priority  | Description | Days (estimated) |
 |--- | --- | -- | -- |
@@ -42,3 +43,4 @@ Please note: KDL commits to delivering the must have requirements.  Delivery of 
 |02|S|| | 
 |03|C|| | 
 |04|W|| | 
+|||Total estimated days|eg:<br> A xx <br> D xx <br> U xx <br> S xx | 
