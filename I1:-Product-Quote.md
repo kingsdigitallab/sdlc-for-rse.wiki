@@ -145,7 +145,7 @@ _**Sample boilerplate text, please edit as appropriate:**_
 <br/>
 
 ### The Services
-The services supplied under this Agreement to fulfil the attached Product Quote (the ‘Services’) are provided by [institution-name-here], acting through one of its academic departments, King’s Digital Lab. <br/>
+The services supplied under this Agreement to fulfil the attached Product Quote (the ‘Services’) are provided by [institution-name-here], acting through one of its academic departments, [RSE team]. <br/>
  
 [institution-name-here] shall carry out the Services in accordance with Good Industry Practice.  ‘Good Industry Practice’ means standards, practices, methods and procedures conforming to the law and the degree of skill and care, diligence, prudence and foresight that would reasonably and ordinarily be expected from a skilled and experienced person or body engaged in a similar type of undertaking under the same or similar circumstances. <br/>
  
