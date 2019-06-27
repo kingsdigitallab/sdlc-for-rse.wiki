@@ -13,7 +13,7 @@ An RS analyst is the primary point of contact for digital projects assigned to t
 * Assigned academic, laboratory and/or research communities.
 * RSE community.
 
-## SDLC Roles
+### SDLC Roles
 In addition to the core position duties, RS analysts are also likely to contribute to the following Agile Software Development Lifecycle (SDLC) roles (see Appendix A), depending on their personal skillset:
 * Research Software Analyst
 * Project Coordinator
