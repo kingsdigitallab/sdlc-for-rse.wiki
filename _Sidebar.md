@@ -13,6 +13,8 @@
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference]
     * [F2: Feasibility guidance][b2_feasibility]
+    * [I2: Product Quote guidance][i2_pq_guidance]
+    * [J2: Statement of Work guidance][js_SoW_guidance]
 * [Administration][admin]
     * Meetings
         * [Project Planning][pp_meeting]
@@ -49,3 +51,5 @@
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines
 [b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance
+[i2_pq_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance
+[js_SoW_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
