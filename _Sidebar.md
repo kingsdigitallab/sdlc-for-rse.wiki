@@ -20,8 +20,9 @@
     * Meetings
         * [Project Planning][pp_meeting]
 * [Research Software Roles][RSE_Roles]
-    * [RSE Analyst][RSE_Analyst]
-    * [RSE Director][RSE_Director]
+    * [RS Analyst][RSE_Analyst]
+    * [RS Project Manager][RS_projectmanager]
+    * [RS Director][RS_Director]
 * [Glossary][glossary_terms]
 * Other useful documents
     * [SUP Amenability to archiving assessment][SUP_Archives]
@@ -34,8 +35,9 @@
 [pp_meeting]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Project-planning-meeting
 
 [RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Research-Software-Engineering-roles
-[RSE_Director]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Director
-[RSE_Analyst]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Analyst
+[RS_Director]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Director
+[RS_projectmanager]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-manager
+[RS_Analyst]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
