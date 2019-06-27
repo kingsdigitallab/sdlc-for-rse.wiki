@@ -56,6 +56,7 @@ TOTAL COST FOR ESTIMATED DAYS: XX * [RSE team day rate] = £
 |[RSE Director]||
 
 |Item|Cost|
+|--|--|
 |SoW| £ |
 |VAT| £ |
 |TOTAL| £|
