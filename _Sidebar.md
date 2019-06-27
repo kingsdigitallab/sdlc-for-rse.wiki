@@ -8,6 +8,8 @@
     <!--* [K1: Evolving Solution][k1_evolving_solution]-->
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
+    * [J1: Statement of Work][j1_statement_of_work]
+    * [N1: Infrastructure Service Level Agreement][n1_SLA]
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference]
     * [F2: Feasibility guidance][b2_feasibility]
@@ -40,6 +42,8 @@
 [i1_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote
 [l1_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record
 [k1_evolving_solution]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K1:-Evolving-Solution
+[j1_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work
+[n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/n1:-Infrastructure-Service-Level-Agreement
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
 [p1_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment
 
