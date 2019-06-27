@@ -20,6 +20,7 @@
     * Meetings
         * [Project Planning][pp_meeting]
 * [Research Software Roles][RSE_Roles]
+    * [RSE Analyst][RSE_Analyst]
     * [RSE Director][RSE_Director]
 * [Glossary][glossary_terms]
 * Other useful documents
@@ -34,6 +35,7 @@
 
 [RSE_Roles]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Research-Software-Engineering-roles
 [RSE_Director]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Director
+[RSE_Analyst]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Analyst
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
