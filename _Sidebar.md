@@ -2,9 +2,9 @@
 * [Document templates][templates]
     * [A1: Terms of Reference][a1_reference]
     * [F1: Feasibility][f1_feasibility]
-    * [C1: Business Case][c1_business]
+    <!--* [C1: Business Case][c1_business]-->
     * [I1: Product Quote][i1_product_quote]
-    * [L1: Project Review Record][l1_project_review]
+    <!--* [L1: Project Review Record][l1_project_review]-->
     * [K1: Evolving Solution][k1_evolving_solution]
     * [O1: Budget Overrun][o1_budget_overrun]
     * [P1: Benefits Assessment][p1_benefits_assessment]
