@@ -9,12 +9,13 @@
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
     * [J1: Statement of Work][j1_statement_of_work]
-    * [N1: Infrastructure Service Level Agreement][n1_SLA]
+    * [N1: Infrastructure and Service Level Agreement][n1_SLA]
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference]
     * [F2: Feasibility guidance][b2_feasibility]
     * [I2: Product Quote guidance][i2_pq_guidance]
-    * [J2: Statement of Work guidance][js_SoW_guidance]
+    * [J2: Statement of Work guidance][j2_SoW_guidance]
+    * [N2: Infrastructure and Service Level Agreement][n2_sla_guidance]
 * [Administration][admin]
     * Meetings
         * [Project Planning][pp_meeting]
@@ -52,4 +53,5 @@
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines
 [b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance
 [i2_pq_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance
-[js_SoW_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
+[j2_SoW_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
+[n2_sla_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Infrastructure-and-Service-Level-Agreement
