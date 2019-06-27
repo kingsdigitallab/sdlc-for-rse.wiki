@@ -6,8 +6,10 @@ Throughout this documentation suitable Roles from this list are suggested, for e
 
 With the exception of Director, the allocation of Roles should not suggest a hierarchy but rather an allocation of responsibilities, obligations and expertise.
 
-* [RSE Analyst][analyst] 
-* [RSE Director][director] 
+* [RS Analyst][analyst] 
+* [RS Project Manager][projectmanager]
+* [RS Director][director] 
 
-[analyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Analyst
-[director]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-director
+[analyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
+[projectmanager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-Manager
+[director]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-director
