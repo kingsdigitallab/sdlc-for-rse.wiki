@@ -129,12 +129,12 @@ _<b name="f1">1</b> These costs were derived from preliminary discussions with t
 <br/><br/>
 
 ## APPROVAL
-| | | 
-|--|--|
-| Name | |
-| Role | Director, [institution-name-here] |
-| Signature | | 
-| Date | |
+| | | |
+|--|--|--|
+| Name | ||
+| Role | Director, [institution-name-here] ||
+| Signature | | |
+| Date | ||
 
 <br/><br/>
 
