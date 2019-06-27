@@ -9,5 +9,5 @@ With the exception of Director, the allocation of Roles should not suggest a hie
 * [RSE Analyst][analyst] 
 * [RSE Director][director] 
 
-[analyst] : https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Analyst
+[analyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-Analyst
 [director]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RSE-director
