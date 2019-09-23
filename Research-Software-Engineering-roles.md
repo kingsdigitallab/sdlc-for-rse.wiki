@@ -35,4 +35,4 @@ With the exception of Director, the allocation of Roles should not suggest a hie
 [leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Team-Leader
 [developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Developer
 [tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Tester
-[techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Advisor
+[techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Advisor 
