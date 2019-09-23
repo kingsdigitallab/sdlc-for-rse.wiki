@@ -52,7 +52,7 @@ _**Note 2**: King’s Digital Lab (KDL) is responsible for the security of the a
 | TOTAL TO PAY/YEAR | ----- | ----- | £ |
 | TOTAL TO PAY IN FULL (for contracted period, normally 5 years) | ----- | ----- | £ |
 <br/>
-_*Staff costs for work that is carried out less than once a year are pro-rated._
+* Staff costs for work that is carried out less than once a year are pro-rated.
 <br/><br/>
 
 # REVIEW
@@ -64,7 +64,7 @@ _*Staff costs for work that is carried out less than once a year are pro-rated._
 <br/>
 
 _KDL will make reasonable efforts to contact the signatory to this SLA before it lapses._
-<br/> 
+<br/><br/>
 _KDL offers a range of archiving services for projects that are either at end of life or no longer have the funding to continue their normal levels of service. These range from static but limited online versions of the site, to storage in research data management repositories, and offline archives._
 <br/>
 
