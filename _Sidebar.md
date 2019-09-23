@@ -47,6 +47,7 @@
 [RS_projectmanager]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-manager
 [RS_Analyst]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
 [RS_engineer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-engineer
+[RS_Systems-Manager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Systems-Manager
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
