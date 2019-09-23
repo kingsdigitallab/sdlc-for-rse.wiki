@@ -78,7 +78,7 @@ _* [RSE team] will produce a Service Level Agreement (SLA) to define costs assoc
 
 _* Sample boilerplate text, edit as necessary *_
 [RSE team] offers a range of archiving services for projects that are either at end of life or no longer have the funding to continue their normal levels of service. These range from static but limited online versions of the site, to storage in research data management repositories, and offline archives.
-<br/>
+<br/><br/>
 
 | | | |
 |--|--|--|
