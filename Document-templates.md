@@ -12,6 +12,8 @@ The following documents should be used to record the various stages of the SDLC 
 
 [K1: Evolving Solution](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K1:-Evolving-Solution)
 
+[N1: Web Hosting and Infrastructure Service Level Agreement (SLA)](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA))
+
 [O1: Budget Overrun](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun)
 
 [Q1: Decommissioning Authorisation](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation)
