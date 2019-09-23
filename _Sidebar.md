@@ -32,6 +32,13 @@
     * [RS Project Manager][RS_projectmanager]
     * [RS Director][RS_Director]
     * [RS Systems Manager][RS_systems-manager]
+    * [RS UI/UX Designer][RS_designer]
+    * [RS Project Coordinator][RS_procoordinator]
+    * [RS Technical Coordinator][RS_techcoordinator]
+    * [RS Team Leader][RS_leader]
+    * [RS Developer][RS_developer]
+    * [RS Tester][RS_tester]
+    * [RS Technical Advisor][RS_techadvisor]
 * [Glossary][glossary_terms]
 * Other useful documents
     * [SUP Amenability to archiving assessment][SUP_Archives]
@@ -49,6 +56,13 @@
 [RS_Analyst]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
 [RS_engineer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-engineer
 [RS_systems-manager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Systems-Manager
+[RS_designer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-UI-UX-Designer
+[RS_procoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-Coordinator
+[RS_techcoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Coordinator
+[RS_leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Team-Leader
+[RS_developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Developer
+[RS_tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Tester
+[RS_techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Advisor
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
