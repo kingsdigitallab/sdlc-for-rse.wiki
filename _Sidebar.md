@@ -31,6 +31,7 @@
     * [RS Engineer][RS_engineer]
     * [RS Project Manager][RS_projectmanager]
     * [RS Director][RS_Director]
+    * [RS Systems Manager][RS_systems-manager]
 * [Glossary][glossary_terms]
 * Other useful documents
     * [SUP Amenability to archiving assessment][SUP_Archives]
@@ -47,7 +48,7 @@
 [RS_projectmanager]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-manager
 [RS_Analyst]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
 [RS_engineer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-engineer
-[RS_Systems-Manager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Systems-Manager
+[RS_systems-manager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Systems-Manager
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
