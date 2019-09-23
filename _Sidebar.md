@@ -4,20 +4,22 @@
     * [F1: Feasibility][f1_feasibility]
     <!--* [C1: Business Case][c1_business]-->
     * [I1: Product Quote][i1_product_quote]
-    <!--* [L1: Project Review Record][l1_project_review]-->
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
     * [J1: Statement of Work][j1_statement_of_work]
     * [N1: Infrastructure and Service Level Agreement][n1_SLA]
     * [K1: Evolving Solution][k1_evolving_solution]
-    * [Q1: Decommissioning Authorisation][q1_decommissioning_authorisation]
+    * [Q1: Decommissioning Authorisation][q1_decom_auth]
+    * [L1: Project Review Record][l1_project_review]
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference]
     * [F2: Feasibility guidance][b2_feasibility]
     * [I2: Product Quote guidance][i2_pq_guidance]
     * [J2: Statement of Work guidance][j2_SoW_guidance]
-    * [N2: Infrastructure and Service Level Agreement][n2_sla_guidance]
-    * [K2: Evolving Solution][k2_evolving_solution_guidance]
+    * [N2: Infrastructure and Service Level Agreement guidance][n2_sla_guidance]
+    * [K2: Evolving Solution guidance][k2_evolving_solution_guidance]
+    * [Q2: Decommissioning Authorisation guidance][q2_decom_auth]
+    * [L2: Project Review Record guidance][l2_project_review]
 * [Administration][admin]
     * Meetings
         * [Project Planning][pp_meeting]
@@ -56,7 +58,7 @@
 [j1_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work
 [n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/n1:-Infrastructure-Service-Level-Agreement
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
-[q1_decommissioning_authorisation]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation
+[q1_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation
 [p1_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines
@@ -65,3 +67,5 @@
 [j2_SoW_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
 [k2_evolving_solution_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K2:-Evolving-Solution-guidance
 [n2_sla_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Infrastructure-and-Service-Level-Agreement-guidance
+[q2_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance
+[l2_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record-guidance
