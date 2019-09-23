@@ -40,9 +40,12 @@ Where appropriate, [RSE team] may subcontract a portion of the requirements desc
 
 In the table below requirements are labelled using an industry-standard approach known as ‘MoSCoW’ where:
 M = must have; S = should have; C = could have; W = won’t have this time
+
 **Note:** where it seems sensible,  you may want to create separate lists for different categories such as ‘Bugs’, ‘Minor Change’, ‘Maintenance’ etc.
 <br/>
-_**Please note:** [RSE team] commits to delivering the must have requirements.  Delivery of should have and could have requirements will be dependent upon budgetary and time constraints following the delivery of must have requirements. This model allows the development team to prioritise requirements, as software development is inevitably iterative and evolves in the face of project understanding and external factors. _
+
+_**Please note:** [RSE team] commits to delivering the must have requirements.  Delivery of should have and could have requirements will be dependent upon budgetary and time constraints following the delivery of must have requirements. This model allows the development team to prioritise requirements, as software development is inevitably iterative and evolves in the face of project understanding and external factors._
+<br/>
 
 | ID | Priority  | Description | Days (estimated) |
 |--- | --- | -- | -- |
