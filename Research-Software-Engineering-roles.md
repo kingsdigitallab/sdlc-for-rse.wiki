@@ -28,7 +28,7 @@ With the exception of Director, the allocation of Roles should not suggest a hie
 [designer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-UI-UX-Designer
 [procoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-Coordinator
 [techcoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Coordinator
-[leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-leader
+[leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Team-Leader
 [developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-developer
 [tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-tester
 [techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-techadvisor
