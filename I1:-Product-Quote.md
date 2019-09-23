@@ -16,7 +16,7 @@ Product Quote  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nb
 | **Size of overall grant** | ---------- |
 | **Validity** | _Depending on the funding scheme and workflow, this quote expires in: (1) 6 calendar months if the quote is to be used in a funding application; (2) in 3 calendar months if the funding is already secured. If submission to the funding body has not occurred within 6 calendar months, or in the case of private/secured funding, KDL development work has not commenced within 3 calendar months, the costs quoted here may need to be revised at the discretion of_ [RSE Team].|
 
-**_For guidance in completing this documentation stage please see the [Product quote guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance)_**
+**_For guidance in completing this documentation stage please see the [Product quote guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance)._**
 
 <br/>
 
