@@ -18,27 +18,27 @@
 _<b name="f1">1</b> There might be more than one URL for a project (see nagios). The aim is to pay domain name for one only but projects would need to be examined case by case. [↩](#a1)_
 <br/><br/>
 
-# OVERVIEW
+## OVERVIEW
 Project overview - can come from Terms of Reference or SLA.
 <br/><br/>
 
-# BACKGROUND CONTEXT
+## BACKGROUND CONTEXT
 Any relevant background information that is relevant to the project, incl. rationale for the decision to archive or shut the site down.
 <br/><br/>
 
-# SITE SPECS
+## SITE SPECS
 Any relevant specifications connected to the working specs of the site at the time of archiving e.g. software version, disk allocation, security issues.
 <br/><br/>
 
-# SITE FUNCTIONALITIES
+## SITE FUNCTIONALITIES
 Analyst would choose a minimum of 3 screenshots representing the core site functionalities/interface (e.g. homepage; search page; browsing) and include minimal descriptive captions.
 <br/><br/>
 
-# REQUIREMENTS
+## REQUIREMENTS
 Any special requirements in regard of archiving (e.g. formats for depositing).
 <br/><br/>
 
-# DECOMMISSIONING SOLUTION
+## DECOMMISSIONING SOLUTION
 Tick list followed by rationale for the chosen solution/s E.g. SQL files and content dump, stored in cloud storage - insert URL above in header table. 
 <br/>Some sample solutions:
 - [ ] **Institutional minimal storage** - retain VM image on high quality storage for a minimum of two years
@@ -48,7 +48,7 @@ Tick list followed by rationale for the chosen solution/s E.g. SQL files and con
 - [ ] **Other** institutional/subject-specific/commercial archival or storage solutions (to be described e.g. ADS; UKDS; Web Archive; external clouds services) (include link to Statement of Work if applicable)
 <br/><br/>
 
-# SUPPORTING DOCUMENTATION
+## SUPPORTING DOCUMENTATION
 Evidence of authorisation to archive: e.g. email confirmations (convert to PDF and store in cloud storage), and any links to your issue-tracker tickets confirming agreements, other relevant communication, including details of unsuccessful attempts to contact the project partners (with dates).
 <br/>
 
