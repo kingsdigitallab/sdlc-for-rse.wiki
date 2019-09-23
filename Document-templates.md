@@ -14,4 +14,6 @@ The following documents should be used to record the various stages of the SDLC 
 
 [O1: Budget Overrun](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun)
 
+[Q1: Decommissioning Authorisation](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation)
+
 [P1: Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment)
