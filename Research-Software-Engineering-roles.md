@@ -10,9 +10,25 @@ With the exception of Director, the allocation of Roles should not suggest a hie
 * [RS Director][director]
 * [RS Project Manager][projectmanager]
 * [RS Software Engineer][engineer]
+* [RS Systems Manager][sysmanager]
+* [RS UI/UX Designer][designer]
+* [RS Project Coordinator][procoordinator]
+* [RS Technical Coordinator][techcoordinator]
+* [RS Team Leader][leader]
+* [RS Developer][developer]
+* [RS Tester][tester]
+* [RS Technical Advisor][techadvisor]
  
 
 [analyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
 [projectmanager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-Manager
 [director]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-director
 [engineer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-engineer
+[sysmanager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-sysmanager
+[designer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-designer
+[procoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-procoordinator
+[techcoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-techcoordinator
+[leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-leader
+[developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-developer
+[tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-tester
+[techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-techadvisor
