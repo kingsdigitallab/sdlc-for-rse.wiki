@@ -5,17 +5,18 @@
     <!--* [C1: Business Case][c1_business]-->
     * [I1: Product Quote][i1_product_quote]
     <!--* [L1: Project Review Record][l1_project_review]-->
-    <!--* [K1: Evolving Solution][k1_evolving_solution]-->
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
     * [J1: Statement of Work][j1_statement_of_work]
     * [N1: Infrastructure and Service Level Agreement][n1_SLA]
+    * [K1: Evolving Solution][k1_evolving_solution]
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference]
     * [F2: Feasibility guidance][b2_feasibility]
     * [I2: Product Quote guidance][i2_pq_guidance]
     * [J2: Statement of Work guidance][j2_SoW_guidance]
     * [N2: Infrastructure and Service Level Agreement][n2_sla_guidance]
+    * [K2: Evolving Solution][k1_evolving_solution_guidance]
 * [Administration][admin]
     * Meetings
         * [Project Planning][pp_meeting]
