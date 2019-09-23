@@ -10,13 +10,14 @@
     * [J1: Statement of Work][j1_statement_of_work]
     * [N1: Infrastructure and Service Level Agreement][n1_SLA]
     * [K1: Evolving Solution][k1_evolving_solution]
+    * [Q1: Decommissioning Authorisation][q1_decommissioning_authorisation]
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference]
     * [F2: Feasibility guidance][b2_feasibility]
     * [I2: Product Quote guidance][i2_pq_guidance]
     * [J2: Statement of Work guidance][j2_SoW_guidance]
     * [N2: Infrastructure and Service Level Agreement][n2_sla_guidance]
-    <!--* [K2: Evolving Solution][k2_evolving_solution_guidance]-->
+    * [K2: Evolving Solution][k2_evolving_solution_guidance]
 * [Administration][admin]
     * Meetings
         * [Project Planning][pp_meeting]
@@ -55,10 +56,12 @@
 [j1_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work
 [n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/n1:-Infrastructure-Service-Level-Agreement
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
+[q1_decommissioning_authorisation]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation
 [p1_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment
 
 [a2_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines
 [b2_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance
-[i2_pq_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance
-[j2_SoW_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
-[n2_sla_guidance]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Infrastructure-and-Service-Level-Agreement
+[i2_pq_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance
+[j2_SoW_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
+[k2_evolving_solution_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K2:-Evolving-Solution-guidance
+[n2_sla_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Infrastructure-and-Service-Level-Agreement-guidance
