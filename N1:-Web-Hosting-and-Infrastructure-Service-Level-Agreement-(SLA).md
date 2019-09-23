@@ -16,7 +16,7 @@
 | **End date** | ---------- |
 <br/><br/>
 
-**_For guidance in completing this documentation stage please see the [Product quote guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Infrastructure-and-Service-Level-Agreement)_** 
+**_For guidance in completing this documentation stage please see the [Web Hosting and Infrastructure SLA guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Infrastructure-and-Service-Level-Agreement)_** 
 <br/><br/>
 
 ## OVERVIEW
