@@ -16,6 +16,8 @@
 | **End date** | ---------- |
 <br/><br/>
 
+**_For guidance in completing this documentation stage please see the [Product quote guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Infrastructure-and-Service-Level-Agreement)_** 
+
 ## OVERVIEW
 Insert project background, history, funding, technical details etc.
 <br/>
