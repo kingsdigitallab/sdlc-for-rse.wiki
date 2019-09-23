@@ -18,4 +18,6 @@ The following documents should be used to record the various stages of the SDLC 
 
 [Q1: Decommissioning Authorisation](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation)
 
+[B1: Project Approach Questionnaire](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B1:-Project-Approach-Questionnaire)
+
 [P1: Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment)
