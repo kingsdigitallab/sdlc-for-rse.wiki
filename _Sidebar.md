@@ -16,7 +16,7 @@
     * [F2: Feasibility guidance][b2_feasibility]
     * [I2: Product Quote guidance][i2_pq_guidance]
     * [J2: Statement of Work guidance][j2_SoW_guidance]
-    * [N2: Infrastructure and Service Level Agreement guidance][n2_sla_guidance]
+    * [N2: Web Hosting and Infrastructure Service Level Agreement (SLA)][n2_sla_guidance]
     * [K2: Evolving Solution guidance][k2_evolving_solution_guidance]
     * [Q2: Decommissioning Authorisation guidance][q2_decom_auth]
     * [L2: Project Review Record guidance][l2_project_review]
