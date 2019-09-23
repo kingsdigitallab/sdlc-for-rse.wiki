@@ -16,7 +16,7 @@
     * [I2: Product Quote guidance][i2_pq_guidance]
     * [J2: Statement of Work guidance][j2_SoW_guidance]
     * [N2: Infrastructure and Service Level Agreement][n2_sla_guidance]
-    * [K2: Evolving Solution][k1_evolving_solution_guidance]
+    * [K2: Evolving Solution][k2_evolving_solution_guidance]
 * [Administration][admin]
     * Meetings
         * [Project Planning][pp_meeting]
