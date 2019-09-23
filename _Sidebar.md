@@ -7,7 +7,7 @@
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
     * [J1: Statement of Work][j1_statement_of_work]
-    * [N1: Infrastructure and Service Level Agreement][n1_SLA]
+    * [N1: Web Hosting and Infrastructure Service Level Agreement (SLA)][n1_SLA]
     * [K1: Evolving Solution][k1_evolving_solution]
     * [Q1: Decommissioning Authorisation][q1_decom_auth]
     * [L1: Project Review Record][l1_project_review]
