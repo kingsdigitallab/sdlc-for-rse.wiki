@@ -1,4 +1,4 @@
-Product Quote  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
+Decommissioning Authorisation  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
 <br>[Project Name]
 <br/><br/>
 
