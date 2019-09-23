@@ -22,7 +22,7 @@ Product Quote  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nb
 _<b name="f1">1</b> There might be more than one URL for a project (see nagios). The aim is to pay domain name for one only but projects would need to be examined case by case. [↩](#a1)_
 <br/><br/>
 
-**_For guidance in completing this documentation stage please see the [Decommissioning Authorisation guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance)_**
+**_For guidance in completing this documentation stage please see the [Decommissioning Authorisation guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance)._**
 
 <br/>
 
