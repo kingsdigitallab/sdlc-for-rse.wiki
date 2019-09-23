@@ -56,7 +56,7 @@
 [l1_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record
 [k1_evolving_solution]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K1:-Evolving-Solution
 [j1_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work
-[n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/n1:-Infrastructure-Service-Level-Agreement
+[n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
 [q1_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation
 [p1_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment
@@ -66,6 +66,6 @@
 [i2_pq_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance
 [j2_SoW_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
 [k2_evolving_solution_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K2:-Evolving-Solution-guidance
-[n2_sla_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Infrastructure-and-Service-Level-Agreement-guidance
+[n2_sla_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)-guidance
 [q2_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance
 [l2_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record-guidance
