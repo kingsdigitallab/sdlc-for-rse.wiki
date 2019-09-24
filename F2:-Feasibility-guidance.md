@@ -83,7 +83,7 @@ This section may be largely boilerplate text and should be specific to the RSE t
 <p></p>
 
 **_Example text:_** 
-[RSE Team's] _Software Development Life Cycle (SDLC) uses an Agile methodology whereby work proceeds in increments and the product is iteratively developed. Wherever possible and applicable, unit tests will be created to guarantee the quality and sustainability of the code. All the source code will be hosted in an open source repository on [versioning solution].
+_[RSE Team's] Software Development Life Cycle (SDLC) uses an Agile methodology whereby work proceeds in increments and the product is iteratively developed. Wherever possible and applicable, unit tests will be created to guarantee the quality and sustainability of the code. All the source code will be hosted in an open source repository on [versioning solution].
 Work increments will address prioritised requirements (as detailed above). Each increment of work will followed by an internal review and partner to inform the focus of the next work increment and to re-prioritise the requirements according to circumstances. Work on subsequent increments will not progress until appropriate user tests have been documented by the project team and necessary feedback has been received.
 Technical documentation will be maintained throughout the project for each of the components developed and for the processes used. The project will employ existing [RSE Team] project management tools for issue tracking and documentation. Project tasks will be logged, assigned and progressed through these tools.
 A development change freeze will be in effect at XX weeks prior to the end of the project, after which no substantial changes to agreed functionality or design will be undertaken.
