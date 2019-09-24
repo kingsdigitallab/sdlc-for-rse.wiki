@@ -1,7 +1,3 @@
-Product Quote  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
-<br>[Project Name]
-<br/><br/>
-
 # Product Quote - Project name
 
 |  |  |
@@ -40,12 +36,17 @@ _**Please note:** [institution-name-here] commits to delivering the must have re
 <br/><br/>
 
 ## SOLUTION ARCHITECTURE
+High level design framework for the solution
+<br/><br/>
+
+## ALTERNATIVE SOLUTIONS
+Other options considered for the technical solution should be briefly covered and a rationale for rejecting them in favour of the solution outlined in the section above should be given.
 <br/><br/>
 
 ## DEVELOPMENT APPROACH 
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
-The project will make use of the server infrastructure available at [institution-name-here] for storing the data, and hosting and publishing the resources mentioned above, for the duration of the project and any inclusive period of hosting and maintenance (normally a period of five years, if the project is funded by one of the main research funding bodies). At the end of the support period [institution-name-here] will discuss options for ongoing archiving, maintenance and/or preservation, as outlined in the ‘Forward Planning’ section, below, and develop a Service Level Agreement (SLA) to define ongoing management of the website. The infrastructure is based on VMware virtualisation technology and is current, and is regularly upgraded to ensure sustained levels of performance and reliability. A dedicated full time member of staff is responsible for the management of server infrastructure, backed up by [institution-name-here] institutional Information Technology Services department. Daily backup procedures are in place, with each backup being retained for 30 days. Backups can be used not only for data recovery but also to fully recover a virtual server into an operational state.
+<p><p/>
+The project will make use of the server infrastructure available at [RSE Team] for storing the data, and hosting and publishing the resources mentioned above, for the duration of the project and any inclusive period of hosting and maintenance (normally a period of five years, if the project is funded by one of the main research funding bodies). At the end of the support period [institution-name-here] will discuss options for ongoing archiving, maintenance and/or preservation, as outlined in the ‘Forward Planning’ section, below, and develop a Service Level Agreement (SLA) to define ongoing management of the website. The infrastructure is based on [name-your] virtualisation technology and is current, and is regularly upgraded to ensure sustained levels of performance and reliability. A dedicated full time member of staff is responsible for the management of server infrastructure, backed up by [RSE Team]'s institutional Information Technology Services department. Daily backup procedures are in place, with each backup being retained for 30 days. Backups can be used not only for data recovery but also to fully recover a virtual server into an operational state.
 <br/><br/>
 
 ## DELIVERY PLAN
@@ -53,62 +54,63 @@ The project will make use of the server infrastructure available at [institution
 
 ## MANAGEMENT APPROACH
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
+<p><p/>
 Work will progress using an Agile methodology, whereby the project Analyst will manage the scope of requirements and work is performed in a series of targeted, dedicated timeboxes. 
 <br/><br/>
 
 ## OBLIGATIONS
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
+<p><p/>
 In accepting this quote, the PI (or project equivalent) accepts responsibility for ensuring that feedback requested by [RSE Team] during the development phase is provided in a timely manner. Failing to respond to requests for user testing and review may jeopardise [RSE Team's] ability to deliver to agreed timescales and may impact the delivery of individual requirements. Project teams should nominate a primary and secondary contact to minimise any risk that urgent requests for feedback are not acknowledged and responded to quickly.
 
 During normal development time, [RSE Team] require that requests for feedback are acted on within [x] day(s) of the request being made. During the change freeze period prior to project completion, [RSE Team] require that feedback is received within [y] day(s) of being requested.
 
 ## LICENSING APPROACH
-_**Sample boilerplate text, please edit as appropriate:**_
+
 <br/>
+
 ### Software
-Unless otherwise specified or agreed with commissioning partners, legal copyright for software developed by [institution-name-here] lies with [institution-name-here]. [Institution-name-here] makes any project application source code freely accessible at [[institution-name-here]’s GitHub repository](https://github.com/[RSE Team repository]/). Unless otherwise specified, users can download this material and reuse it under the terms of the [MIT License](https://opensource.org/licenses/MIT).
+Unless otherwise specified or agreed with commissioning partners, legal copyright for software developed by [RSE Team] lies with [institution-name-here]. [RSE Team] makes any project application source code freely accessible at [[RSE Team]’s GitHub repository](https://github.com/RSE_Team_repository/). Unless otherwise specified, users can download this material and reuse it under the terms of the [MIT License](https://opensource.org/licenses/MIT).
 <br/>
 
 ### Research data and content
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
-With respect to project datasets and other research content, project data are usually released gradually over the course of the project period under a licence agreed with partners. [Institution-name-here] can offer advice and recommends an open attribution licence (such as https://creativecommons.org/licenses/by-nc/4.0/) whenever possible; however, it is the Principal Investigator’s responsibilities to comply with funding schemes requirements as appropriate. 
+<p><p/>
+With respect to project datasets and other research content, project data are usually released gradually over the course of the project period under a licence agreed with partners. [RSE Team] can offer advice and recommends an open attribution licence (such as https://creativecommons.org/licenses/by-nc/4.0/) whenever possible; however, it is the Principal Investigator’s responsibilities to comply with funding schemes requirements as appropriate. 
 <br/>
 
-If agreed as part of archiving and sustainability planning for a project, [institution-name-here] can assist partners to deposit datasets with project metadata and associated resources in a Catalogue e.g. CKAN or similar where standard open licences can be selected as needed.
+If agreed as part of archiving and sustainability planning for a project, [RSE Team] can assist partners to deposit datasets with project metadata and associated resources in a Catalogue e.g. CKAN or similar where standard open licences can be selected as needed.
 <br/><br/>
 
 ## CREDITS, CITATION AND IDENTIFIERS
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
-[institution-name-here] contribution to scholarly outputs and other research products should be credited appropriately. Here are [institution-name-here] recommendations and practices:
+<p><p/>
+[RSE Team] contribution to scholarly outputs and other research products should be credited appropriately. Here are [RSE Team] recommendations and practices:
 
-* Responsibility of the PI: ‘About’ page with names of [institution-name-here] team members and roles in the project’; ‘How to cite this website’ section.
-
-* Responsibility of [institution-name-here]: Website footer; ‘Technical overview’ page describing the technical development and design processes; project description page with [institution-name-here] roles on [institution-name-here] website; humans.txt file integrated with project website templates.
+* Responsibility of the PI: ‘About’ page with names of [RSE Team] team members and roles in the project’; ‘How to cite this website’ section.
+* Responsibility of [RSE Team]: Website footer; ‘Technical overview’ page describing the technical development and design processes; project description page with [RSE Team] roles on [RSE Team] website; humans.txt file integrated with project website templates.
+* All: credit partner/relevant [RSE Team] team members in publications connected to the project; include partner/relevant [RSE Team] team members as co-authors when their contribution is substantial (e.g. [RSE Team] team members should be included as co-authors in conference paper, poster or article describing the technical development or other aspects of the project they contributed to conceptualise)
 <br/><br/>
 
 ## FORWARD PLANNING
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
-If outputs from the work quoted for here will include an online resource and/or digital data, then [institution-name-here] will contact the partner(s) in good time before completion of the work to discuss available post-completion options. These options are summarized below. <br/>
+<p><p/>
+If outputs from the work quoted for here will include an online resource and/or digital data, then [RSE Team] will contact the partner(s) in good time before completion of the work to discuss available post-completion options. These options are summarized below. <br/><br/>
 
-### Web Hosting and Infrastructure Service Level Agreement (SLA)
+### Web Hosting and Infrastructure Service Level Agreement (SLA) [link](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA))
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
-If the output is an online resource, after delivery and sign-off of the final increment [institution-name-here] can - if required - host the resource on [institution-name-here]’s server infrastructure under a Service Level Agreement (SLA). Please note that if the work quoted for here is carried out under a grant from a major funding agency, the costings include a five-year post-funded-period SLA for [institution-name-here] hosting and maintenance by default. <br/>
+<p><p/>
+If the output is an online resource, after delivery and sign-off of the final increment [RSE Team] can - if required - host the resource on [RSE Team]’s server infrastructure under a Service Level Agreement (SLA). Please note that if the work quoted for here is carried out under a grant from a major funding agency, the costings include a five-year post-funded-period SLA for [RSE Team] hosting and maintenance by default. <br/><br/>
 
 ### Archiving and Sustainability
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
-If the output is an online resource and either [institution-name-here] hosting is not required or the resource has reached end-of-life, [institution-name-here] will discuss available archiving options with the project partners during the requirements gathering phase. Such options might include, for example, generating a static site from the resource or packaging the resource in a suitable container for transferral to another host. [institution-name-here] will contact the project owner before the SLA expires, to remind them of their options, help them seek additional funding, or scope their chosen archiving option. When an option is chosen, then [institution-name-here] will draw up a Statement of Work specifying the requirements and costings for the work involved to be agreed and signed-off by the partner, and discuss funding options with the partner.  Note that code created as part of the project will also be accessible on the Github-based repository that [institution-name-here] will set up as part of the development process. <br/>
+<p><p/>
+If the output is an online resource and either [RSE Team] hosting is not required or the resource has reached end-of-life, [RSE Team] will discuss available archiving options with the project partners during the requirements gathering phase. Such options might include, for example, generating a static site from the resource or packaging the resource in a suitable container for transferral to another host. [RSE Team] will contact the project owner before the SLA expires, to remind them of their options, help them seek additional funding, or scope their chosen archiving option. When an option is chosen, then [RSE Team] will draw up a Statement of Work specifying the requirements and costings for the work involved to be agreed and signed-off by the partner, and discuss funding options with the partner.  Note that code created as part of the project will also be accessible on the Github-based repository that [RSE Team] will set up as part of the development process. <br/><br/>
 
 ### Research Data Management
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
-As a major research institution [institution-name-here] treats preserving and promulgating research data as a high priority. It has an official Research Data Management Policy and to support the policy the [institution-name-here] library service has established a comprehensive Research Data Management service (RDMS) including facilities for depositing project-generated data and metadata. If outputs from the work quoted for here include digital data appropriate for deposit in the [institutional] RDMS and the partner wishes to use that service, then [institution-name-here] can provide help and advice with respect to preparing and depositing the data. Please note that if the work quoted for here is to be carried out under a grant from a major funding agency, then the costings include one day of [institution-name-here] assistance with RDMS work by default. <br/>
+<p><p/>
+As a major research institution [institution-name-here] treats preserving and promulgating research data as a high priority. It has an official Research Data Management Policy and to support the policy the [institution-name-here] library service has established a comprehensive Research Data Management service (RDMS) including facilities for depositing project-generated data and metadata. If outputs from the work quoted for here include digital data appropriate for deposit in the [institutional] RDMS and the partner wishes to use that service, then [RSE Team] can provide help and advice with respect to preparing and depositing the data. Please note that if the work quoted for here is to be carried out under a grant from a major funding agency, then the costings include one day of [RSE Team] assistance with RDMS work by default. <br/>
 
 At the end of the project, data which supports published research and/or has long term value will be deposited via the Library with the [institution-name-here] RDM System to ensure long term preservation and accessibility. [institution-name-here] is committed to preserving research data for a minimum of five years after the end of the project. Where there are no restrictions on data sharing, datasets deposited with King’s will be issued with a DOI. A metadata record for the dataset will also be published in the university’s data catalogue to further increase discoverability and impact.
 <br/><br/>
@@ -117,14 +119,13 @@ At the end of the project, data which supports published research and/or has lon
 
 | | | |
 |--|--|--|
-| [Development description] | x days over y months | ----- |
-| Administration | x days over y months | ----- |
-| Infrastructure | Post-project archival strategy (0.5 day assistance with RDMS deposit and Internet Archive snapshot) | ----- |
-| TOTAL (note the set up/development of a website is not included | | ----- |
+| [Development task(s)] | x days over y months | £ |
+| Administration | x days over y months | £ |
+| Infrastructure | Post-project archival strategy (0.5 day assistance with RDMS deposit and Internet Archive snapshot) | £ |
+| | TOTAL (note the set up/development of a website is not included) | £ |
 
 <br/><br/>
-_**Sample boilerplate text, please edit as appropriate:**_
-<br/>
+
 _<b name="f1">1</b> These costs were derived from preliminary discussions with the client about their high level requirements. Detailed costings are available on request. [institution-name-here]’s software development process follows Agile best practice in revisiting budget requirements on a regular basis, in close consultation with the client, as work proceeds. [↩](#a1)_
 <br/><br/>
 
@@ -132,7 +133,7 @@ _<b name="f1">1</b> These costs were derived from preliminary discussions with t
 | | | |
 |--|--|--|
 | Name | ||
-| Role | Director, [institution-name-here] ||
+| Role | Director, [RSE Team] ||
 | Signature | | |
 | Date | ||
 
@@ -140,7 +141,7 @@ _<b name="f1">1</b> These costs were derived from preliminary discussions with t
 
 ## TERMS & CONDITIONS
 _**Sample boilerplate text, please edit as appropriate:**_
-<br/>
+<p><p/>
 **These T&Cs are an example which you should review from your institution's perspective before including them in your own documentation. [RSE Team and parent institution] cannot be held responsible for omissions or errors.**
 <br/>
 
