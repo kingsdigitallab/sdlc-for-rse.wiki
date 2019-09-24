@@ -5,7 +5,7 @@
 |  |  |
 --- | --- 
 | Decommissioning lead | Normally an analyst | 
-| Date | ---------- | 
+| Date |   | 
 | Contact(s) | Check SLA to add relevant names, including technical contact for migrated sites | 
 | Authorisation | ie. who is supposed to be responsible for authorising the decom - usually PI |
 | Date of activity | Add funder if applicable e.g. 2004-2005; 2007-2009 (funded by [funding-body]) |
