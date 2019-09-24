@@ -91,7 +91,7 @@
 [i2_pq_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance
 [j2_SoW_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
 [k2_evolving_solution_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K2:-Evolving-Solution-guidance
-[n2_sla_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)-guidance
+[n2_sla_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)-guidance
 [q2_decom_auth_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance
-[l2_project_review_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record-guidance
-[b2_project_questionnaire_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B1:-Project-Approach-Questionnaire-guidance
+[l2_project_review_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record-guidance
+[b2_project_questionnaire_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2:-Project-Approach-Questionnaire-guidance
