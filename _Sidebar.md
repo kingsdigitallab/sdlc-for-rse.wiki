@@ -33,12 +33,12 @@
     * [RS Director][RS_Director]
     * [RS Systems Manager][RS_systems-manager]
     * [RS UI/UX Designer][RS_designer]
-    * [RS Project Coordinator][RS_procoordinator]
-    * [RS Technical Coordinator][RS_techcoordinator]
-    * [RS Team Leader][RS_leader]
-    * [RS Developer][RS_developer]
-    * [RS Tester][RS_tester]
-    * [RS Technical Advisor][RS_techadvisor]
+    * [SDLC Project Coordinator][SDLC_procoordinator]
+    * [SDLC Technical Coordinator][SDLC_techcoordinator]
+    * [SDLC Team Leader][SDLC_leader]
+    * [SDLC Developer][SDLC_developer]
+    * [SDLC Tester][SDLC_tester]
+    * [SDLC Technical Advisor][SDLC_techadvisor]
 * [Glossary][glossary_terms]
 * Other useful documents
     * [SUP Amenability to archiving assessment][SUP_Archives]
@@ -57,12 +57,12 @@
 [RS_engineer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-engineer
 [RS_systems-manager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Systems-Manager
 [RS_designer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-UI-UX-Designer
-[RS_procoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-Coordinator
-[RS_techcoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Coordinator
-[RS_leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Team-Leader
-[RS_developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Developer
-[RS_tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Tester
-[RS_techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Advisor
+[SDLC_procoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Project-Coordinator
+[SDLC_techcoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Technical-Coordinator
+[SDLC_leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Team-Leader
+[SDLC_developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Developer
+[SDLC_tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Tester
+[SDLC_techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Technical-Advisor
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
