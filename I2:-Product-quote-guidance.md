@@ -38,29 +38,29 @@ In practice this section should be directly transferable from the Feasibility do
 ### 2.8. OBLIGATIONS section
 <br/><br/>
 
-### 3.1. LICENSING APPROACH section
+### 2.9. LICENSING APPROACH section
 
-#### 3.1.1. Software
+#### 2.9.1. Software
 <br/>
 
-#### 3.1.2. Research data and content
+#### 2.9.2. Research data and content
 <br/>
 
-### 4.1. CREDITS, CITATION AND IDENTIFIERS section 
+### 2.10. CREDITS, CITATION AND IDENTIFIERS section 
 <br/><br/>
 
-### 5.1 FORWARD PLANNING
+### 2.11. FORWARD PLANNING
 
-#### 5.1.1. Web Hosting and Infrastructure Service Level Agreement (SLA)
+#### 2.11.1. Web Hosting and Infrastructure Service Level Agreement (SLA)
 <br/>
 
-#### 5.1.2. Archiving and Sustainability
+#### 2.11.2. Archiving and Sustainability
 <br/>
 
-#### 5.1.3. Research Data Management
+#### 2.11.3. Research Data Management
 <br/><br/>
 
-### 6.1. COSTINGS
+### 2.12. COSTINGS
 <br/><br/>
 
-### 7.1 APPROVAL
+### 2.13. APPROVAL
