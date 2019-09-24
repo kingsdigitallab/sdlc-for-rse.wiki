@@ -18,3 +18,49 @@ This section is intended to provide a summary of the research project's goals an
 ### 2.2. REQUIREMENTS section
 
 In practice this section should be directly transferable from the Feasibility document, having been exhaustively reviewed by members of the RSE team. 
+<br/>
+
+### 2.3. SOLUTION ARCHITECTURE section
+<br/>
+
+### 2.4. ALTERNATIVE SOLUTIONS section 
+<br/>
+
+### 2.5. DEVELOPMENT APPROACH section
+<br/>
+
+### 2.6. DELIVERY PLAN section
+<br/>
+
+### 2.7. MANAGEMENT APPROACH section
+<br/>
+
+### 2.8. OBLIGATIONS section
+<br/><br/>
+
+### 3.1. LICENSING APPROACH section
+
+#### 3.1.1. Software
+<br/>
+
+#### 3.1.2. Research data and content
+<br/>
+
+### 4.1. CREDITS, CITATION AND IDENTIFIERS section 
+<br/><br/>
+
+### 5.1 FORWARD PLANNING
+
+#### 5.1.1. Web Hosting and Infrastructure Service Level Agreement (SLA)
+<br/>
+
+#### 5.1.2. Archiving and Sustainability
+<br/>
+
+#### 5.1.3. Research Data Management
+<br/><br/>
+
+### 6.1. COSTINGS
+<br/><br/>
+
+### 7.1 APPROVAL
