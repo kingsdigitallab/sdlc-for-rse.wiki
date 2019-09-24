@@ -1,7 +1,3 @@
-Statement of Work  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
-<br>[Project Name]
-<br/><br/>
-
 # Statement of Work - Project name
 
 |  |  |
@@ -24,7 +20,7 @@ Statement of Work  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp;
 <br/><br/>
 
 ## OBLIGATIONS
-_*NB. This is sample boilerplate text, edit as necessary*_
+_**This is sample boilerplate text, edit as necessary.**_
 
 In accepting this quote, the PI (or project equivalent) accepts responsibility for ensuring that feedback requested by [RSE team] during the development phase is provided in a timely manner. Failing to respond to requests for user testing and review may jeopardise [RSE Team's] ability to deliver to agreed timescales and may impact the delivery of individual requirements. Project teams should nominate a primary and secondary contact to minimise any risk that urgent requests for feedback are not acknowledged and responded to quickly.
 
