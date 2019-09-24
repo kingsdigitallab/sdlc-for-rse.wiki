@@ -42,8 +42,8 @@ List of requirements (based on those in the [Terms of Reference](https://github.
 
 _<b name="f1">1</b> ‘In-scope’ is used here to allow for the possibility that one or more requirements which were MUST HAVE in the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) might subsequently have had their priority downgraded in agreement with the project partners. [↩](#a1)_ 
 
-<br/><br/>
-Project-specific requirements
+<br/>
+**Project-specific requirements**
 
 | ID | Priority | Description | Days (est.) |
 |--|--|--|--|
