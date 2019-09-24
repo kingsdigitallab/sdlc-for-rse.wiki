@@ -14,12 +14,13 @@ With the exception of Director, the allocation of Roles should not suggest a hie
 * [RS UI/UX Designer][designer]
 <br><br>
 SDLC roles:
-* [RS Project Coordinator][procoordinator]
-* [RS Technical Coordinator][techcoordinator]
-* [RS Team Leader][leader]
-* [RS Developer][developer]
-* [RS Tester][tester]
-* [RS Technical Advisor][techadvisor]
+* [SDLC Project Coordinator][sdlc_procoordinator]
+* [SDLC Technical Coordinator][sdlc_techcoordinator]
+* [SDLC Analyst][sdlc_analyst]
+* [SDLC Team Leader][sdlc_leader]
+* [SDLC Developer][sdlc_developer]
+* [SDLC Tester][sdlc_tester]
+* [SDLC Technical Advisor][sdlc_techadvisor]
  
 
 [analyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
@@ -28,12 +29,11 @@ SDLC roles:
 [engineer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-engineer
 [sysmanager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Systems-Manager
 [designer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-UI-UX-Designer
-[procoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-Coordinator
-[techcoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Coordinator
-[leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Team-Leader
-[developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-developer
-[tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-tester
-[leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Team-Leader
-[developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Developer
-[tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Tester
-[techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Technical-Advisor 
+
+[sdlc_procoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Project-Coordinator
+[sdlc_techcoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Technical-Coordinator
+[sdlc_analyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Analyst
+[sdlc_leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Team-Leader
+[sdlc_developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Developer
+[sdlc_tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Tester
+[sdlc_techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Technical-Advisor 
