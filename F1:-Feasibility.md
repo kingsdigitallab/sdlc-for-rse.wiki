@@ -126,7 +126,7 @@ Justification for go or no go of the project
 | | |
 |--|--|
 | [Analyst (not the document author)] | |
-| Software Engineer | |
+| Software Developer/Engineer | |
 | UI/UX Designer | |
 | Project Manager | |
 | Director| |
