@@ -1,14 +1,10 @@
-Project Review Record  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
-<br>[Project Name]
-<br/><br/>
-
 # Project Review Record 
 [Project name]
 
 |  |  |
 --- | --- 
 | Author      | ---------- | 
-| [institution-name-here] Lead      | ---------- | 
+| [RSE team] Lead      | ---------- | 
 | Date | ---------- | 
 | Contact(s) | ---------- | 
 | PI | ---------- |
@@ -20,7 +16,7 @@ Project Review Record  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &n
 _This document is updated incrementally at the end of each increment. It is used to capture feedback from the review of the solution; to capture learning points; and, if appropriate, to describe benefits._
 <br/><br/>
 
-**_For guidance in completing this documentation stage please see the [Project Review Record guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record-guidance)._**
+**_For guidance in completing this documentation stage please see the [Project Review Record guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record-guidance)._**
 
 ## RELATED RESOURCES
 If applicable, a list of links to other documents or resources.
