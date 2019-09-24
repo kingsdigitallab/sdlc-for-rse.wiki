@@ -12,6 +12,8 @@ With the exception of Director, the allocation of Roles should not suggest a hie
 * [RS Software Engineer][engineer]
 * [RS Systems Manager][sysmanager]
 * [RS UI/UX Designer][designer]
+<br><br>
+SDLC roles:
 * [RS Project Coordinator][procoordinator]
 * [RS Technical Coordinator][techcoordinator]
 * [RS Team Leader][leader]
