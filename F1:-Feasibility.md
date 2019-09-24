@@ -24,20 +24,43 @@ Vision and justification from a business perspective
 
 ## REQUIREMENTS
 List of requirements (based on those in the Terms of Reference but updated to reflect subsequent discussions and clarifications), prioritised using MoSCoW. <br/>
-**Note:** for complex projects you may want to create separate lists for the various work areas or modules - see GPP, Conceptual Change docs for examples.  
+**Note:** for complex projects you may want to create separate lists for the various work areas or modules - see GPP, Conceptual Change docs for examples.  <br/>
+
+**Default requirements**
 
 | ID | Priority | Description | Days (est.) |
 |--|--|--|--|
-| 01 | **M** | ------------------------------ | Eg:<br> A 5 <br> D 12 <br> U 10 <br> S 1 |
-| 02 | **S** | ------------------------------ | |
-| 03 | **C** | ------------------------------ | | 
-| 04 | **W** | ------------------------------ | |
-|  |  | Total estimated days | A xx <br> D xx <br> U xx <br> S xx <br> XX | 
+| D01 | M, S or W | * Web accessibility testing <br> * Compliance with government accessibility standards is mandatory when a public sector body publishes a website or app. If the digital output associated with this document is intended to be publicly accessible, then web accessibility will be a consideration from the start of evolutionary development and web accessibility testing will be performed repeatedly throughout the development phase. | <br> A xx <br> D xx <br> U xx <br> S xx |
+| D02 | M, S or W | * Usability testing <br> * At a time decided jointly by partners and laboratory, but prior to Acceptance testing (see below), a group of potential users who are representative of the principal target audience is given access to a functional version of the resource and asked to perform a series of tasks designed to test whether the resource is intuitive and pleasing to use for people previously unfamiliar with it. <br> * Note: project partners are responsible for recruiting and organizing  the test group | A 0.5 <br> D 1 <br/> U 3 |
+| D03 | M or W | * Acceptance testing <br> * Late in the development phase and prior to Change Freeze (see below) project partners will test the resource to confirm that it meets all in-scope MUST HAVE requirements.<sup name="a1">[1](#f1)</sup> | | 
+| D04 | M or W | * Change freeze <br> * Following Acceptance testing and any development effort that entails, no new feature development will be started. This purpose of this period is to prepare the resource for public launch. RS developer & UI/UX teams will focus on <br> - bug fixes <br> - minor design tweaks <br> - completion of already begun SHOULD or COULD HAVE features as appropriate and feasible | A 3 <br> D 5 <br> U 5 |
+| D05 | M or W | * Web accessibility final test & statement <br> * When resource is ready to go live, final accessibility checks & final version of statement. | |
+| D06 | M or W | * Deployment <br> * Following Change freeze, the live site is updated to the latest state of code and content, and tested. | D 1 <br> U 0.5 <br> S 0.5 |
+| | | Tital estimated days | A xx <br> D xx <br> U xx <br> S xx <br> XX |
+
+<br/>
+
+_<b name="f1">1</b> ‘In-scope’ is used here to allow for the possibility that one or more requirements which were MUST HAVE in the Product Quote might subsequently have had their priority downgraded in agreement with the project partners. [↩](#a1)_ 
 
 <br/><br/>
+Project-specific requirements
+
+| ID | Priority | Description | Days (est.) |
+|--|--|--|--|
+| P01 | M |  | Eg: <br> A 5 <br> D 12 <br> U 10 <br> S 1 |
+| Pxx | S |  |  |
+| Pxx | C |  |  |
+| Pxx | W |  |  |
+|  |  | Total estimated days | A xx <br> D xx <br> U xx <br> S xx <br> XX |
+
+ <br/><br/>
 
 ## SOLUTION ARCHITECTURE DEFINITION
 High level design framework for the solution
+<br/><br/>
+
+## ALTERNATIVE SOLUTIONS
+Other options considered for the technical solution should be covered and a rationale for rejecting them in favour of the solution outlined in the section above should be given.
 <br/><br/>
 
 ## DEVELOPMENT APPROACH DEFINITION
@@ -71,7 +94,7 @@ _NB. give costings in two forms: (1) with a breakdown of roles, FTE percentages,
 |  | 2- | Senior Analyst | | | |
 | | | UI/UX Developer | | | | 			
 | | | Senior Developer | | | |		
-| | | Total for web application | | | |				
+| | | **Total for web application** | | | |				
 | Administration | 1- | Project manager | | | | 			
 | Infrastructure | 1- | | | | | 				
 | | | | | TOTAL | | 					
@@ -83,8 +106,8 @@ _NB. give costings in two forms: (1) with a breakdown of roles, FTE percentages,
 |--|--|--|--|	
 | Web application| | | | 		
 | Administration | | | | 		
-| Infrastructure | | | |
-| SLA |  | | |		
+| Infrastructure | years 1- | | |
+|  | years | | |		
 | | | TOTAL | | 		
 | | | % of overall bid | |
 
@@ -102,7 +125,7 @@ Justification for go or no go of the project
 | | |
 |--|--|
 | [Analyst (not the document author)] | |
-| Software Developer | |
+| Software Engineer | |
 | UI/UX Designer | |
 | Project Manager | |
 | Director| |
