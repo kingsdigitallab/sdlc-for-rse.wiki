@@ -1,4 +1,4 @@
-## Project Questionnaire
+## Project Approach Questionnaire (PAQ)
 [Project name]
 
 | | | | |
@@ -34,6 +34,6 @@ Indicate the closest collective opinion:
 | General comments on suitability or risk associated with the DSDM approach: | --------------------- | 
 <br/><br/>
 
-**_For guidance in completing this documentation stage please see the [PAQ guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B1:-Project-Approach-Questionnaire-guidance)._**
+**_For guidance in completing this documentation stage please see the [PAQ guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2:-Project-Approach-Questionnaire-guidance)._**
 
 <br/><br/>
