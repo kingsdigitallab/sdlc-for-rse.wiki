@@ -37,7 +37,7 @@ The matrix below offers some prompts and key questions for completing this secti
 | _Ask the team to describe a number of [user journeys](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Glossary_of_terms.md/#user-journeys) through the project outputs_ | | 	 
 | _Encourage them to provide a 1 or 2 sentence elevator pitch to focus their vision_ | |
 
-<br/><br/>
+<br/>
   	 
 ### 2.2 BACKGROUND CONTEXT section
 
@@ -62,12 +62,12 @@ The matrix below offers a selection of helpful prompts which can guide the RSE t
 | Are the ambitions of the team realistic? | |
 | Does the project present ethical concerns? | |
 
- <br/><br/>
+ <br/>
 
 ### 2.3 REQUIREMENTS section
 
 This section is used to summarise the main deliverables of the project. Although prioritisation might not be practical or desirable at this stage, it is worth attempting to identify those outputs that, if not delivered, would compromise the rationale of embarking the project. All requirements should be considered from infrastructure upwards.
-<br/><br/>
+<br/>
 
 ####  2.3.1 MoSCoW prioritisation
 
@@ -96,7 +96,7 @@ The matrix below offers some prompts and key questions for effectively completin
 | Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc. | |   	 
 | **When this list of requirements is completed, attempt to prioritise the items using the MoSCoW classification described above** | | 
 
-<br/><br/>
+<br/>
 
 ###  2.4 RISKS AND ISSUES section
 
@@ -109,7 +109,7 @@ The matrix below offers some prompts and key questions for effectively completin
 |--|--|
 |Can the RSE team expect reasonable and equal collaboration with the project team and its members? What can be implemented to mitigate any identified risks?| | 
 
-<br/><br/>
+<br/>
 
 ### 2.5 TECHNICAL CONSIDERATIONS section
 
@@ -122,13 +122,13 @@ This section should summarise the technical constraints of the project.
 |What level of use/traffic should be planned for?| |
 |Are there data standards, either _de facto_ or _de jure_, that the resource must comply with? What are they?| |  
 
-<br/><br/>
+<br/>
 
 ### 2.6 IMPACT section
 
 This section encourages consideration of the likely impact of the research project and may help to inform a collective decision about whether or not the RSE team should pursue the project.
 
-<br/><br/>
+<br/>
 
 ### 2.7 RELATED RESOURCES section
 
@@ -139,7 +139,7 @@ As is the nature of research projects, many months may pass between meetings or 
 |What other online resources most closely represent the aims of this project?| |
 |What research papers or other publications might help the non-domain expert become acquainted with the research topic? | |
 
-<br/><br/>
+<br/>
 
 ## 3. NEXT STEPS
 
