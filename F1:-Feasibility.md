@@ -23,9 +23,8 @@ Vision and justification from a business perspective
 <br/><br/>
 
 ## REQUIREMENTS
-List of requirements (based on those in the Terms of Reference but updated to reflect subsequent discussions and clarifications), prioritised using MoSCoW. 
-**Note:** for complex projects you may want to create separate lists for the various work areas or modules - see GPP, Conceptual Change docs for examples. 
-Note: 
+List of requirements (based on those in the Terms of Reference but updated to reflect subsequent discussions and clarifications), prioritised using MoSCoW. <br/>
+**Note:** for complex projects you may want to create separate lists for the various work areas or modules - see GPP, Conceptual Change docs for examples.  
 
 | ID | Priority | Description | Days (est.) |
 |--|--|--|--|
