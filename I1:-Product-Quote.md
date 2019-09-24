@@ -56,6 +56,8 @@ The project will make use of the server infrastructure available at [RSE Team] f
 _**Sample boilerplate text, please edit as appropriate:**_
 <p><p/>
 Work will progress using an Agile methodology, whereby the project Analyst will manage the scope of requirements and work is performed in a series of targeted, dedicated timeboxes. 
+<p></p>
+Where appropriate, [RSE Team] may subcontract a portion of the requirements described in this document. If this occurs, [RSE Team] will closely supervise any subcontractors to ensure the work is to an appropriate standard. Such supervision may be charged at a higher hourly rate than the other work on the project, but the total cost for the subcontractor and supervision will not exceed the amount that would have been charged if [RSE Team] completed the requirements in-house.
 <br/><br/>
 
 ## OBLIGATIONS
