@@ -2,7 +2,7 @@ Terms of Reference  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp
 <br>[Project Name]
  
 ---
-# Terms of Reference test - Project name
+# Terms of Reference - Project name
 
 |  |  |
 --- | --- 
