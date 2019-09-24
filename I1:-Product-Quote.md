@@ -97,7 +97,7 @@ _**Sample boilerplate text, please edit as appropriate:**_
 <p><p/>
 If outputs from the work quoted for here will include an online resource and/or digital data, then [RSE Team] will contact the partner(s) in good time before completion of the work to discuss available post-completion options. These options are summarized below. <br/><br/>
 
-### Web Hosting and Infrastructure Service Level Agreement (SLA) ([link])(https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA))
+### Web Hosting and Infrastructure Service Level Agreement (SLA) ([link](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)))
 _**Sample boilerplate text, please edit as appropriate:**_
 <p><p/>
 If the output is an online resource, after delivery and sign-off of the final increment [RSE Team] can - if required - host the resource on [RSE Team]’s server infrastructure under a Service Level Agreement (SLA). Please note that if the work quoted for here is carried out under a grant from a major funding agency, the costings include a five-year post-funded-period SLA for [RSE Team] hosting and maintenance by default. <br/><br/>
