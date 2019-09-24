@@ -11,7 +11,7 @@ The Feasibility document is the product of a scoping and investigation stage, wh
 - Identify a suitable forward planning strategy
 - Ensure that all appropriate RSE team members peer review these recommendations and suggest amendments prior to proceeding to the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) document.
 
-The Feasibility document will the product of collaborative efforts from within the RSE team to assess how practical the proposed project is and to ensure that proper consideration is given to the likelihood of a successful outcome. At a minimum, a successful outcome would be considered achieved if all Must Have requirements are completed at the end of the project. The most effective assessment will be ensured if opinions are sought from all RSE team members who will be involved in producing the requirements and from those with specialist experience.
+The Feasibility document will be the product of collaborative efforts from within the RSE team to assess how practical the proposed project is and to ensure that proper consideration is given to the likelihood of a successful outcome. At a minimum, a successful outcome would be considered achieved if all Must Have requirements are completed at the end of the project. The most effective assessment will be ensured if opinions are sought from all RSE team members who will be involved in producing the requirements and from those with specialist experience.
 
 At this point, a collective decision by the RSE team has been made to investigate the Feasibility but this does not preclude a subsequent decision that the project in its current form is not feasible. An evolving understanding of the research goals and the context of the project may feed into this decision.
 
@@ -19,7 +19,7 @@ In discussing the Feasibility as a team it is necessary to suggest suitable time
 
 It is intended as an internal facing document, though considerable portions of this document may be reused in the creation of a Product Quote and may be used in technical appendices to a funding application.
 
-Unlike the Terms of Reference document, the Feasibility must be peer reviewed internally and approved before progressing to the Product Quote stage.
+Unlike the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference) document, the Feasibility must be peer reviewed internally and approved before progressing to the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) stage.
 
 ## 2. Completing the Feasibility
 
@@ -37,11 +37,11 @@ This section requires a considered justification for the project from strategic 
 
 ### 2.2 REQUIREMENTS section
 
-This section builds upon and refines the project requirements identified in the Terms of Reference. High level requirements might be broken down into more specific tasks and new requirements may emerge after consultation with Developers and UI/UX Developers that are pre-requisites for other requirements. As before, all requirements should be considered from infrastructure upwards, and it may be helpful to apply the same tests as before:
-Must Have requirements  (M) are those that would compromise the rationale of the project if not delivered. Test whether the core goals of the research can still be met, even at considerable inconvenience, if this requirement were not fulfilled.
-Should Have requirements (S) are those that would significantly improve workflow and reduce inconvenience for users attempting to achieve a core goal of the research. Additionally, these requirements, if not directly applicable to a particular M requirement, may be of secondary importance to the core research goals.
-Could Have requirements (C) are those that provide marginal improvements in workflow and may be aesthetic or of tertiary importance to the core research goals.
-Would Have requirements (W) are those that are likely to be aspirational in nature but present significant technical and practical obstacles given the timeframe and funding proposed. They may present very marginal benefits to the overall project goal, or may be more suited to follow on research pending the successful completion of the initial project.
+This section builds upon and refines the project requirements identified in the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference). High level requirements might be broken down into more specific tasks and new requirements may emerge after consultation with Developers and UI/UX Developers that are pre-requisites for other requirements. As before, all requirements should be considered from infrastructure upwards, and it may be helpful to apply the same tests as before:
+* Must Have requirements  (M) are those that would compromise the rationale of the project if not delivered. Test whether the core goals of the research can still be met, even at considerable inconvenience, if this requirement were not fulfilled.
+* Should Have requirements (S) are those that would significantly improve workflow and reduce inconvenience for users attempting to achieve a core goal of the research. Additionally, these requirements, if not directly applicable to a particular M requirement, may be of secondary importance to the core research goals.
+* Could Have requirements (C) are those that provide marginal improvements in workflow and may be aesthetic or of tertiary importance to the core research goals.
+* Would Have requirements (W) are those that are likely to be aspirational in nature but present significant technical and practical obstacles given the timeframe and funding proposed. They may present very marginal benefits to the overall project goal, or may be more suited to follow on research pending the successful completion of the initial project.
 
 <br/>
 For the purposes of review and planning it can be very helpful to give an indication of the RSE Roles time allocation in each requirement identified. Typically, the notation A = Analyst, D = Developer, U = UI/UX, S = Systems, P = Project Manager can be very useful for a reviewer to judge whether or not sufficient time is allocated for the tasks planned. Additionally, beyond describing the high level requirements it may be necessary to provide some practical examples of how certain functional requirements might work.
@@ -81,7 +81,8 @@ This subsection should cover in brief the range of technical solutions  consider
 
 This section may be largely boilerplate text and should be specific to the RSE team's implementation of whichever project management model is being followed. This documentation assumes by default that RSEs are using a variant of an Agile workflow.
 <p></p>
-**_Example text:_**
+
+**_Example text:_** 
 [RSE Team's] _Software Development Life Cycle (SDLC) uses an Agile methodology whereby work proceeds in increments and the product is iteratively developed. Wherever possible and applicable, unit tests will be created to guarantee the quality and sustainability of the code. All the source code will be hosted in an open source repository on [versioning solution].
 Work increments will address prioritised requirements (as detailed above). Each increment of work will followed by an internal review and partner to inform the focus of the next work increment and to re-prioritise the requirements according to circumstances. Work on subsequent increments will not progress until appropriate user tests have been documented by the project team and necessary feedback has been received.
 Technical documentation will be maintained throughout the project for each of the components developed and for the processes used. The project will employ existing [RSE Team] project management tools for issue tracking and documentation. Project tasks will be logged, assigned and progressed through these tools.
@@ -104,8 +105,9 @@ Building on the Development Approach Definition, this section should make clear 
 It is becoming increasingly understood how important it is to have a long-term strategy for the maintenance of digital research outputs.
 This section should address the question of archiving and assess the amenability of the digital product to archiving. Useful guidelines for this assessment are provided by Stanford University Press and have been deposited in this toolset as Amenability_to_Archiving_SUP  in the Other Useful Guidance folder.
 This section should additionally consider any requirements the funder might specify about archiving and sustainability and may contain some boilerplate text.
-<p></p>
-**_Example boilerplate text:_**
+<p></p> 
+
+**_Example boilerplate text:_** 
 _Where funders require, [RSE Team] makes full provision for hosting and maintaining the project’s online resource for a period of XX years beyond the funded period. This provision is included in the costings, and will be formalised in a Service Level Agreement (‘SLA’) that will be signed by [RSE Team]  and the project partners prior to the end of the funded period. Six months before the end of the initial SLA [RSE Team] will contact the partners to discuss available options, including ongoing maintenance under a new SLA, archiving and/or preservation to ensure the project is properly managed even in the event ongoing funding is unavailable._
 
 ### 2.8 COSTINGS section
@@ -124,7 +126,7 @@ In the event that the project is technically feasible and strategically desirabl
 
 Initially the completed Feasibility report should be circulated to:
 - Another RSE Analyst (not the document author)
-- RSE Developer
+- RSE Developer/Engineer
 - RSE UI/UX Designer
 - RSE Project Manager
 
