@@ -35,6 +35,7 @@
     * [RS UI/UX Designer][RS_designer]
     * [SDLC Project Coordinator][SDLC_procoordinator]
     * [SDLC Technical Coordinator][SDLC_techcoordinator]
+    * [SDLC Analyst][SDLC_analyst]
     * [SDLC Team Leader][SDLC_leader]
     * [SDLC Developer][SDLC_developer]
     * [SDLC Tester][SDLC_tester]
@@ -59,6 +60,7 @@
 [RS_designer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-UI-UX-Designer
 [SDLC_procoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Project-Coordinator
 [SDLC_techcoordinator]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Technical-Coordinator
+[SDLC_analyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Analyst
 [SDLC_leader]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Team-Leader
 [SDLC_developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Developer
 [SDLC_tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Tester
