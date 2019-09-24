@@ -108,7 +108,8 @@ The matrix below offers some prompts and key questions for effectively completin
 | Example questions and prompts |Check| 
 |--|--|
 |Can the RSE team expect reasonable and equal collaboration with the project team and its members? What can be implemented to mitigate any identified risks?| | 
-<br/>
+
+<br/><br/>
 
 ### 2.5 TECHNICAL CONSIDERATIONS section
 
@@ -121,9 +122,13 @@ This section should summarise the technical constraints of the project.
 |What level of use/traffic should be planned for?| |
 |Are there data standards, either _de facto_ or _de jure_, that the resource must comply with? What are they?| |  
 
+<br/><br/>
+
 ### 2.6 IMPACT section
 
 This section encourages consideration of the likely impact of the research project and may help to inform a collective decision about whether or not the RSE team should pursue the project.
+
+<br/><br/>
 
 ### 2.7 RELATED RESOURCES section
 
@@ -133,6 +138,8 @@ As is the nature of research projects, many months may pass between meetings or 
 |--|--|
 |What other online resources most closely represent the aims of this project?| |
 |What research papers or other publications might help the non-domain expert become acquainted with the research topic? | |
+
+<br/><br/>
 
 ## 3. NEXT STEPS
 
