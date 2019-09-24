@@ -1,14 +1,10 @@
-Evolving Solution  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
-<br>[Project Name]
-<br/><br/>
-
 # Evolving Solution 
 [Project name]
 
 |  |  |
 --- | --- 
 | **Author**      | ---------- | 
-| **[institution-name-here] Lead**      | ---------- | 
+| **[RSE Team] Lead**      | ---------- | 
 | **Date** | ---------- | 
 | **Contact(s)** | ---------- | 
 | **PI** | ---------- |
@@ -17,7 +13,7 @@ Evolving Solution  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp;
 | **Size of overall grant** | ---------- |
 <br/>
 
-**_For guidance in completing this documentation stage please see the [Evolving solution guidelines](...)._** 
+**_For guidance in completing this documentation stage please see the [Evolving solution guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K2:-Evolving-Solution-guidance)._** 
 <br/><br/>
 
 ## REQUIREMENTS
