@@ -43,6 +43,7 @@
 * [Glossary][glossary_terms]
 * Other useful documents
     * [SUP Amenability to archiving assessment][SUP_Archives]
+    * [KDL Checklist for Digital Outputs Assessment in the REF][KDL_REF]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
@@ -69,6 +70,7 @@
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
 [SUP_Archives]:https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Other_useful_guidance/Amenability_to_Archiving_SUP.odt
+[KDL_REF]: https://www.kdl.kcl.ac.uk/blog/checklist-digitaloutputs-ref/
 
 [a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility
