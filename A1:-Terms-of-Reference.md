@@ -1,7 +1,3 @@
-Terms of Reference  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
-<br>[Project Name]
- 
----
 # Terms of Reference - Project name
 
 |  |  |
