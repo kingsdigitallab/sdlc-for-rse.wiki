@@ -23,7 +23,7 @@ Vision and justification from a business perspective
 <br/><br/>
 
 ## REQUIREMENTS
-List of requirements (based on those in the Terms of Reference but updated to reflect subsequent discussions and clarifications), prioritised using MoSCoW. <br/>
+List of requirements (based on those in the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference) but updated to reflect subsequent discussions and clarifications), prioritised using MoSCoW. <br/>
 **Note:** for complex projects you may want to create separate lists for the various work areas or modules - see GPP, Conceptual Change docs for examples.  <br/>
 
 **Default requirements**
@@ -40,7 +40,7 @@ List of requirements (based on those in the Terms of Reference but updated to re
 
 <br/>
 
-_<b name="f1">1</b> ‘In-scope’ is used here to allow for the possibility that one or more requirements which were MUST HAVE in the Product Quote might subsequently have had their priority downgraded in agreement with the project partners. [↩](#a1)_ 
+_<b name="f1">1</b> ‘In-scope’ is used here to allow for the possibility that one or more requirements which were MUST HAVE in the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) might subsequently have had their priority downgraded in agreement with the project partners. [↩](#a1)_ 
 
 <br/><br/>
 Project-specific requirements
