@@ -1,7 +1,3 @@
-Feasibility  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp; &nbsp; &nbsp;  [project logo here]
-<br>[Project Name]
-<br/><br/>
-
 # Feasibility - Project name
 
 |  |  |
@@ -16,7 +12,7 @@ Feasibility  &nbsp; &nbsp; &nbsp; &nbsp;  [Address of institution]  &nbsp; &nbsp
 | **Size of overall grant** | ---------- |
 
 
-**_For guidance in completing this documentation stage please see the [Feasibility guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance)_** 
+**_For guidance in completing this documentation stage please see the [Feasibility guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance)._** 
 <br/>
 
 The purpose of this document is to gather information to help decide if the project should be stopped, if unlikely to be viable. The level of detail required is at outline level.
