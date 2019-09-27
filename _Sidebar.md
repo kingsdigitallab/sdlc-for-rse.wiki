@@ -71,7 +71,7 @@
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
 
-[SUP_Archives]:https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Other_useful_guidance/Amenability_to_Archiving_SUP.odt
+[SUP_Archives]:https://www.sup.org/digital/authors/current/docs/Archivability.pdf
 [KDL_REF]: https://www.kdl.kcl.ac.uk/blog/checklist-digitaloutputs-ref/
 [Agile_handbook]: https://www.agilebusiness.org/page/ProjectFramework_00_welcome
 [FAIR_principles]: https://www.nature.com/articles/sdata201618
