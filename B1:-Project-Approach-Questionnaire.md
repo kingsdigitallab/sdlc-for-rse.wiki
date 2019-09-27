@@ -10,7 +10,7 @@ Indicate the closest collective opinion:
 
 | Ref | Statement | Strongly Agree | Agree | Neutral | Disagree | Strongly disagree | Where appropriate, comment on issues or risks related to a more negative response to this aspect of the DSDM approach |  
 |--|--|--|--|--|--|--|--|	
-| 1 | All members of the project understand and accept the DSDM approach (Philosophy, Principles and Practices) | | | | | | |
+| 1 | All members of the project understand and accept the [project management] approach (Philosophy, Principles and Practices) | | | | | | |
 | 2 | The Business Sponsor and the Business Visionary demonstrate clear and proactive ownership of the project. | | | | | | |
 | 3 | The business vision driving the project is clearly stated and understood by all members of the project team | | | | | | |
 | 4 | All project participants understand and accept that on-time delivery of an acceptable solution is the primary measure of success for the project | | | | | | | 			
