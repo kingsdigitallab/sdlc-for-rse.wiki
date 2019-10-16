@@ -40,7 +40,7 @@
     * [SDLC Developer][SDLC_developer]
     * [SDLC Tester][SDLC_tester]
     * [SDLC Technical Advisor][SDLC_techadvisor]
-* [Glossary][glossary_terms]
+* [Glossary of terms][glossary_terms]
 * Other useful documents
     * [SUP Amenability to archiving assessment][SUP_Archives]
     * [KDL Checklist for Digital Outputs Assessment in the REF][KDL_REF]
