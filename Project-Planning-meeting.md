@@ -18,7 +18,7 @@ _A sample agenda might follow this structure:_
 1. Project Manager or Director outlines the current funding situation with regard to targets and resources
 - This allows the rest of the meeting to take place so that all participants have a good understanding of potential resource bottlenecks, the volume of small, medium and large projects on the horizon, their relative chances of successful funding
 
-2. Discuss active projects approaching [**Change Freeze**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary#changefreeze)
+2. Discuss active projects approaching [**Change Freeze**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary#change-freeze-1)
 
 3. Review progress of projects in [**Pre-project**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossar#pre-project) stage
 - i.e. are application being progressed or submitted by research partners? Have projects been abandoned or left fallow? Are there any blockers that prevent the RSE Team from providing feedback to research partners?
