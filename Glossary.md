@@ -2,6 +2,10 @@
 A project enters a Change Freeze state when approaching the end of the development period and in good time so that remaining resources can be allocated to ensuring that all Must Have requirements are met. A final prioritisation of requirements is essential to make sure requirements are addressed in the most beneficial order. During Change Freeze no new functionality will be developed; resources must be preferentially allocated to bug fixing and finessing the highest priority requirements to ensure that a **Minimum Viable Product** is delivered at the very least.
 Projects might enter Change Freeze at different points depending on the nature of the development but a good rule of thumb would be to initiate Change Freeze when 10% of the development funding remains.
 
+### Minimum Viable Product (MVP)
+The MVP represents the successful development of the Must Have requirements from the Feasibility and Product Quote documents. It can be considered that failure to deliver one or more of the Must Have requirements will compromise the rationale of the project.
+
+
 ### Project Planning
 A regular *internal* team meeting for the RSE team to discuss new project ideas and current project progress, in order to judge whether a new project is a good fit for the team. This will usually consider the skills available within the team, the research interests of the team, the strategic aims of the parent institution, and the allocation of available resources. Informally, the team's experiences with particular partners might influence borderline decisions.
 
