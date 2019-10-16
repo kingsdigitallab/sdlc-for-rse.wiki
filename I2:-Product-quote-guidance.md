@@ -70,7 +70,11 @@ How will the project be managed? This documentation tends to assume that a varia
 <br/>
 
 ### 2.8. OBLIGATIONS section
-<br/><br/>
+
+It should be made clear that as well as the RSE team committing to producing a Minimum Viable Product (MVP)
+
+
+<br/>
 
 ### 2.9. LICENSING APPROACH section
 
