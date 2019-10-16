@@ -115,10 +115,11 @@ The costings table provided in this section can be concise and should summarize 
 
 ### 2.13. APPROVAL
 
+If any part of the Product Quote needs to be amended or reviewed this should be done prior to the delegated Research Team member signing the document. 
 
-| |[RSE Representative]|[Project Representative]|  
-|--|--|--|  
-|Name| | |
-|Role| | |
-|Signature| | |
-|Date| | |
+| |[RSE Representative]|[Project Representative A]|  [Project Representative B]|
+|--|--|--|--|
+|Name| | | |
+|Role| | | |
+|Signature| | | |
+|Date| | | |
