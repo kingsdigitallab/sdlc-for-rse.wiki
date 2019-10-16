@@ -26,13 +26,15 @@ Again the majority of this section could be resused from the Feasibility documen
 
 It is intended also that this text can be reused in the main funding application and it should be considered that it will form the basis of a technical review of the application. Rationale for using a particular technical strategy should be clearly stated.
 
+To assist with creating a Justification of Resources statement it is helpful to describe at a high level the involvement of the SDLC roles in the development.
 
 |Example Questions and prompts	| Check | 
 |--|--|
 |Does the proposed technical solution take into account data standards?| |
 |Does it, or will it ultimately, adhere to [FAIR principles?](https://www.nature.com/articles/sdata201618)||
 |Is it clear that the RSE team has sufficient expertise to implement the solution?| |
-|Is the solution scaleable? Does it need to be?| | 
+|Is the solution scaleable? Does it need to be?| |
+|Which RSE roles will be performing which tasks?| |
 
 <br/>
 
@@ -80,40 +82,33 @@ It should be made clear that as well as the RSE team committing to producing a M
 Make it clear who will own the intellectual property of the digital research and if it is jointly owned or if one or other party has particular rights over a certain aspect of the digital outputs.
 
 #### 2.9.1. Software
-See the Product Quote template for sample boilerplate.
+_See the Product Quote template for sample boilerplate._
 
 <br/>
 
 #### 2.9.2. Research data and content
-See the Product Quote template for sample boilerplate.
+_See the Product Quote template for sample boilerplate._
 <br/>
 
 ### 2.10. CREDITS, CITATION AND IDENTIFIERS section
 Within the RSE community there is a perception that traditionally, the RSE team's input to the project has not been sufficiently stated.
 
 This section gives an opportunity to specify when and where the team should be acknowledged and should be referred to throughout the project.
-
-See the Product Quote template for sample boilerplate.
+_See the Product Quote template for sample boilerplate._
 <br/>
 
 ### 2.11. FORWARD PLANNING
 The content of the Forward Planning section may vary considerably between institutions (depending on their policy) and between funders (depending on their requirements).
-
-See the Product Quote template for sample boilerplate.
+_See the Product Quote template for sample boilerplate._
 
 Typically, this section should aim to cover the following headings:
 <br/>
-
 #### 2.11.1. Web Hosting and Infrastructure Service Level Agreement (SLA)
-<br/>
-
 #### 2.11.2. Archiving and Sustainability
-<br/>
-
 #### 2.11.3. Research Data Management
 <br/>
-
 ### 2.12. COSTINGS
-<br/>
+The costings table provided in this section can be concise and should summarize the cost of development, administration and infrastructure for the period of the project's activity.
 
+<br/>
 ### 2.13. APPROVAL
