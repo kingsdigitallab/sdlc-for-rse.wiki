@@ -114,7 +114,7 @@ The costings table provided in this section can be concise and should summarize 
 <br/>
 
 ### 2.13. APPROVAL
-
+|--|[RSE Representative]|[Project Representative]|  
 | | | |  
 |Name|--|--|
 |Role|--|--|
