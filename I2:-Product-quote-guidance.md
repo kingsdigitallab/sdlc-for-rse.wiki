@@ -114,3 +114,9 @@ The costings table provided in this section can be concise and should summarize 
 <br/>
 
 ### 2.13. APPROVAL
+
+| | | |  
+|Name|--|--|
+|Role|--|--|
+|Signature|--|--|
+|Date|--|--|
