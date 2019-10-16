@@ -33,7 +33,8 @@ This section requires a considered justification for the project from strategic 
 |Does the project align with current internal goals and strategies?| | 
 |Does the project align with internal research interests?| | 
 |Does the project offer an opportunity to engage with new technology and approaches?| | 
-|Does the project offer an opportunity to develop a mutually beneficial strategic relationship with an interesting partner?| | 
+|Does the project offer an opportunity to develop a mutually beneficial strategic relationship with an interesting partner?| |
+|Does the project align with your institutional values and ethical considerations? | |
 
 ### 2.2 REQUIREMENTS section
 
