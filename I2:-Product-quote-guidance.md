@@ -71,23 +71,38 @@ How will the project be managed? This documentation tends to assume that a varia
 
 ### 2.8. OBLIGATIONS section
 
-It should be made clear that as well as the RSE team committing to producing a Minimum Viable Product (MVP)
-
+It should be made clear that as well as the RSE team committing to producing a Minimum Viable Product [(MVP)](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary#-minimum-viable-product-mvp-1), the research team are accepting the processes and procedures that are necessary to complete the work. The RSE team should reasonably expect that their requests for feedback and testing are responded to in a timely fashion. For the avoidance of doubt, it may be helpful to specify fixed timeframes for reponses.
 
 <br/>
 
 ### 2.9. LICENSING APPROACH section
 
+Make it clear who will own the intellectual property of the digital research and if it is jointly owned or if one or other party has particular rights over a certain aspect of the digital outputs.
+
 #### 2.9.1. Software
+See the Product Quote template for sample boilerplate.
+
 <br/>
 
 #### 2.9.2. Research data and content
+See the Product Quote template for sample boilerplate.
 <br/>
 
-### 2.10. CREDITS, CITATION AND IDENTIFIERS section 
-<br/><br/>
+### 2.10. CREDITS, CITATION AND IDENTIFIERS section
+Within the RSE community there is a perception that traditionally, the RSE team's input to the project has not been sufficiently stated.
+
+This section gives an opportunity to specify when and where the team should be acknowledged and should be referred to throughout the project.
+
+See the Product Quote template for sample boilerplate.
+<br/>
 
 ### 2.11. FORWARD PLANNING
+The content of the Forward Planning section may vary considerably between institutions (depending on their policy) and between funders (depending on their requirements).
+
+See the Product Quote template for sample boilerplate.
+
+Typically, this section should aim to cover the following headings:
+<br/>
 
 #### 2.11.1. Web Hosting and Infrastructure Service Level Agreement (SLA)
 <br/>
@@ -96,9 +111,9 @@ It should be made clear that as well as the RSE team committing to producing a M
 <br/>
 
 #### 2.11.3. Research Data Management
-<br/><br/>
+<br/>
 
 ### 2.12. COSTINGS
-<br/><br/>
+<br/>
 
 ### 2.13. APPROVAL
