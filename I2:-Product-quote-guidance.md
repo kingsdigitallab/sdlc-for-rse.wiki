@@ -64,6 +64,9 @@ The nature of Agile RSE means that the priority of the requirements can change f
 <br/>
 
 ### 2.7. MANAGEMENT APPROACH section
+
+How will the project be managed? This documentation tends to assume that a variation of Agile is being implemented, but your institution may manage things differently or even change strategies on a case by case basis. Who will be the main point of contact for the research team, and how will progress be acheived and recorded? Which other SDLC roles will be assigned to this project?
+
 <br/>
 
 ### 2.8. OBLIGATIONS section
