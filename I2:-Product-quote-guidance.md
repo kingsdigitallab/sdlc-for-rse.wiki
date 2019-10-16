@@ -1,12 +1,12 @@
 ## 1. Purpose of the Product Quote document
 
-The Product quote is the first document in a standard project lifecycle that is for an external audience.
+The Product quote is the first document in a standard project lifecycle that is intended for an external audience (i.e. beyond the RSE team).
 
-The Product Quote will form the basis of the contract under which development work will be undertaken by the RSE Team. As such, the suggested language is necessarily legalistic and comprehensive. Typically the Product Quote will be authored by the same team member (typically an Analyst) who authored the Feasibility study. This document makes extensive use of _boilerplate_ text segments as many of the obligations and protocols governing one project will be similar for many others.
+The Product Quote will form the basis of the contract under which development work will be undertaken by the RSE Team. As such, the suggested language is necessarily legalistic and as comprehensive as possible. Typically the Product Quote will be authored by the same team member (typically an Analyst) who authored the Feasibility study. This document makes extensive use of _boilerplate_ text segments as many of the obligations and protocols governing one project will be similar for others.
 
 The text should be composed in such a way that, wherever possible, a project PI preparing a funding application can make direct use of the prose in the appropriate sections fo their funding application, albeit with some guidance from the RSE team.
 
-From a workload point of view much of what was prepared for the [Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility) report can be reused in the Product Quote. It will be appropriate however to edit out some of the more discursive elements and ensure a professional tone.
+From a workload perspective, much of what was prepared for the [Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility) report can be reused in the Product Quote. It will be appropriate to edit out some of the more discursive elements and ensure a professional tone.
 
 ## 2. Completing the Product Quote
 
@@ -17,19 +17,50 @@ This section is intended to provide a summary of the research project's goals an
 
 ### 2.2. REQUIREMENTS section
 
-In practice this section should be directly transferable from the Feasibility document, having been exhaustively reviewed by members of the RSE team. 
+In practice this section _should _ be directly transferable from the Feasibility document, having been reviewed by the appropriate members of the RSE team. 
 <br/>
 
 ### 2.3. SOLUTION ARCHITECTURE section
+
+Again the majority of this section could be resused from the Feasibility document. It is important, as far as possible, to ensure that the language used here is not overly technical so that the research team are able to understand clearly what is being proposed as a technical solution. 
+
+It is intended also that this text can be reused in the main funding application and it should be considered that it will form the basis of a technical review of the application. Rationale for using a particular technical strategy should be clearly stated.
+
+
+|Example Questions and prompts	| Check | 
+|--|--|
+|Does the proposed technical solution take into account data standards?| |
+|Does it, or will it ultimately, adhere to [FAIR principles?](https://www.nature.com/articles/sdata201618)||
+|Is it clear that the RSE team has sufficient expertise to implement the solution?| |
+|Is the solution scaleable? Does it need to be?| | 
+
 <br/>
 
-### 2.4. ALTERNATIVE SOLUTIONS section 
+### 2.4. ALTERNATIVE SOLUTIONS section
+
+For the technical review it is important to demonstrate that alternative technical solutions have been considered and to justify their dismissal as viable options. The reasons for dismissing these options might be technical, time or cost related, skills related, sustainability related.
+
 <br/>
 
 ### 2.5. DEVELOPMENT APPROACH section
+
+The research team are signing an agreement when accepting the Product Quote. It is important that expectations about development practices are clearly communicated and can be referred to during the project lifespan.
+
+
+|Example Questions and prompts	| Check | 
+|--|--|
+|Where will the evolving solution be hosted?| |
+|What backup strategies are in place?| |
+|Which channels should the research team use to seek or provide feedback?| |
+|How often will review meetings take place?| |
+|When will _change freeze_ be implemented?| |
+
 <br/>
 
 ### 2.6. DELIVERY PLAN section
+
+The nature of Agile RSE means that the priority of the requirements can change from one development increment to another. The software is being developed in parallel with the research and it should reflect progress being made. For this section the development targets of the first increment should be clearly stated. Depending on the size of the project, a common sense approach is needed as to what level of detail should be specified for the second and subsequent increments.
+
 <br/>
 
 ### 2.7. MANAGEMENT APPROACH section
