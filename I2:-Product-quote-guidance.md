@@ -107,8 +107,10 @@ Typically, this section should aim to cover the following headings:
 #### 2.11.2. Archiving and Sustainability
 #### 2.11.3. Research Data Management
 <br/>
+
 ### 2.12. COSTINGS
 The costings table provided in this section can be concise and should summarize the cost of development, administration and infrastructure for the period of the project's activity.
 
 <br/>
+
 ### 2.13. APPROVAL
