@@ -18,6 +18,11 @@ The core component of this toolkit is the collection of [Document Templates](htt
 
 The document names are prefixed alpha-numerically in the usual order in which they might be used in a typical project setting. The letter is followed by a number which will denotes whether the document is 1, a template or 2, an accompanying guidance document. _NB. versioning will not be reflected in the document name_
 
+#### Abbreviations used in this resource
+
+Single letters are frequently used as shorthand for SDLC roles, particularly in the example cost tables.
+U = UI/UX Developer, D = Software Developer, A = Analyst, S = Systems Manager etc.
+
     1.1. Document templates
 
 All branding and commercially sensitive information has been removed from the original templates. The layout of the templates continues to evolve over several iterations and is geared towards achieving:
