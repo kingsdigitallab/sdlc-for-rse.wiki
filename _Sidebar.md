@@ -70,7 +70,7 @@
 [SDLC_tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Tester
 [SDLC_techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Technical-Advisor
 
-[glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/glossary
+[glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms
 
 [SUP_Archives]:https://www.sup.org/digital/authors/current/docs/Archivability.pdf
 [KDL_REF]: https://www.kdl.kcl.ac.uk/blog/checklist-digitaloutputs-ref/
