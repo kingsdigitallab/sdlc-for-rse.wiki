@@ -6,7 +6,7 @@ Projects might enter Change Freeze at different points depending on the nature o
 The MVP represents the successful development of the Must Have requirements from the Feasibility and Product Quote documents. It can be considered that failure to deliver one or more of the Must Have requirements will compromise the rationale of the project.
 
 
-### Project Planning
+### <h3 name="PP"> Project Planning </h3>
 A regular *internal* team meeting for the RSE team to discuss new project ideas and current project progress, in order to judge whether a new project is a good fit for the team. This will usually consider the skills available within the team, the research interests of the team, the strategic aims of the parent institution, and the allocation of available resources. Informally, the team's experiences with particular partners might influence borderline decisions.
 
 ### User journeys
