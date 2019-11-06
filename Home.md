@@ -25,7 +25,7 @@ All branding and commercially sensitive information has been removed from the or
 * clarity of the project aims
 * clarity of the responsibilities of participating parties
 * a logical structure for peer review (internally)
-* a considered use of [**boilerplate**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary_of_terms#boilerplate) text where applicable
+* a considered use of [**boilerplate**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms#boilerplate) text where applicable
 * transparency of the development process
 * direct reuse of text in funding applications
 
