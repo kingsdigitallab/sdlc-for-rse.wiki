@@ -1,6 +1,7 @@
 * [Home][home]
 * [Document templates][templates]
     * [A1: Terms of Reference][a1_reference]
+    * [B1: Project Approach Questionnaire][b1_project_questionnaire]
     * [F1: Feasibility][f1_feasibility]
     <!--* [C1: Business Case][c1_business]-->
     * [I1: Product Quote][i1_product_quote]
@@ -11,10 +12,10 @@
     * [K1: Evolving Solution][k1_evolving_solution]
     * [Q1: Decommissioning Authorisation][q1_decom_auth]
     * [L1: Project Review Record][l1_project_review]
-    * [B1: Project Approach Questionnaire][b1_project_questionnaire]
     * [E1: Costings table][e1_costings_table]
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference_guidance]
+    * [B2: Project Approach Questionnaire guidance][b2_project_questionnaire_guidance]
     * [F2: Feasibility guidance][b2_feasibility_guidance]
     * [I2: Product Quote guidance][i2_pq_guidance]
     * [J2: Statement of Work guidance][j2_SoW_guidance]
@@ -22,7 +23,7 @@
     * [K2: Evolving Solution guidance][k2_evolving_solution_guidance]
     * [Q2: Decommissioning Authorisation guidance][q2_decom_auth_guidance]
     * [L2: Project Review Record guidance][l2_project_review_guidance]
-    * [B2: Project Approach Questionnaire guidance][b2_project_questionnaire_guidance]
+
 * [Administration][admin]
     * Meetings
         * [Project Planning][pp_meeting]
