@@ -9,7 +9,7 @@
 | Contact(s) | Check SLA to add relevant names, including technical contact for migrated sites | 
 | Authorisation | ie. who is supposed to be responsible for authorising the decom - usually PI |
 | Date of activity | Add funder if applicable e.g. 2004-2005; 2007-2009 (funded by [funding-body]) |
-| Date archived | Date project is fully archived - VM archived, placeholder page or static page up, migration completed and DNS handed over. Check all tasks complete with responsible sysadmin |
+| Date archived | Date project is fully archived - VM archived, placeholder page or static site up, migration completed and DNS handed over. Check all tasks complete with responsible sysadmin |
 | Issue-tracker ticket | Link to issue-tracker task for sysadmin |
 | Archive URLs | -  Project URL to become placeholder page (original URL)<sup name="a1">[1](#f1)</sup> <br/> -  Access to archived site/data (e.g. [institution-repository-here], other subject/institutional repositories, Web Archive) <br/> -  Access to any relevant available code (e.g. KDL Github repository) <br/> -  Link to analytics in Google drive (e.g. CSV from webstats; PDF report from Google Analytics) |
 | Domain managenent | Project URL is managed by [institution-name-here]/Other institution/Person |
