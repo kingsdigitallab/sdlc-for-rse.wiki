@@ -2,7 +2,7 @@
  [Project name]
 <br/><br/>
 
-|  |  |
+
 --- | --- 
 | Decommissioning lead | Normally an analyst | 
 | Date | Date documentation begins  | 
