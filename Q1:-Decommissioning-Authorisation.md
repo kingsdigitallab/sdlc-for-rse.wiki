@@ -2,8 +2,8 @@
  [Project name]
 <br/><br/>
 
-
---- | --- 
+| a | b|
+| --- | --- |
 | Decommissioning lead | Normally an analyst | 
 | Date | Date documentation begins  | 
 | Contact(s) | Check SLA to add relevant names, including technical contact for migrated sites | 
