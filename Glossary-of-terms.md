@@ -1,6 +1,12 @@
 ### <h3 name="boilerplate">Boilerplate text</h3>
 Some may not be familiar with the term 'boilerplate'. Sections of the documentation are often applicable to each and every project or can be redacted or amended as needed. Such pre-written text is referred to throughout as boilerplate.
 
+### <h3 name="sponsor">Business Sponsor</h3>
+This term is taken from the project roles identified in the Agile DSDM. It identifies the party with high level ownership of the project and should be a person, or group of people, empowered to advocate for the project. Someone who has been convinced of the value of the project and is in a position to give a green light to activity.
+
+### <h3 name="visionary">Business Visionary</h3>
+This term is taken from the project roles identified in the Agile DSDM. It identifies the party who innovated the original and core concept of the project. In most RSE cases, this role is likely to be occupied by the PI(s)
+
 ### <h3 name="changefreeze">Change Freeze</h3>
 A project enters a Change Freeze state when approaching the end of the development period and in good time so that remaining resources can be allocated to ensuring that all Must Have requirements are met. A final prioritisation of requirements is essential to make sure requirements are addressed in the most beneficial order. During Change Freeze no new functionality will be developed; resources must be preferentially allocated to bug fixing and finessing the highest priority requirements to ensure that a **Minimum Viable Product** is delivered at the very least.
 Projects might enter Change Freeze at different points depending on the nature of the development but a good rule of thumb would be to initiate Change Freeze when 10% of the development funding remains.
