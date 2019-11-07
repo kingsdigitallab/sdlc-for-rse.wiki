@@ -55,7 +55,7 @@ Tick list followed by rationale for the chosen solution/s E.g. SQL files and con
 ## SUPPORTING DOCUMENTATION
 Evidence of authorisation to archive: e.g. email confirmations (convert to PDF and store in cloud storage), and any links to your issue-tracker tickets confirming agreements, other relevant communication, including details of unsuccessful attempts to contact the project partners (with dates).
 <br/>
-
+|--|--|
 | Authorisation |  Authorised by X at meeting/via email on DD Month YYYY |
 | Role |  |
 
