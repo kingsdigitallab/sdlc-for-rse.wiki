@@ -47,6 +47,8 @@ This section builds upon and refines the project requirements identified in the 
 <br/>
 For the purposes of review and planning it can be very helpful to give an indication of the RSE Roles time allocation in each requirement identified. Typically, the notation A = Analyst, D = Developer, U = UI/UX, S = Systems, P = Project Manager can be very useful for a reviewer to judge whether or not sufficient time is allocated for the tasks planned. Additionally, beyond describing the high level requirements it may be necessary to provide some practical examples of how certain functional requirements might work.
 
+It may be useful to _pre-fill_ default items in the requirements list. Some default tasks are suggested in the template document that cover what should be considered essential work such as user testing, accessibility testing, and deployment.
+
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive but aims to stimulate internal conversation in a productive way.
 
 <br/>
