@@ -17,7 +17,7 @@ Indicate the closest collective opinion:
 | 5 | The requirements can be prioritised and there is confidence that cost and time commitments can be met by flexing the scope of what's delivered. | | | | | | |	
 | 6 | All members of the project team accept that requirements should only be defined at a high level in the early phases of the project and that detail will emerge as development progresses. | | | | | | |				
 | 7 | All members of the project team accept that change in requirements is inevitable and that it is only by embracing change that the right solution will be delivered. | | | | | | | 			
-| 8 | The Business Sponsor and Business Visionary understand that active business involvement is essential and have the willingness and authority to commit appropriate business resources to the project. | | | | | | |
+| 8 | The [Business Sponsor](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms#sponsor) and [Business Visionary](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms#visionary) understand that active business involvement is essential and have the willingness and authority to commit appropriate business resources to the project. | | | | | | |
 | 9 | It is possible for the business and solution development members of the Solution Development Team to work collaboratively throughout the project. | | | | | | | 					
 | 10 | Empowerment of all members of the Solution Development Team is appropriate and sufficient to support the day-to-day decision-making needed to rapidly evolve the solution in short, focussed Timeboxes | | | | | | |
 | 11 | The DSDM roles and responsibilities are appropriately allocated and all role holders understand and accept the responsibilities associated with their role. | | | | | | |
