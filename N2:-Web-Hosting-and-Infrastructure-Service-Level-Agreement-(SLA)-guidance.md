@@ -3,9 +3,10 @@
 The Service Level Agreement (SLA) is an essential tool for making plain the levels of maintenance and support that a digital research project can expect and for what period.
 It is advisable that no project should be made live and public unless there is a paid SLA in place.
 
-This document would typically be drafted by the RSE Project Manager though it will almost certainly require input from Engineers and System Managers.
+This document would typically be drafted by the RSE Project Manager though it will almost certainly require input from Engineers/Developers and System Managers.
 
 It should be made clear from the outset of a project that the SLA is a mandatory requirement for a publicly accessible web resource. Research teams might have very little concept of the volume of maintenance work that is required to keep a web resource:
+
 * secure
 * functional
 * updated
@@ -18,11 +19,12 @@ It should be made clear from the outset of a project that the SLA is a mandatory
 <br/>
 
 ### 2.1. OVERVIEW section
-
+This section is an opportunity to recap the nature of the project and say something about its impact and value. It might include details on usage.
 <br/>
 
 #### 2.1.1. Web Hosting Service Description
-This section is used to determine the levels of service that the commisioning team can expect.
+This section is used to determine the levels of service that the commissioning team can expect.
+One of the most complex judgements for this document is the length of the SLA that can be realistically offered. This can be complicated by Long Term Support (LTS) available for the software and frameworks that are used in the project. Converting a project to work with a new version of software may add considerable time to the maintenance work.
 
 |Example questions and prompts|Check|
 |--|--|
@@ -30,6 +32,7 @@ This section is used to determine the levels of service that the commisioning te
 |What backup regime is in place?| |
 |How often will the servers be patched?| |
 |What is the procedure for renewing or reviewing this SLA?| |
+|Does any necessary upgrade of software cross major versions/releases of software?| |
 
 _See boilerplate text template for an example_
 <br/>
