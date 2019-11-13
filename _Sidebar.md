@@ -13,7 +13,6 @@
     * [Q1: Decommissioning Authorisation][q1_decom_auth]
     * [L1: Project Review Record][l1_project_review]
     * [E1: Costings table][e1_costings_table]
-    * [AHRC Data Management Plan][ahrc_dmp]
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference_guidance]
     * [B2: Project Approach Questionnaire guidance][b2_project_questionnaire_guidance]
@@ -24,6 +23,7 @@
     * [K2: Evolving Solution guidance][k2_evolving_solution_guidance]
     * [Q2: Decommissioning Authorisation guidance][q2_decom_auth_guidance]
     * [L2: Project Review Record guidance][l2_project_review_guidance]
+    * [AHRC Data Management Plan guidance][ahrc_dmp]
 
 * [Administration][admin]
     * Meetings
