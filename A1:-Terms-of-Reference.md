@@ -1,4 +1,4 @@
-# Terms of Reference - Project name
+Project name
 
 |  |  |
 --- | --- 
