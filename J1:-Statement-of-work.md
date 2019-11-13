@@ -1,4 +1,4 @@
-# Statement of Work - Project name
+Project name
 
 |  |  |
 --- | --- 
