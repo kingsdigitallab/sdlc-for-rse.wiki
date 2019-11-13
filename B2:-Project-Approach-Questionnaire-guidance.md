@@ -1,4 +1,4 @@
-##1. Purpose of the Project Approach Questionnaire (PAQ)
+## 1. Purpose of the Project Approach Questionnaire (PAQ)
 <br/><br/>
 This document is a matrix of questions to generate discussion within the RSE team. It aims to identify and risks to the project presented by any incompatibility between the project and the Agile methodology adopted by the RSE team.
 
