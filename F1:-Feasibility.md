@@ -1,4 +1,4 @@
-# Feasibility - Project name
+Project name
 
 |  |  |
 --- | --- 
