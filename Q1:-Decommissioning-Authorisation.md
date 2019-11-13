@@ -11,7 +11,7 @@
 | Date of activity | Add funder if applicable e.g. 2004-2005; 2007-2009 (funded by [funding-body]) |
 | Date archived | Date project is fully archived - VM archived, placeholder page or static site up, migration completed and DNS handed over. Check all tasks complete with responsible sysadmin |
 | Issue-tracker ticket | Link to issue-tracker task for sysadmin |
-| Archive URLs | -  Project URL to become placeholder page (original URL)<sup name="a1">[1](#f1)</sup> <br/> -  Access to archived site/data (e.g. [institution-repository-here], other subject/institutional repositories, Web Archive) <br/> -  Access to any relevant available code (e.g. KDL Github repository) <br/> -  Link to analytics in Google drive (e.g. CSV from webstats; PDF report from Google Analytics) |
+| Archive URLs | -  Project URL to become placeholder page (original URL)<sup name="a1">[1](#f1)</sup> <br/> -  Access to archived site/data (e.g. [institution-repository-here], other subject/institutional repositories, Web Archive) <br/> -  Access to any relevant available code (e.g. institutional repository) <br/> -  Link to analytics in Google drive (e.g. CSV from webstats; PDF report from Google Analytics) |
 | Domain management | Project URL is managed by [institution-name-here]/Other institution/Person |
 <br/>
 
@@ -47,7 +47,7 @@ Tick list followed by rationale for the chosen solution/s E.g. SQL files and con
 <br/>Some sample solutions:
 - [ ] **Institutional minimal storage** - retain VM image on high quality storage for a minimum of two years and then on a lower quality backup for as long as practicable thereafter
 - [ ] **Institutional minimal hosting** - static site from the resource
-- [ ] **Migration** to another host (specify which one) - suitable container for transferral to another host (include link to Statement of Work if applicable) 
+- [ ] **Migration** to another host (specify which one) - suitable container for transferral to another host (include link to [Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work) if applicable) 
 - [ ] **Institutional data management service** - deposited project-generated data and metadata on an institutional research data management service
 - [ ] **Other** institutional/subject-specific/commercial archival or storage solutions (to be described e.g. ADS; UKDS; Web Archive; external clouds services) (include link to Statement of Work if applicable)
 <br/><br/>
