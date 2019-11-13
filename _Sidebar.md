@@ -20,7 +20,6 @@
     * [I2: Product Quote guidance][i2_pq_guidance]
     * [J2: Statement of Work guidance][j2_SoW_guidance]
     * [N2: Web Hosting and Infrastructure Service Level Agreement (SLA)][n2_sla_guidance]
-    * [K2: Evolving Solution guidance][k2_evolving_solution_guidance]
     * [Q2: Decommissioning Authorisation guidance][q2_decom_auth_guidance]
     * [L2: Project Review Record guidance][l2_project_review_guidance]
 
@@ -89,7 +88,6 @@
 [c1_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C1:-Business-Case
 [i1_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote
 [l1_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record
-[k1_evolving_solution]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K1:-Evolving-Solution
 [j1_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work
 [n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
@@ -103,7 +101,6 @@
 [b2_feasibility_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance
 [i2_pq_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I2:-Product-quote-guidance
 [j2_SoW_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J2:-Statement-of-work-guidance
-[k2_evolving_solution_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K2:-Evolving-Solution-guidance
 [n2_sla_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)-guidance
 [q2_decom_auth_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance
 [l2_project_review_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record-guidance
