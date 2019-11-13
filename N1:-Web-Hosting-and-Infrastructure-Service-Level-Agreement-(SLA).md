@@ -1,6 +1,4 @@
-# Web Hosting and Infrastructure Service Level Agreement (SLA) 
-[Project Name]
-<br/><br/>
+Project Name
 
 |  |  |
 --- | --- 
