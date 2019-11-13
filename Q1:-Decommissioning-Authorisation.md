@@ -23,7 +23,7 @@ _<b name="f1">1</b> There might be more than one URL for a project (see nagios).
 <br/>
 
 ## OVERVIEW
-Project overview - can come from Terms of Reference or SLA. If these documents are unavailable a project overview can be taken from a project's 'About' page or wherever appropriate.
+Project overview.
 <br/><br/>
 
 ## BACKGROUND CONTEXT
@@ -31,7 +31,7 @@ Any relevant background information that is relevant to the project, incl. ratio
 <br/><br/>
 
 ## SITE SPECS
-Any relevant specifications connected to the working specs of the site at the time of archiving e.g. software version, disk allocation, security issues.
+Any relevant specifications connected to the working specs of the site at the time of archiving.
 <br/><br/>
 
 ## SITE FUNCTIONALITIES
@@ -39,7 +39,7 @@ Analyst would choose a minimum of 3 screenshots representing the core site funct
 <br/><br/>
 
 ## REQUIREMENTS
-Any special requirements in regard of archiving (e.g. formats for depositing).
+Any special requirements in regard of archiving.
 <br/><br/>
 
 ## DECOMMISSIONING SOLUTION
@@ -53,7 +53,7 @@ Tick list followed by rationale for the chosen solution/s E.g. SQL files and con
 <br/><br/>
 
 ## SUPPORTING DOCUMENTATION
-Evidence of authorisation to archive: e.g. email confirmations (convert to PDF and store in cloud storage), and any links to your issue-tracker tickets confirming agreements, other relevant communication, including details of unsuccessful attempts to contact the project partners (with dates).
+Evidence of authorisation to archive.
 <br/>
 
 |  |  |
