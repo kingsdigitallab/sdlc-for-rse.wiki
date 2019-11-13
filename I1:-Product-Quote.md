@@ -1,4 +1,4 @@
-# Product Quote - Project name
+Project name
 
 |  |  |
 --- | --- 
