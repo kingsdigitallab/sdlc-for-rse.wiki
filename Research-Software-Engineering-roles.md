@@ -24,6 +24,11 @@ SDLC roles:
 * [SDLC Tester][sdlc_tester]
 * [SDLC Technical Advisor][sdlc_techadvisor]
  
+<br/>
+
+![DSDM Team model](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/dsdm_team_model.png)
+
+[Download Fig.2 ](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/dsdm_team_model.png)
 
 [analyst]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst
 [projectmanager]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Project-Manager
