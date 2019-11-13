@@ -16,7 +16,6 @@ It should be made clear from the outset of a project that the SLA is a mandatory
 <br/>
 
 ## 2. Completing the Web Hosting and SLA
-<br/>
 
 ### 2.1. OVERVIEW section
 This section is an opportunity to recap the nature of the project and say something about its impact and value. It might include details on usage.
