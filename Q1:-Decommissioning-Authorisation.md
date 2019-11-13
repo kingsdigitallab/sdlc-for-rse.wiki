@@ -1,6 +1,4 @@
-# Decommissioning Authorisation 
- [Project name]
-<br/><br/>
+Project name
 
 | | |
 | -- | -- |
