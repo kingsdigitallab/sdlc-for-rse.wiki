@@ -11,13 +11,12 @@ The SoW will usually be prepared by a dedicated RSE Analyst, though input will b
 <br/>
 
 ## 2. Completing the Statement of Work
-<br/><br/>
+<br/>
 
 ### 2.1. OVERVIEW section
 This section provides an opportunity to summarise the purpose of the resource and its value in the community. Detail should be included on the technology stack being used to deliver the resource and a plain English explanation of the SoW goals should be included. _e.g._ _in order to ensure the continued availability of the resource ..._
 
 What concerns are there about the resource in its current form that effect its sustainability?
-
 <br/> 
 
 ### 2.2. OBLIGATIONS section
@@ -34,5 +33,4 @@ The requirements section is completed in the same manner as for the Feasibility 
 
 ### 2.5. APPROVAL section
 It is usual for a SoW to be peer reviewed by an Analyst, a Designer, an Engineer, a Project Manager and the Director.
-
 <br/>
