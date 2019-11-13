@@ -10,8 +10,6 @@ The following documents provide instructions and advice on how to complete the v
 
 [N2: Web Hosting and Infrastructure Service Level Agreement (SLA)](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)-guidance)
 
-[K2: Evolving Solution guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K2:-Evolving-Solution-guidance)
-
 [Q2: Decommissioning Authorisation guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance)
 
 [L2: Project Review Record guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record-guidance)
