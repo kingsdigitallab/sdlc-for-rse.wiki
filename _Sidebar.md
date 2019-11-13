@@ -29,6 +29,7 @@
     * Peer review
     * Task management
     * Budgeting and resource planning
+
 * [Research Software Roles][RSE_Roles]
     * [RS Analyst][RS_Analyst]
     * [RS Engineer][RS_engineer]
@@ -43,7 +44,11 @@
     * [SDLC Developer][SDLC_developer]
     * [SDLC Tester][SDLC_tester]
     * [SDLC Technical Advisor][SDLC_techadvisor]
+
+* [Scenarios and examples][scenarios]
+
 * [Glossary of terms][glossary_terms]
+
 * Other useful documents
     * [SUP Amenability to archiving assessment][SUP_Archives]
     * [KDL Checklist for Digital Outputs Assessment in the REF][KDL_REF]
@@ -73,6 +78,8 @@
 [SDLC_developer]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Developer
 [SDLC_tester]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Tester
 [SDLC_techadvisor]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/SDLC-Technical-Advisor
+
+[scenarios]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Scenarios-and-examples
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms
 
