@@ -17,5 +17,3 @@ The following documents provide instructions and advice on how to complete the v
 [L2: Project Review Record guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record-guidance)
 
 [B2: Project Approach Questionnaire guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2:-Project-Approach-Questionnaire-guidance)
-
-[AHRC Data Management Plan guidance](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/AHRC-Data-Management-Plan)
