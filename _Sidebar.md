@@ -51,6 +51,7 @@
     * [DSDM Agile Project Framework Handbook][Agile_handbook]
     * [FAIR Guiding Principles for scientific data management and stewardship][FAIR_principles]
     * [SDLC Roles][SDLC_Roles]
+    * [AHRC Data Management Plan][AHRC_dmp]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
@@ -81,6 +82,7 @@
 [Agile_handbook]: https://www.agilebusiness.org/page/ProjectFramework_00_welcome
 [FAIR_principles]: https://www.nature.com/articles/sdata201618
 [SDLC_Roles]:https://zenodo.org/record/2559235#.XaXdAWbTVhE
+[AHRC_dmp]:https://ahrc.ukri.org/documents/guides/data-management-plan/
 
 [a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility
