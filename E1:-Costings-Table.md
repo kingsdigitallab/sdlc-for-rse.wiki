@@ -7,18 +7,18 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 
 | | |
 |--|--|
-| Web application | 1.  Year 1<br> * Analyst, - FTE, - days, - hours, - £<br> * UI/UX designer/developer, - FTE, - days, - £<br> * Senior Developer, - FTE, - days, - £<br><br> 2. Year 2<br> * Analyst, - FTE, - days, - hours, - £<br> * UI/UX designer/developer, - FTE, - days, - £<br> * Senior Developer, - FTE, - days, - £<br><br> 3. Total £ + 10% = £ |
-| Infrastructure | -GB, for 8 years (3 years project proposal, 5 years post project maintenance): £ |
+| Product | 1.  Year 1<br> * Analyst, - FTE, - days, - hours, - £<br> * UI/UX designer/developer, - FTE, - days, - £<br> * Senior Developer, - FTE, - days, - £<br><br> 2. Year 2<br> * Analyst, - FTE, - days, - hours, - £<br> * UI/UX designer/developer, - FTE, - days, - £<br> * Senior Developer, - FTE, - days, - £<br><br> 3. Total £ + 10% = £ |
+| Infrastructure | -GB, for x years (y years project proposal, z years post project maintenance): £ |
 
 <br/><br/>
 
 | Year(s) | Deiverable | Role | FTE | Hourly Rate | Days | Total |
 |--|--|--|--|--|--|--|
-| 1 | Web application |  | | | | | 			
+| 1 | Product |  | | | | | 			
 | | | | | | | |		
 | | | | | | | |		
 | | Administration | | | | | | |	
-| Infrastructure | -GB, for 8 years (3 years project proposal, 5 years post project maintenance) | | | | | |					
+| Infrastructure | -GB, for x years (y years project proposal, z years post project maintenance) | | | | | |					
 | TOTAL | | | | | | | 		
 
 <br/><br/>
