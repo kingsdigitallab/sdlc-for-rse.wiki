@@ -1,5 +1,4 @@
-## Project Approach Questionnaire (PAQ)
-[Project name]
+Project name
 
 | | | | |
 |--|--|--|--|
