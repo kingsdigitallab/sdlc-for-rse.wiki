@@ -12,8 +12,6 @@ The following documents should be used to record the various stages of the SDLC 
 
 [N1: Web Hosting and Infrastructure Service Level Agreement (SLA)](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA))
 
-[K1: Evolving Solution](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/K1:-Evolving-Solution)
-
 [Q1: Decommissioning Authorisation](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation)
 
 [L1: Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record)
