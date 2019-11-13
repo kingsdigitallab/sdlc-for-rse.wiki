@@ -27,9 +27,9 @@
 * [Administration][admin]
     * Meetings
         * [Project Planning][pp_meeting]
-        * Peer review
-        * Task management
-        * Budgeting and resource planning
+    * Peer review
+    * Task management
+    * Budgeting and resource planning
 * [Research Software Roles][RSE_Roles]
     * [RS Analyst][RS_Analyst]
     * [RS Engineer][RS_engineer]
