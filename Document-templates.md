@@ -25,3 +25,6 @@ The following documents should be used to record the various stages of the SDLC 
 [E1: Costings Table](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/E1:-Costings-Table)
 
 <!--[P1: Benefits Assessment](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment)-->
+
+
+[AHRC Data Management Plan](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/AHRC-Data-Management-Plan)
