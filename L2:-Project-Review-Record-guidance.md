@@ -2,7 +2,6 @@
 <br/><br/>
 
 ## 2. Completing the Project Review Record
-<br/><br/>
 
 ### 2.1. REQUIREMENTS
 <br/><br/>
