@@ -11,7 +11,6 @@ The SoW will usually be prepared by a dedicated RSE Analyst, though input will b
 <br/>
 
 ## 2. Completing the Statement of Work
-<br/>
 
 ### 2.1. OVERVIEW section
 This section provides an opportunity to summarise the purpose of the resource and its value in the community. Detail should be included on the technology stack being used to deliver the resource and a plain English explanation of the SoW goals should be included. _e.g._ _in order to ensure the continued availability of the resource ..._
