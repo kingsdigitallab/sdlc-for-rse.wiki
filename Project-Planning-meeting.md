@@ -29,6 +29,10 @@ _A sample agenda might follow this structure:_
 
 6. Potential projects - a GO/ NO GO decision
 - In light of all the topics discussed, the RSE team can discuss the relative merits and strategic suitability of any new project ideas that have been proposed. Following these discussions the RSE team can arrange to follow up, politely decline, or redirect the researcher(s).
+<br/><br/>
 
+![Development process](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/KDL_process_diagram.jpg)
+
+[Download Fig. 6](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/KDL_process_diagram.jpg)
 
 
