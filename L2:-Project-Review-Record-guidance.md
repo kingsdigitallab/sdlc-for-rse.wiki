@@ -34,3 +34,9 @@ This section is filled in during internal and partners-facing review meetings. I
 #### 2.3.5. Business benefits
 The benefits that should accrue incrementally from the solution delivered are listed here and summarised to the partner, if appropriate, during the review meeting when the increment is discussed.
 <br/><br/>
+
+<img src="https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/timeboxes.png" width="600">
+
+_Copyright Agile Business Consortium Limited._
+
+[Download Fig.4](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/timeboxes.png)
