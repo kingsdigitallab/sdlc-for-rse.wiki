@@ -39,4 +39,4 @@ The benefits that should accrue incrementally from the solution delivered are li
 
 _Copyright Agile Business Consortium Limited._
 
-[Download Fig.4](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/timeboxes.png)
+[Download Fig. 5](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/timeboxes.png)
