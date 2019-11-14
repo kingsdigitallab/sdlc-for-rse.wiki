@@ -73,11 +73,27 @@ This section is used to summarise the main deliverables of the project. Although
 
 _**Must Have** requirements are those that would compromise the rationale of the project if not delivered. Test whether the core goals of the research can still be met, even at considerable inconvenience, if this requirement were not fulfilled._
 
+<br/>
+
 _**Should Have** requirements are those that would significantly improve workflow and reduce inconvenience for users attempting to achieve a core goal of the research. These requirements, if not directly applicable to a particular Must Have requirement, may be of secondary importance to the core research goals._
+
+<br/>
 
 _**Could Have** requirements are those that provide marginal improvements in workflow and may be aesthetic or of tertiary importance to the core research goals._
 
+<br/>
+
 _**Won’t Have** requirements are those that are aspirational in nature but present significant technical and practical obstacles given the timeframe and funding proposed or allowing for the current technical landscape. They may present very marginal benefits to the overall project goal or may be more suited to follow on research pending the successful completion of the initial project._
+
+<br/>
+
+<img src="https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/moscow.png" width="450">
+
+_Copyright Agile Business Consortium Limited._
+
+[Download Fig. 3](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/images/moscow.png)
+
+<br/>
 
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive, but aims to stimulate internal conversation in a productive way.
 <br/>
