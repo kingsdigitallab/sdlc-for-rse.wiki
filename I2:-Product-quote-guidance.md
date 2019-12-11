@@ -117,6 +117,8 @@ The costings table provided in this section can be concise and should summarize 
 
 If any part of the Product Quote needs to be amended or reviewed this should be done prior to the delegated Research Team member signing the document. 
 
+_NB. The Product Quote should be signed by the PI prior to any application being submitted, and then countersigned by the designated RSE team member_
+
 | |[RSE Representative]|[Project Representative A]|  [Project Representative B]|
 |--|--|--|--|
 |Name| | | |
