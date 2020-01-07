@@ -74,7 +74,7 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 <tr>
 <td></td>
 <td>Infrastructure</td>
-<td colspan="4"></td>
+<td colspan="4">_Items_ e.g. RAM, CPU, Domain, maintenance etc. </td>
 <td></td>
 </tr>
 <tr>
