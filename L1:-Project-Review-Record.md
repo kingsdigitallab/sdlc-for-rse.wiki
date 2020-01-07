@@ -37,7 +37,7 @@ Provides depth and detail for each timebox identified in the delivery plan.
 <br/>
 
 ### Timebox Review Record `#.#`
-Record feedback from the from the reviews at the end of each timebox.
+Record feedback from the reviews at the end of each timebox.
 <br/><br/>
 
 ### Review of the delivered solution
