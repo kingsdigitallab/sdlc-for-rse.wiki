@@ -14,12 +14,12 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 
 | Year(s) | Deliverable | Role | FTE | Hourly Rate | Days | Total |
 |--|--|--|--|--|--|--|
-| 1 | Product |  | | | | | 			
-| 2 | | | | | | |		
-| 3 | | | | | | |	
+| 1 | _Requirement e.g. WebApp_ |  | | | | | 			
+| 2 | ... | | | | | |		
+| 3 | ... | | | | | |	
 | ... | | | | | | |		
 | | Administration | | | | | | |	
-| Infrastructure | | | | | | |					
+| | Infrastructure | | | | | | |					
 | TOTAL | | | | | | | 		
 
 <br/><br/>
