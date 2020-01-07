@@ -28,7 +28,7 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 <tbody>
 <tr>
 <td>1</td>
-<td><em>Requirement e.g. WebApp</em></td>
+<td><em>e.g. <br />WebApp<br />Data modelling</em></td>
 <td>e.g.<br /> RSE Engineer<br />RSE UI/UX </td>
 <td>e.g.<br />0.3<br />0.5</td>
 <td>e.g.<br />£xxx<br />£yyyy</td>
