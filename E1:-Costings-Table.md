@@ -11,16 +11,7 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 | Infrastructure | -GB, for x years (y years project proposal, z years post project maintenance): £ |
 
 <br/><br/>
-
-| Year(s) | Deliverable | Role | FTE | Hourly Rate | Days | Total |
-|--|--|--|--|--|--|--|
-| 1 | _Requirement e.g. WebApp_ |  | | | | | 			
-| 2 | ... | | | | | |		
-| 3 | ... | | | | | |	
-| ... | | | | | | |		
-| | Administration | | | | | | |	
-| | Infrastructure | | |					
-| TOTAL | 		
+		
 
 <table>
 <thead>
@@ -87,7 +78,7 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 <td></td>
 </tr>
 <tr>
-<td colspan="5">TOTAL</td>
+<td colspan="6">TOTAL</td>
 <td></td>
 </tr>
 </tbody>
