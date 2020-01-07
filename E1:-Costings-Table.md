@@ -19,7 +19,7 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 | 3 | ... | | | | | |	
 | ... | | | | | | |		
 | | Administration | | | | | | |	
-| | Infrastructure | | | | | | |					
+| | Infrastructure | | |					
 | TOTAL | | | | | | | 		
 
 <br/><br/>
