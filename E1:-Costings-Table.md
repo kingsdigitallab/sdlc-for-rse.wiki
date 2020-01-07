@@ -84,15 +84,10 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 <td></td>
 <td>Infrastructure</td>
 <td colspan="4"></td>
-
+<td></td>
 </tr>
 <tr>
-<td>TOTAL</td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td colspan="5">TOTAL</td>
 <td></td>
 </tr>
 </tbody>
