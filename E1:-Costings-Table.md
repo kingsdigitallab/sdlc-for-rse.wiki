@@ -12,13 +12,12 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 
 <br/><br/>
 
-| Year(s) | Deiverable | Role | FTE | Hourly Rate | Days | Total |
+| Year(s) | Deliverable | Role | FTE | Hourly Rate | Days | Total |
 |--|--|--|--|--|--|--|
 | 1 | Product |  | | | | | 			
-| | | | | | | |		
-| | | | | | | |		
+| | | | | | | |			
 | | Administration | | | | | | |	
-| Infrastructure | -GB, for x years (y years project proposal, z years post project maintenance) | | | | | |					
+| Infrastructure | | | | | | |					
 | TOTAL | | | | | | | 		
 
 <br/><br/>
