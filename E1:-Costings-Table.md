@@ -29,10 +29,10 @@ _Separate tables for reference. For context, please see [F1: Feasibility](https:
 <tr>
 <td>1</td>
 <td><em>Requirement e.g. WebApp</em></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
+<td>e.g.<br /> RSE Engineer<br />RSE UI/UX </td>
+<td>e.g.<br />0.3<br />0.5</td>
+<td>e.g.<br />£xxx<br />£yyyy</td>
+<td>e.g.<br />73 <br />120</td>
 <td></td>
 </tr>
 <tr>
