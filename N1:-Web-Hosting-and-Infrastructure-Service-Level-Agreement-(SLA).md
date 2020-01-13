@@ -23,6 +23,7 @@ Insert project background, history, funding, technical details etc.
 <br/>
 
 ### Web Hosting Service Description
+_Sample text_
 [RSE team] will provide server infrastructure for web hosting located at [institution-name-here] for the duration of this Service Level Agreement (SLA). The web hosting infrastructure is based on [name-your] virtualisation technology, and is regularly upgraded to ensure sustained levels of security, performance, and reliability. A dedicated full time member of staff is responsible for the management of server infrastructure, backed up by [RSE team] institutional Information Technology Services department. Regular (daily) backup procedures are in place, with each backup being retained for 30 days. Backups can be used not only for data recovery but also to fully recover a virtual server into an operational state.<br/>
 [RSE team] will contact the client 6 months prior to the expiration of this SLA to discuss further hosting and maintenance arrangements. Post-SLA options that are available at the time of signing include SLA extension, archiving or migration, and we will endeavour to find the best solution for your project.
 <br/>
