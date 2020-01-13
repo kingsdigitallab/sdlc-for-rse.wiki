@@ -12,6 +12,7 @@ Project Name
 | **Size of overall grant** | ---------- |
 | **Start date** | ---------- |
 | **End date** | ---------- |
+| **Release date** | ---------- |
 <br/><br/>
 
 **_For guidance in completing this documentation stage please see the [Web Hosting and Infrastructure SLA guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N2:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)-guidance)._** 
