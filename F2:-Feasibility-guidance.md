@@ -50,9 +50,10 @@ For the purposes of review and planning it can be very helpful to give an indica
 It may be useful to _pre-fill_ default items in the requirements list. Some default tasks are suggested in the template document that cover what should be considered essential work such as user testing, accessibility testing, and deployment. Note that in the template the 'Priority' column may show several alternatives in brackets, eg. [M, S, or W]. For these items the priority is given as as options because the _actual_ priority will depend on the nature of the resource covered by the Feasibility. For certain types of digital output some of these defaults either may not be applicable or will not need to be mandatory. However, for the majority of KDL projects all these defaults will be MUST HAVE. The following table lists FOO
 
 
-| ID | Priority |
-|--|--|
-|KDL02 |MUST HAVE for any project in which KDL builds a public-facing resource.<br/>SHOULD HAVE for any project in which KDL build a non-public resource. Here it will be optional because the resource will be non-public, but as a matter of best practice for all users, including private ones, it is still strongly recommended.<br/>WON"T HAVE for any project in which KDL is not building a digital resource. Also do not allocate any days in this case. |
+| ID | Requirement | Priority |
+|--|--|--|
+|KDL02 |Web accessibility testing |MUST HAVE for any project in which KDL builds a public-facing resource.<br/>SHOULD HAVE for any project in which KDL build a non-public resource. Here it is optional because the resource will be non-public, but as a matter of best practice for all users, including private ones, it is still strongly recommended.<br/>WON"T HAVE for any project in which KDL is not building a digital resource. Also do not allocate any days in this case. |
+|KDL03|Usability testing |MUST HAVE for any project in which KDL builds a public-facing resource. This testing must happen at least once, but obviously could happen more than once - especially on a multi-year large-budget project.<br/>SHOULD HAVE for any project in which KDL build a non-public resource. This assumes testing by project partners will occur throughout evolutionary development. Optionally MUST HAVE if project involves a group of potential private users who are not able to test during evolutionary development.<br/>WON"T HAVE for any project in which KDL is not building a digital resource. Also do not allocate any days in this case |
 
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive but aims to stimulate internal conversation in a productive way.
 
