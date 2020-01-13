@@ -82,3 +82,4 @@ _[RSE team] offers a range of archiving services for projects that are either at
 | Signature | -----|----- |
 | Date |----- |-----|
 
+(_Include institutional Terms and Conditions as applicable_)
