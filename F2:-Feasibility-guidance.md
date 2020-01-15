@@ -60,7 +60,7 @@ The following are additional guidance notes about several of the default KDL req
 
 | ID | Requirement | Notes |
 |--|--|--|
-|KDL03 |Usability testing |should involve members of target audience who are unfamiliar with the application<br/>the requirement description and/or technical solution must state clearly that partners are responsible for supplying & organizing the group of test users<br/>the timing of this requirement within funded period can be variable and should be decided jointly by partners & UI/UX team|
+|KDL03 |Usability testing |- should involve members of target audience who are unfamiliar with the application<br/>- the requirement description and/or technical solution must state clearly that partners are responsible for supplying & organizing the group of test users<br/>- the timing of this requirement within funded period can be variable and should be decided jointly by partners & UI/UX team|
 |KDL0 | | |
 |KDL0 | | |
 |KDL0 | | |
