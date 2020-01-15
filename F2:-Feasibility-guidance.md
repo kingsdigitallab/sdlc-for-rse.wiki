@@ -54,8 +54,17 @@ It may be useful to _pre-fill_ default items in the requirements list. Some defa
 |--|--|--|
 |KDL02 |Web accessibility testing |MUST HAVE for any project in which KDL builds a public-facing resource.<br/>SHOULD HAVE for any project in which KDL build a non-public resource. Here it is optional because the resource will be non-public, but as a matter of best practice for all users, including private ones, it is still strongly recommended.<br/>WON"T HAVE for any project in which KDL is not building a digital resource. Also do not allocate any days in this case. |
 |KDL03|Usability testing |MUST HAVE for any project in which KDL builds a public-facing resource. This testing must happen at least once, but obviously could happen more than once - especially on a multi-year large-budget project.<br/>SHOULD HAVE for any project in which KDL build a non-public resource. This assumes testing by project partners will occur throughout evolutionary development. Optionally MUST HAVE if project involves a group of potential private users who are not able to test during evolutionary development.<br/>WON"T HAVE for any project in which KDL is not building a digital resource. Also do not allocate any days in this case |
-|KDL04-09|Acceptance testing<br/>Change freeze<br/>Web accessibility final test & statement<br/>Security test<br/>Deployment<br/>sign-off of SLA or handover agreement  |MUST HAVE for any project in which KDL builds a digital resource, whether public facing or private<br/>WON"T HAVE for any project in which KDL is not building a digital resource. Also do not allocate any days in this case |
+|KDL04-09|Acceptance testing<br/><br/>Change freeze<br/><br/>Web accessibility final test & statement<br/><br/>Security test<br/><br/>Deployment<br/><br/>Sign-off of SLA or handover agreement  |MUST HAVE for any project in which KDL builds a digital resource, whether public facing or private<br/>WON"T HAVE for any project in which KDL is not building a digital resource. Also do not allocate any days in this case |
 
+The following are additional guidance notes about several of the default KDL requirements:
+
+| ID | Requirement | Notes |
+|--|--|--|
+|KDL03 |Usability testing |should involve members of target audience who are unfamiliar with the application<br/>the requirement description and/or technical solution must state clearly that partners are responsible for supplying & organizing the group of test users<br/>the timing of this requirement within funded period can be variable and should be decided jointly by partners & UI/UX team|
+|KDL0 | | |
+|KDL0 | | |
+|KDL0 | | |
+|KDL0 | | |
 
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive but aims to stimulate internal conversation in a productive way.
 
