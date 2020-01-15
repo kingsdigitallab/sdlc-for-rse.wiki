@@ -81,7 +81,9 @@ The matrix below offers some prompts and key questions for effectively completin
 |What are the design requirements of the website? e.g. a landmark resource with a strong brand identity, limited brand identity with a focus on specialist functionality, or a completely standard backend interface which will only be used by the project team etc.| | 
 |Will the resource draw upon third-party data or resources?| | 
 |Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc.| | 
+
 Categorise these requirements into the MoSCoW classification	
+
 TIP: in the Project-specific requirements table _don't finalize the requirement ID values until Feasibility is signed off by KDL reviewers_; it's a great nuisance to have to change them as requirements are added during review.
 
 ## 2.3 SOLUTION ARCHITECTURE DEFINITION section
