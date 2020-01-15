@@ -62,9 +62,7 @@ The following are additional guidance notes about several of the default KDL req
 |--|--|--|
 |KDL03 |Usability testing |- should involve members of target audience who are unfamiliar with the application<br/>- but also note that if the test object is a redesign of an earlier site, the testers should include users of the earlier version<br/>- the requirement description and/or technical solution must state clearly that partners are responsible for supplying & organizing the group of test users<br/>- the timing of this requirement within funded period can be variable and should be decided jointly by partners & UI/UX team<br/>- the recommended minimum time allocations for this requirement are:<br/>A 3<br/>D 5<br/>U 5 |
 |KDL04 |Acceptance testing |- the purpose is to see if partners agree that resource meets at least all the MUST HAVE requirements<br/>- the testing should involve project partners<br/>- the timing should be late in development but prior to change freeze|
-|KDL0 | | |
-|KDL0 | | |
-|KDL0 | | |
+|KDL05 |Change freeze |- should come after Acceptance testing to allow for possibility that Acceptance testing exposes need for a feature change (obviously this ought not to happen if we do increments & partner review scrupulously, but ...)<br/>- time allotment for change freeze should be decided based on the size of the project and the complexity of the application. As a rough guide, reasonable amounts for projects that are Medium sized would be:<br/>A 3<br/>D 5<br/>U 5|
 
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive but aims to stimulate internal conversation in a productive way.
 
@@ -84,6 +82,7 @@ The matrix below offers some prompts and key questions for effectively completin
 |Will the resource draw upon third-party data or resources?| | 
 |Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc.| | 
 Categorise these requirements into the MoSCoW classification	
+TIP: in the Project-specific requirements table _don't finalize the requirement ID values until Feasibility is signed off by KDL reviewers_; it's a great nuisance to have to change them as requirements are added during review.
 
 ## 2.3 SOLUTION ARCHITECTURE DEFINITION section
 This section should provide an overview of the stack of technologies to employed and justification for their applicability.
