@@ -135,8 +135,6 @@ _Where funders require, [RSE Team] makes full provision for hosting and maintain
 
 For the purposes of peer review it is recommended that the estimated costs should be itemised as clearly as possible. There is generally no need for this fine level of detail in the final Product Quote but it is essential to keep a clear record of cost calculations, for reasons of transparency, audit, and future planning.
 
-In the 'Requirements and administration' table the rows 'Non-infrastructure costs - only MUST & SHOULD HAVE' and 'Non-infrastructure costs - just MUST HAVE'  are optional, but showing how the costs break down by priority can be very useful, especially if an analyst needs to advise the project partner(s) on reducing their costs.
-
 ### 2.9 FEASIBILITY ASSESSMENT
 
 In practice this section should be completed after stage 3.1 detailed below. It indicates that all relevant information and all relevant expertise has been considered. At this point the RSE team will still have the option of rejecting the project as not feasible.
