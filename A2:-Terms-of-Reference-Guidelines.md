@@ -19,6 +19,8 @@ The matrix below offers some prompts and key questions for completing this secti
 
 | Example questions and prompts | Check | 
 |--|--|
+| What is the core idea, vision, and context? | |  
+| What are the research questions partners aim to tackle with this digital project? | | 
 | What knowledge domains are being explored? | |   	 
 | What disciplines does the research draw on? | |   	 
 | What data sources are being considered for use? | | 	 
@@ -116,7 +118,7 @@ The matrix below offers some prompts and key questions for effectively completin
 
 ###  2.4 RISKS AND ISSUES section
 
-This section attempts to direct early planning decisions toward possible difficulties and complications with the research project. Anything which represents reputational risk, or complicates achieving a successful outcome should be considered here.
+This section attempts to direct early planning decisions toward possible difficulties and complications with the research project. Anything which represents security, legal and reputational risk, or complicates achieving a successful outcome should be considered here.
 
 The matrix below offers some prompts and key questions for effectively completing this section. It is not exhaustive, but aims to stimulate internal conversation in a productive way.
 <br/>
@@ -137,6 +139,8 @@ This section should summarise the technical constraints of the project.
 |Does a finished resource need to be hosted externally?| |
 |What level of use/traffic should be planned for?| |
 |Are there data standards, either _de facto_ or _de jure_, that the resource must comply with? What are they?| |  
+|Are data input or export in a particular formats expected? What are they?| |
+|Is data versioning expected?| |
 
 <br/>
 
