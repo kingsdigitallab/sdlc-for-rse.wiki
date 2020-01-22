@@ -66,7 +66,7 @@ The matrix below offers a selection of helpful prompts which can guide the RSE t
 
 ### 2.3 REQUIREMENTS section
 
-This section is used to summarise the main deliverables of the project. Although prioritisation might not be practical or desirable at this stage, it is worth attempting to identify those outputs that, if not delivered, would compromise the rationale of embarking the project. All requirements should be considered from infrastructure upwards.
+This section is used to summarise the main deliverables of the project. Although prioritisation might not be practical or desirable at this stage, it is worth attempting to identify those outputs that, if not delivered, would compromise the rationale of embarking the project. All requirements should be considered, functional and non-functional, from infrastructure upwards.
 <br/>
 
 ####  2.3.1 MoSCoW prioritisation
