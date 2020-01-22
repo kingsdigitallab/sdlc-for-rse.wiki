@@ -2,7 +2,7 @@
 
 The Terms of Reference (ToR) document is created based on initial contact with the potential partner(s). It can be produced by any member of the Research Software Engineering (RSE) team, though it will usually be created by the team member occupying the [Research Software Analyst][RS_Analyst] (RSA) role. It is not intended to be a customer facing document but rather a record for the RSE team of the main requirements identified in the project and it will be used for regular referral during the early stages of the project.
 
-If the RSE team choose to adopt a [Project Planning](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Glossary_of_terms.md/#project-planning) stage the information in this document can be used to inform decisions about whether or not the research fits well with your institutional goals and your team remit. It may also be a helpful early indicator of feasibility.
+If the RSE team choose to adopt a [Project Planning](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Glossary_of_terms.md/#project-planning) stage the information in this document can be used to inform decisions about whether or not the research fits well with your institutional goals and your team remit. It may also be a helpful early indicator of feasibility and proves to be very useful as reference documentation in the absence of team members who had initial contacts with partners or when substantial time lapses between follow up meetings with partners.
 
 At a minimum it should cover the high-level concepts in sufficient detail to enable discussion of the appropriate technical and management strategies with entire RSE team at the [Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance) stage.
 
