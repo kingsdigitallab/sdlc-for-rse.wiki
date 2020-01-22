@@ -27,7 +27,7 @@ The matrix below offers some prompts and key questions for completing this secti
 | What concrete outputs are anticipated to come from the research? | |  
 | How is the project team structured in terms of institutions, responsibilities and leadership? | | 
 | What other organisations are involved? | | 
-| What level of funding is secured? | |  
+| What level of funding is secured or targeted? | |  
 | Who are the intended audiences for the project? | | 	  	 
 | How will the intended audiences interact with the research outputs? | | 	 
 | What is the time span for the project? Submission deadlines? Commencement? | |  
