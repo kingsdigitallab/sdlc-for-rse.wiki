@@ -152,7 +152,8 @@ As is the nature of research projects, many months may pass between meetings or 
 
 | Example questions and prompts |Check| 
 |--|--|
-|What other online resources most closely represent the aims of this project?| |
+|What other online resources most closely represent the aims of or inspiration for this project?| |
+|What research papers or other publications might help the non-domain expert become acquainted with the research topic? | |
 |What research papers or other publications might help the non-domain expert become acquainted with the research topic? | |
 
 <br/>
