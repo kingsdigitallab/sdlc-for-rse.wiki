@@ -57,7 +57,7 @@ The matrix below offers a selection of helpful prompts which can guide the RSE t
 | Does the project align with current internal goals and strategies? | | 
 | Does the project align with internal research interests? | | 
 | Does the RSE team have access to the necessary expertise to fulfil the project requirements? | |   	 
-| How amenable to digitisation are the data sources being proposed? | | 
+| How amenable to digitisation or to computational processing are the data sources being proposed? | | 
 | How amenable to archiving is the project being proposed? | |  
 | Are the ambitions of the team realistic? | |
 | Does the project present ethical concerns? | |
