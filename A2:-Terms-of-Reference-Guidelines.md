@@ -148,7 +148,7 @@ This section encourages consideration of the likely impact of the research proje
 
 ### 2.7 RELATED RESOURCES section
 
-As is the nature of research projects, many months may pass between meetings or waiting for the right funding call to come along. Staff may change, or similar projects may crop up. Researchers approaching the RSE Lab will often have had time to reflect on many different approaches to their research questions and can be valuable way of keeping up with the state-of-the-art in many different domains.
+As is the nature of research projects, many months may pass between meetings or waiting for the right funding call to come along. Staff may change, or similar projects may crop up. Researchers approaching the RSE Lab will often have had time to reflect on many different approaches to their research questions and this section can be a valuable way of keeping up with the state-of-the-art in many different domains.
 
 | Example questions and prompts |Check| 
 |--|--|
