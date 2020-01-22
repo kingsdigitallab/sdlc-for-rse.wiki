@@ -60,6 +60,8 @@ The matrix below offers a selection of helpful prompts which can guide the RSE t
 | Does the project align with internal research interests? | | 
 | Does the RSE team have access to the necessary expertise to fulfil the project requirements? | |   	 
 | How amenable to digitisation or to computational processing are the data sources being proposed? | | 
+| Are there sample data to access and assess? | | 
+| Where are the datasets hosted if they already exist or where is the project team expecting to host them, and for how long? | |  
 | How amenable to archiving is the project being proposed? | |  
 | Are the ambitions of the team realistic? | |
 | Does the project present ethical concerns? | |
@@ -107,10 +109,11 @@ The matrix below offers some prompts and key questions for effectively completin
 | How much storage is likely to be required for any source materials? | |  	 
 | Does the project require a website? If so, what is its primary purpose? e.g. Dissemination, Research platform etc. | | 
 | Does the project require bespoke data structures? If so, which forms are most suitable? e.g relational database, graph database, XML etc. | | 
+| What kind of data (type, format and size) is the project team expecting to create and/or process? | | 
 | Are there domain specific conventions and standards that must be observed, such as metadata standards formats, ontologies etc? | | 
 | What are the design requirements of the website? e.g. a landmark resource with a strong brand identity, or limited brand identity with a focus on specialist functionality, or a completely standard backend interface which will only ever be used by the project team etc. | |  
 | For a web resource or stand-alone piece of software, what are the key user interactions that should be possible? e.g. textual search, faceted search, free browsing, data entry, moderated contributions from the public, forums, map visualisations, data visualisations, API etc. | | 
-| Will the resource draw upon third-party data or resources? | |  
+| Will the resource draw upon third-party data or resources? Are there issues of copyright and licensing to consider?| |  
 | Will there be consultancy products? e.g. reports, scoping documents, design guidelines, etc. | |   	 
 | **When this list of requirements is completed, attempt to prioritise the items using the MoSCoW classification described above** | | 
 
@@ -136,6 +139,7 @@ This section should summarise the technical constraints of the project.
 | Example questions and prompts |Check| 
 |--|--|
 |Does the potential partner require that a particular software solution is used? If so, why?| |
+|Are there issue of compatibility with the RSE team software stack and workflows?| |
 |Does a finished resource need to be hosted externally?| |
 |What level of use/traffic should be planned for?| |
 |Are there data standards, either _de facto_ or _de jure_, that the resource must comply with? What are they?| |  
