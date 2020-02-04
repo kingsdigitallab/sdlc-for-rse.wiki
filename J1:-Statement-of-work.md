@@ -24,7 +24,7 @@ _**This is sample boilerplate text, edit as necessary.**_
 
 In accepting this quote, the PI (or project equivalent) accepts responsibility for ensuring that feedback requested by [RSE team] during the development phase is provided in a timely manner. Failing to respond to requests for user testing and review may jeopardise [RSE Team's] ability to deliver to agreed timescales and may impact the delivery of individual requirements. Project teams should nominate a primary and secondary contact to minimise any risk that urgent requests for feedback are not acknowledged and responded to quickly.
 
-During normal development time, [RSE team]  require that requests for feedback are acted on within [x] days of the request being made. During the **change freeze** period prior to project completion, [RSE team]  require that feedback is received within [y] day(s) of being requested.
+During normal development time, [RSE team]  require that requests for feedback are adequately responded to within [x] days of the request being made. During the **change freeze** period prior to project completion, [RSE team]  require that feedback is received within [y] day(s) of being requested.
 <br/><br/>
 
 ## SUBCONTRACTING
