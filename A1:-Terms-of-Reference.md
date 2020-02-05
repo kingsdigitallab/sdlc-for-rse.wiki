@@ -42,6 +42,7 @@ Risks identified at this point, including identified issues
 <br/><br/>
 
 ## IMPACT
+Likely impact of the research project on the relevant research community as well as the reach and significance of the project for other beneficiaries (e.g. museums and archives, schools, indigenous communities, particular groups of stakeholders, the public etc.).
 <br/><br/>
   
 ## RELATED RESOURCES
