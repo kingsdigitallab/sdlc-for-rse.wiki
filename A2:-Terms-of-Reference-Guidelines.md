@@ -24,7 +24,7 @@ The matrix below offers some prompts and key questions for completing this secti
 | What are the research questions partners aim to tackle with this digital project? | | 
 | What knowledge domains are being explored? | |   	 
 | What disciplines does the research draw on? | |   	 
-| What data sources are being considered for use? | | 	 
+| What data sources (type, format and size) are being considered for use? | | 	 
 | Which established methodologies will be used? | | 
 | What skills are needed within the project team? | | 	 
 | What concrete outputs are anticipated to come from the research? | |  
@@ -73,6 +73,7 @@ The matrix below offers a selection of helpful prompts which can guide the RSE t
 
 This section is used to summarise the main deliverables of the project. Although prioritisation might not be practical or desirable at this stage, it is worth attempting to identify those outputs that, if not delivered, would compromise the rationale of embarking the project. All requirements should be considered, functional and non-functional, from infrastructure upwards.
 <br/>
+It is crucial for requirements to be expressed in a common language that is both understandable to partners and operationalisable by the RSE development team that will need to further translate them into actionable tasks after feasibility and when the foundations or evolutionary development phases for that project become active.
 
 ####  2.3.1 MoSCoW prioritisation
 
