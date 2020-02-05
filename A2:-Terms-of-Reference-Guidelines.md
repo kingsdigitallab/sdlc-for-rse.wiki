@@ -73,7 +73,7 @@ The matrix below offers a selection of helpful prompts which can guide the RSE t
 
 This section is used to summarise the main deliverables of the project. Although prioritisation might not be practical or desirable at this stage, it is worth attempting to identify those outputs that, if not delivered, would compromise the rationale of embarking the project. All requirements should be considered, functional and non-functional, from infrastructure upwards.
 <br/>
-It is crucial for requirements to be expressed in a common language that is both understandable to partners and operationalisable by the RSE development team that will need to further translate them into actionable tasks after feasibility and when the foundations or evolutionary development phases for that project become active.
+It is crucial for requirements to be expressed in a common language that is both understandable to partners and operationalisable by the RSE development team that will need to further translate them into actionable tasks after [Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance) and when the foundations or evolutionary development phases for that project become active.
 
 ####  2.3.1 MoSCoW prioritisation
 
