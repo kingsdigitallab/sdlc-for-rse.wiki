@@ -150,13 +150,23 @@ This section should summarise the technical constraints of the project.
 
 <br/>
 
-### 2.6 IMPACT section
+### 2.6 RESEARCH OUTPUTS section
+
+In this section information about the expected research outputs for the project should be included.
+
+| Example questions and prompts |Check| 
+|--|--|
+|Are any of the digital products to be considered as research outputs? | |
+|Is the RSE team expected to contribute to any other research outputs such as conference contributions or academic articles on the project? | |
+|Is the project producing other research outputs which rely on the RSE team digital products e.g. monograph based on data evidence and processing workflows? | |
+
+### 2.7 IMPACT section
 
 This section encourages consideration of the likely impact of the research project on the relevant research community as well as the reach and significance of the project for other beneficiaries (e.g. museums and archives, schools, indigenous communities, particular groups of stakeholders, the public etc.) and may help to inform a collective decision about whether or not the RSE team should pursue the project.
 
 <br/>
 
-### 2.7 RELATED RESOURCES section
+### 2.8 RELATED RESOURCES section
 
 As is the nature of research projects, many months may pass between meetings or waiting for the right funding call to come along. Staff may change, or similar projects may crop up. Researchers approaching the RSE Lab will often have had time to reflect on many different approaches to their research questions and this section can be a valuable way of keeping up with the state-of-the-art in many different domains.
 
