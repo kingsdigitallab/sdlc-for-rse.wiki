@@ -152,7 +152,7 @@ This section should summarise the technical constraints of the project.
 
 ### 2.6 IMPACT section
 
-This section encourages consideration of the likely impact of the research project and may help to inform a collective decision about whether or not the RSE team should pursue the project.
+This section encourages consideration of the likely impact of the research project on the relevant research community as well as the reach and significance of the project for other beneficiaries (e.g. museums and archives, schools, indigenous communities, particular groups of stakeholders, the public etc.) and may help to inform a collective decision about whether or not the RSE team should pursue the project.
 
 <br/>
 
