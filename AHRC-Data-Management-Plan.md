@@ -77,7 +77,7 @@ The [**ADD** as appropriate] RDMS is backed up by [**ADD** as appropriate]. _[**
 **4b. How long will it be stored for and why?**
 <br/>
 
-The project will make use of the server infrastructure available at [institution-name here] for storing the data, and hosting and publishing the project X e.g. website and database, for the duration of the project and an inclusive period of hosting and maintenance of five years. At the end of the support period RSE Team will discuss options for ongoing archiving, maintenance and/or preservation, and develop a [Service Level Agreement](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)) (SLA) to define ongoing management of the website. <br/>
+The project will make use of the server infrastructure available at [institution-name here] for storing the data, and hosting and publishing the project X [**EDIT** as needed] e.g. website and database, for the duration of the project and an inclusive period of hosting and maintenance of five years. At the end of the support period RSE Team will discuss options for ongoing archiving, maintenance and/or preservation, and develop a [Service Level Agreement](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)) (SLA) to define ongoing management of the website. <br/>
 
 [Institution-name here] Library Services is committed to preserving research data for a minimum of five years after the end of the project. The dataset deposited with [**ADD** as appropriate] RDMS will be issued with a DOI. A metadata record for the dataset will also be published in the university’s data catalogue to further increase discoverability and impact.
 <br/><br/>
@@ -85,7 +85,7 @@ The project will make use of the server infrastructure available at [institution
 **4c. Costs of storage – why are these appropriate? Costs related to long term storage will be permitted providing these are fully justified and relate to the project. Full justification must be provided in Justification of Resources (JoR)**
 <br/>
 
-As per the JoR, costs for the five years RSE Service Level Agreement amount to X and include ... [**ADD** all details from [Costings template](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/E1:-Costings-Table) for post-funding period SLA].
+As per the JoR, costs for the five years RSE Service Level Agreement amount to X [**EDIT** as needed] and include ... [**ADD** all details from [Costings template](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/E1:-Costings-Table) for post-funding period SLA].
 <br/>
 
 The [institution-name here] Research Data Repository is currently free at the point of use.
@@ -121,7 +121,7 @@ The database web interface will allow newly discovered and/or expanded metadata 
 
 **5d. Will the data be open or will you charge for it? Justify if charging to access the data.**
 <br/>
-The content of the digital resource will be made freely available to users during and after the research project period under X License.
+The content of the digital resource will be made freely available to users during and after the research project period under X [**EDIT** as needed] License.
 <br/><br/>
 
 **5e. Financial requirements of sharing – include full justification in the JoR.**
