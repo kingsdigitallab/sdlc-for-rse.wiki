@@ -14,6 +14,20 @@ Project name
 
 <br/>
 
+Data management is integral to any RSE team Software Development Lifecycle. In particular, discussions on data management inform pre-project phase ([Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility) and Foundations stages) and define release and post-project phases. With respect to the pre-project phase when and how data management is introduced and discussed with partners depends on the scope, size and type of project, but typically Data Management Plans are produced as part of funding applications.
+
+Usually the [RS analyst](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst) is in charge of drafting these kinds of plans or other similar technical documentation in collaboration with the partner and in alignment with Library services, relevant College policies, national and international regulations (from funders’ open access to data requirements to GDPR compliance).
+
+At the pre-project stage, typical questions related to data management that the analyst will ask to guide their understanding of existing or expected data management practices include the following:
+
+| Example questions and prompts | Check | 
+|--|--|
+| What kind of data (type, format and size) are partners expecting to create and/or process? | |  
+| Where are the datasets hosted if they already exists or where are partners expecting to host them, and for how long? | | 
+| What knowledge domains are being explored? | |  
+
+Questions should aim to elicit any other relevant details to inform the assessment of requirements connected to data management and data workflows (e.g. requirements with respect to data import and export functionalities, data processing, versioning, citability, compliance to domain-specific standards, data anonymization and sensitivity, re-use and licensing).
+
 _The purpose of this document is to provide content for the AHRC (and other RCUK funding application) Data Management Plan. Note that what follows below is indicative and the plan should follow the guidelines of the funder with respect to content and style._ <br/>
 
 _The sub-questions are added for reference but could be removed to make the text more concise as appropriate._
