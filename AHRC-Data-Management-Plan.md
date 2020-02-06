@@ -26,7 +26,6 @@ At the pre-project stage, typical questions related to data management that the 
 |--|--|
 | What kind of data (type, format and size) are partners expecting to create and/or process? | |  
 | Where are the datasets hosted if they already exists or where are partners expecting to host them, and for how long? | | 
-| What knowledge domains are being explored? | |  
 
 Questions should aim to elicit any other relevant details to inform the assessment of requirements connected to data management and data workflows (e.g. requirements with respect to data import and export functionalities, data processing, versioning, citability, compliance to domain-specific standards, data anonymization and sensitivity, re-use and licensing).
 
