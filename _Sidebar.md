@@ -12,16 +12,16 @@
     * [Q1: Decommissioning Authorisation][q1_decom_auth]
     * [L1: Project Review Record][l1_project_review]
     * [E1: Costings table][e1_costings_table]
-    * [AHRC Data Management Plan][ahrc_dmp]
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference_guidance]
     * [B2: Project Approach Questionnaire guidance][b2_project_questionnaire_guidance]
     * [F2: Feasibility guidance][b2_feasibility_guidance]
     * [I2: Product Quote guidance][i2_pq_guidance]
     * [J2: Statement of Work guidance][j2_SoW_guidance]
+    * [Data Management Plan guidance and AHRC template][ahrc_dmp]
+    * [L2: Project Review Record guidance][l2_project_review_guidance]
     * [N2: Web Hosting and Infrastructure Service Level Agreement (SLA)][n2_sla_guidance]
     * [Q2: Decommissioning Authorisation guidance][q2_decom_auth_guidance]
-    * [L2: Project Review Record guidance][l2_project_review_guidance]
 
 * [Administration][admin]
     * Meetings
