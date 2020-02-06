@@ -14,6 +14,8 @@ Project name
 
 <br/>
 
+## 1. Purpose of the document
+
 Data management is integral to any RSE team Software Development Lifecycle. In particular, discussions on data management inform pre-project phase ([Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility) and Foundations stages) and define release and post-project phases. With respect to the pre-project phase when and how data management is introduced and discussed with partners depends on the scope, size and type of project, but typically Data Management Plans are produced as part of funding applications.
 
 Usually the [RS analyst](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/RS-Analyst) is in charge of drafting these kinds of plans or other similar technical documentation in collaboration with the partner and in alignment with Library services, relevant College policies, national and international regulations (from funders’ open access to data requirements to GDPR compliance).
@@ -28,13 +30,14 @@ At the pre-project stage, typical questions related to data management that the 
 
 Questions should aim to elicit any other relevant details to inform the assessment of requirements connected to data management and data workflows (e.g. requirements with respect to data import and export functionalities, data processing, versioning, citability, compliance to domain-specific standards, data anonymization and sensitivity, re-use and licensing).
 
-_The purpose of this document is to provide content for the AHRC (and other RCUK funding application) Data Management Plan. Note that what follows below is indicative and the plan should follow the guidelines of the funder with respect to content and style._ <br/>
+The purpose of the data management plan document outline below is to provide content for the AHRC (and other RCUK funding application) Data Management Plan. Note that what follows below is indicative and the plan should follow the guidelines of the funder with respect to content and style. <br/>
 
-_The sub-questions are added for reference but could be removed to make the text more concise as appropriate._
+The sub-questions are added for reference but could be removed to make the text more concise as appropriate.
 
 <br/><br/>
 
-## DATA SUMMARY
+## 2. Completing the DMP
+### DATA SUMMARY
 **1. Briefly introduce the types of data the research will create. Why did you decide to use these data types?** 
 <br/><br/>
 The main output of the project will be [**ADD** as appropriate]. The project team will create detailed metadata discoverable in standard formats. In particular, [**ADD** here any relevant information on standards] for  interoperability and citability purposes. <br/>
@@ -44,7 +47,7 @@ Copy and **ADD** here any relevant information from [Product Quote](https://gith
 _IF APPLICABLE ADD_: The project will not gather or create any personal data.
 <br/><br/>
 
-## DATA COLLECTION
+### DATA COLLECTION
 **2. Give details on the proposed methodologies that will be used to create the data. Advise how the project team selected will be suitable for the data/digital aspects of the work, including details of how the institution’s data support teams may need to support the project**
 <br/>
 
@@ -60,7 +63,7 @@ The RSE Team will build the project resource using a flexible web development fr
 Research team members will also be able to create and control website copy and project documentation material using the same interface. This will be facilitated by [**ADD** as appropriate] and copy from Product Quote solution architecture section as appropriate. The data will be stored in [**ADD** as appropriate] copy from Product Quote solution architecture section as appropriate.
 <br/><br/>
 
-## SHORT-TERM DATA STORAGE
+### SHORT-TERM DATA STORAGE
 **3. How will the data be stored in the short term?**
 <br/>
 
@@ -72,7 +75,7 @@ The RSE Team hosts websites on a [**ADD** as appropriate] servers located in [**
 A dedicated full time member of staff is responsible for the management of the RSE server infrastructure, backed up by [**ADD** as appropriate], e.g. institutional Information Technology Services department. _[**EDIT** as appropriate]_ Daily backup procedures are in place, with each backup being retained for 30 days. Backups can be used not only for data recovery but also to fully recover a virtual server into an operational state.
 <br/><br/>
 
-## LONG-TERM DATA STORAGE
+### LONG-TERM DATA STORAGE
 **4. How the data will be stored in the long term?**
 <br/>
 
@@ -105,7 +108,7 @@ As per the JoR, costs for the five years RSE Service Level Agreement amount to X
 The [institution-name here] Research Data Repository is currently free at the point of use.
 <br/><br/>
 
-## DATA SHARING
+### DATA SHARING
 **5. How the data will be shared and the value it will have to others?**
 <br/>
 
@@ -143,7 +146,7 @@ The content of the digital resource will be made freely available to users durin
 Costs for hosting the website for five years after the grant's completion have been included in the JoR.
 <br/><br/>
 
-## ETHICAL AND LEGAL CONSIDERATIONS
+### ETHICAL AND LEGAL CONSIDERATIONS
 **6a. Any legal and ethical considerations of collecting the data**
 <br/>
 **ADD** as appropriate project specific information / licence.
@@ -154,7 +157,7 @@ Costs for hosting the website for five years after the grant's completion have b
 **ADD** as appropriate project specific information / GDPR.
 <br/><br/> 
 
-## RESPONSIBILITIES
+### RESPONSIBILITIES
 [**EDIT** as needed]
 
 * study-wide data management: (PI), RAs, [institution-name here]
@@ -163,7 +166,7 @@ Costs for hosting the website for five years after the grant's completion have b
 * quality assurance of data: (PI), RAs, RSE Team
 <br/><br/>
 
-## RELEVANT INSTITUTIONAL, DEPARTMENTAL OR STUDY POLICIES ON DATA SHARING AND DATA SECURITY
+### RELEVANT INSTITUTIONAL, DEPARTMENTAL OR STUDY POLICIES ON DATA SHARING AND DATA SECURITY
 [**EDIT** as needed]
 
 * Data Management Policy & Procedures [**ADD** relevant link to document]
