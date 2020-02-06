@@ -36,6 +36,7 @@ The sub-questions are added for reference but could be removed to make the text 
 <br/><br/>
 
 ## 2. Completing the DMP
+
 ### DATA SUMMARY
 **1. Briefly introduce the types of data the research will create. Why did you decide to use these data types?** 
 <br/><br/>
