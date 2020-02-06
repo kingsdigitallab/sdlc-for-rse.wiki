@@ -14,9 +14,9 @@ Project name
 
 <br/>
 
-_The purpose of this document is to provide content for the AHRC (and other RCUK funding application) Data Management Plan. Note that the plan should be written in Arial or Times New Roman font at size 11 with normal 2cm margins and entitled Data Management Plan. The data management plan can be up to a maximum of two pages long and can include diagrams, but these must be within the 2 page limits._ <br/>
+_The purpose of this document is to provide content for the AHRC (and other RCUK funding application) Data Management Plan. Note that what follows below is indicative and the plan should follow the guidelines of the funder with respect to content and style._ <br/>
 
-_The sub-questions are added for reference but could be removed to make the text more concise and fit within the 2-page limit._
+_The sub-questions are added for reference but could be removed to make the text more concise as appropriate._
 
 <br/><br/>
 
@@ -25,7 +25,7 @@ _The sub-questions are added for reference but could be removed to make the text
 <br/><br/>
 The main output of the project will be [**ADD** as appropriate]. The project team will create detailed metadata discoverable in standard formats. In particular, [**ADD** here any relevant information on standards] for  interoperability and citability purposes. <br/>
 
-Take and **ADD** here any information from [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) development approach / solution architecture as appropriate. <br/>
+Copy and **ADD** here any relevant information from [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) development approach / solution architecture as appropriate. <br/>
 
 _IF APPLICABLE ADD_: The project will not gather or create any personal data.
 <br/><br/>
@@ -43,14 +43,14 @@ The RSE Team will build the project resource using a flexible web development fr
 **ADD** (usually provided by research team) details on how data are collected (e.g. in situ at libraries/archives).
 <br/>
 
-Research team members will also be able to create and control website copy and project documentation material using the same interface. This will be facilitated by [**ADD** as appropriate] take from Product Quote solution architecture section as appropriate. The data will be stored in [**ADD** as appropriate] take from Product Quote solution architecture section as appropriate.
+Research team members will also be able to create and control website copy and project documentation material using the same interface. This will be facilitated by [**ADD** as appropriate] and copy from Product Quote solution architecture section as appropriate. The data will be stored in [**ADD** as appropriate] copy from Product Quote solution architecture section as appropriate.
 <br/><br/>
 
 ## SHORT-TERM DATA STORAGE
 **3. How will the data be stored in the short term?**
 <br/>
 
-The RSE Team hosts websites on a [**ADD** as appopriate] servers located in a climate-controlled facility at [**ADD** as appopriate]. The infrastructure is current and is regularly upgraded to ensure sustained levels of performance and reliability.
+The RSE Team hosts websites on a [**ADD** as appropriate] servers located in [**ADD** as appropriate]. The infrastructure is current and is regularly upgraded to ensure sustained levels of performance and reliability.
 <br/><br/>
 
 **3a. What backup will you have in the in-project period to ensure no data is lost?**
@@ -62,10 +62,10 @@ A dedicated full time member of staff is responsible for the management of the R
 **4. How the data will be stored in the long term?**
 <br/>
 
-The application source code and generated content will remain freely accessible at [**ADD** as appropriate] repository. Users can download material and reuse it under the terms of the MIT License. 
+The application source code and generated content will remain freely accessible at [**ADD** as appropriate] repository. Users can download material and reuse it under the terms of the MIT License [**AMEND** as appropriate]. 
 <br/>
 
-At the end of the project, a copy of the project data will be deposited via [**ADD** as appropriate] Research Data Management Service (RDMS) to ensure long term preservation and accessibility.
+At the end of the project, a copy of the project data will be deposited via [**ADD** as appropriate] Research Data Management System (RDMS) to ensure long term preservation and accessibility.
 <br/><br/>
 
 **4a. Where have you decided to store it, why is this appropriate?**
