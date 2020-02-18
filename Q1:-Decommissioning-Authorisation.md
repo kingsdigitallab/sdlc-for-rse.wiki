@@ -21,7 +21,7 @@ _<b name="f1">1</b> There might be more than one URL for a project (see nagios).
 <br/>
 
 ## OVERVIEW
-Project overview.
+Project overview; this can come from Terms of Reference or Service Level Agreement documents.
 <br/><br/>
 
 ## BACKGROUND CONTEXT
@@ -29,7 +29,7 @@ Any relevant background information that is relevant to the project, incl. ratio
 <br/><br/>
 
 ## SITE SPECS
-Any relevant specifications connected to the working specs of the site at the time of archiving.
+Any relevant specifications connected to the working specs of the site at the time of archiving (e.g. software version, disk allocation, security issues).
 <br/><br/>
 
 ## SITE FUNCTIONALITIES
@@ -51,7 +51,7 @@ Tick list followed by rationale for the chosen solution/s E.g. SQL files and con
 <br/><br/>
 
 ## SUPPORTING DOCUMENTATION
-Evidence of authorisation to archive.
+Evidence such as correspondence, meeting minutes and so on, for authorisation to archive.
 <br/>
 
 |  |  |
