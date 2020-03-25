@@ -70,6 +70,7 @@ For a sample tick list see the [Decommissioning Authorisation](https://github.co
 ### 2.7. SUPPORTING DOCUMENTATION
 This section stores evidence of authorisation to archive: e.g. email confirmations (convert to PDF and store in cloud storage), and any links to your issue-tracker tickets confirming agreements, other relevant communication, including details of unsuccessful attempts to contact the project partners (with dates).
 <br/><br/>
+In addition, wherever possible, this section should include a link to the original awarded project proposal, converted to PDF and saved in cloud storage. Note that redaction is required for personal information included (should be done on PI/proposal holder side).
 
 ### 2.8 AUTHORISATION SIGN-OFF
 Finally, the document records who authorised the decommissioning, their role in relation to the digital output and when the authorisation occurred.
