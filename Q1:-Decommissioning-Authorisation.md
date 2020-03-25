@@ -51,7 +51,7 @@ Tick list followed by rationale for the chosen solution/s E.g. SQL files and con
 <br/><br/>
 
 ## SUPPORTING DOCUMENTATION
-Evidence such as correspondence, meeting minutes and so on, for authorisation to archive.
+Evidence such as correspondence, meeting minutes, awarded funding proposal (redacted as needed) and so on, for authorisation to archive.
 <br/>
 
 |  |  |
