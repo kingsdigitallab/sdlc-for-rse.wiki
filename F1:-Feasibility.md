@@ -36,6 +36,7 @@ List of requirements (based on those in the [Terms of Reference](https://github.
 | D04 | M or W | * Change freeze <br> * Following Acceptance testing and any development effort that entails, no new feature development will be started. This purpose of this period is to prepare the resource for public launch. RS developer & UI/UX teams will focus on <br> - bug fixes <br> - minor design tweaks <br> - completion of already begun SHOULD or COULD HAVE features as appropriate and feasible | A 3 <br> D 5 <br> U 5 |
 | D05 | M or W | * Web accessibility final test & statement <br> * When resource is ready to go live, final accessibility checks & final version of statement. | |
 | D06 | M or W | * Deployment <br> * Following Change freeze, the live site is updated to the latest state of code and content, and tested. | D 1 <br> U 0.5 <br> S 0.5 |
+| D07 | M or S | * Data publication and deposit <br> * RSE team provides help and advice with respect to preparing and depositing the digital data appropriate for deposit e.g. in institutional Research Data Management service (RDMS). | A 0.5 <br> D 0.5 |
 | | | Total estimated days | A xx <br> D xx <br> U xx <br> S xx <br> XX |
 
 <br/>
