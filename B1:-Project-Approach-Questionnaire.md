@@ -18,7 +18,7 @@ Indicate the closest collective opinion:
 | 7 | All members of the project team accept that change in requirements is inevitable and that it is only by embracing change that the right solution will be delivered. | | | | | | | 			
 | 8 | The [Business Sponsor](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms#sponsor) and [Business Visionary](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms#visionary) understand that active business involvement is essential and have the willingness and authority to commit appropriate business resources to the project. | | | | | | |
 | 9 | It is possible for members of the Solution Development Team to work collaboratively throughout the project. | | | | | | | 					
-| 10 | Empowerment of all members of the Solution Development Team is appropriate and sufficient to support the day-to-day decision-making needed to rapidly evolve the solution in short, focussed Timeboxes | | | | | | |
+| 10 | Empowerment of all members of the Solution Development Team is appropriate and sufficient to support the day-to-day decision-making needed to rapidly evolve the solution in short, focussed timeboxes | | | | | | |
 | 11 | The DSDM roles and responsibilities are appropriately allocated and all role holders understand and accept the responsibilities associated with their role. | | | | | | |
 | 12 | The Solution Development team has the appropriate collective knowledge and skills (soft skills and technical skills) to collaboratively evolve an optimal business solution. | | | | | | |
 | 13 | Solution Development Team members are allocated to the project at an appropriate and consistent level sufficient to fully support the DSDM timeboxing practice | | | | | | |
