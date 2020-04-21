@@ -2,9 +2,9 @@
 
 ## A toolkit for documentation and processes for software development in a research setting.
 
-This repository was established by [King’s Digital Lab](https://www.kdl.kcl.ac.uk/) (KDL) on Aug 22 2018 and it is intended to be an evolving piece of work, enriched with community contributions.
+This repository was established by [King’s Digital Lab](https://www.kdl.kcl.ac.uk/) (KDL) on Aug 22 2018 and is intended to be an evolving piece of work, enriched with community contributions.
 
-The documentation found here represents KDL’s implementation of an Agile software development lifecycle, and has been pragmatically adapted to suit the particular requirements and peculiarities of Research Software Development.
+The documentation found here represents KDL’s implementation of an Agile software development lifecycle, and has been pragmatically adapted to suit the particular requirements and peculiarities of Research Software Engineering (RSE).
 
 ## How to use this resource
 
@@ -16,7 +16,7 @@ The core component of this toolkit is the collection of [Document Templates](htt
 
 #### A quick note on naming conventions
 
-The document names are prefixed alpha-numerically in the usual order in which they might be used in a typical project setting. The letter is followed by a number which will denotes whether the document is 1, a template or 2, an accompanying guidance document. _NB. versioning is not be reflected in the document name. Not all documentation will be required for all projects._
+The document names are prefixed alpha-numerically in the usual order in which they might be used in a typical project setting. The letter is followed by a number which denotes whether the document is 1, a template or 2, an accompanying guidance document. _NB. versioning is not reflected in the document name. Not all documentation will be required for all projects._
 
 #### Abbreviations used
 
@@ -31,7 +31,8 @@ All branding and commercially sensitive information has been removed from the or
 * clarity of the responsibilities of participating parties
 * a logical structure for peer review (internally)
 * a considered use of [**boilerplate**](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms#boilerplate) text where applicable
-* transparency of the development process
+* transparency of the development process (and especially control of the evolving solution)
+* accuracy of project estimations, and control of in-flight budgets
 * direct reuse of text in funding applications
 
 It is recommended that these completed templates be stored as project governance records in secure storage with access shared by the RSE team. Some of these documents are intended for internal audiences only and these will be identified clearly with the header **“For internal use only”**.
