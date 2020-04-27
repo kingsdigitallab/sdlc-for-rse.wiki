@@ -1,9 +1,9 @@
 ## 1. Purpose of the Decommissioning Authorisation document
 ### Introduction
-In an ideal situation, future planning for a research digital output is incorporated into the initial planning before the project has begun. The RSE Team has integrated archiving and sustainability plans into its SDLC by:
+In an ideal situation, future planning for a digital research output is incorporated into the initial planning before the project has begun. The RSE team has integrated archiving and sustainability plans into its SDLC by:
 
 * Adopting a more limited technical stack which allows for longer-term support; 
-* Providing for ongoing maintenance as a permanent issue with allocated resources mainly in the form of systems management time and technical infrastructure monitoring and cyclical renewal. 
+* Providing for ongoing support, using standard system and data life-cycle maintenance. 
 <br/>
 
 This helps ensure that the future of the digital output has been considered beyond the active periods of the SDLC. However, in many cases (especially with respect to legacy projects) consideration of the future of the digital output can often occur towards the end of the SDLC. Regardless, documentation of the future of a digital output post-active development will be required.
