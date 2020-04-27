@@ -23,8 +23,8 @@ As decommissioning approaches questions to consider are:
 
 <br/>
 
-Once funded support of the digital output comes to an end further funding can be sought to continue to support hosting, and further development if needed especially in the case of tech stack decay.
-If this is not possible, the research digital output may be decommissioned in a number of ways. <br/>
+Once external funding of the digital output comes to an end further funding (either internal or external) needs to be found to continue to hosting. In some cases further development is needed to upgrade technical components.
+If this is not possible, the digital research output may need to be be decommissioned, in a number of ways. <br/>
 
 The purpose of documenting decommissioning authorisation is to capture information regarding:
 
