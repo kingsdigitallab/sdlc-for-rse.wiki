@@ -24,9 +24,9 @@
     * [N2: Web Hosting and Infrastructure Service Level Agreement (SLA)][n2_sla_guidance]
     * [Q2: Decommissioning Authorisation guidance][q2_decom_auth_guidance]
 
-* Monitoring Methods - In progress <!---[admin]--->
+* Monitoring Methods - In progress <!--[admin]-->
     * Meetings
-        <!--- * [Project Planning][pp_meeting]--->
+        <!-- * [Project Planning][pp_meeting]-->
     * Peer review
     * Task management
     * Budgeting and resource planning
@@ -46,7 +46,7 @@
     * [SDLC Tester][SDLC_tester]
     * [SDLC Technical Advisor][SDLC_techadvisor]
 
-* Scenarios and examples - In progress <!--- [scenarios]--->
+* Scenarios and examples - In progress <!-- [scenarios]-->
 
 * [Glossary of terms][glossary_terms]
 
