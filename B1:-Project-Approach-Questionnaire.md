@@ -7,7 +7,7 @@ Project name
 
 Indicate the closest collective opinion:
 
-| Ref | Statement | Strongly Agree | Agree | Neutral | Disagree | Strongly disagree | Where appropriate, comment on issues or risks related to a more negative response to this aspect of the DSDM approach |  
+| Ref | Statement | Strongly Agree | Agree | Neutral | Disagree | Strongly disagree | Comment |  
 |--|--|--|--|--|--|--|--|	
 | 1 | All members of the project understand and accept the [project management] approach (Philosophy, Principles and Practices) | | | | | | |
 | 2 | The Research Sponsor and the Research Visionary demonstrate clear and proactive ownership of the project. | | | | | | |
