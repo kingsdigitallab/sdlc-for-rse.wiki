@@ -55,7 +55,7 @@
     * [KDL Checklist for Digital Outputs Assessment in the REF][KDL_REF]
     * [DSDM Agile Project Framework Handbook][Agile_handbook]
     * [FAIR Guiding Principles for scientific data management and stewardship][FAIR_principles]
-    * [SDLC Roles][SDLC_Roles]
+    * [KDL HR Roles][KDL_HR_Roles]
     * [AHRC Data Management Plan (external)][AHRC_dmp_link]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
@@ -88,7 +88,7 @@
 [KDL_REF]: https://www.kdl.kcl.ac.uk/blog/checklist-digitaloutputs-ref/
 [Agile_handbook]: https://www.agilebusiness.org/page/ProjectFramework_00_welcome
 [FAIR_principles]: https://www.nature.com/articles/sdata201618
-[SDLC_Roles]:https://zenodo.org/record/2559235#.XaXdAWbTVhE
+[KDL_HR_Roles]:https://zenodo.org/record/2559235#.XaXdAWbTVhE
 [AHRC_dmp_link]:https://ahrc.ukri.org/documents/guides/data-management-plan/
 
 [a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
