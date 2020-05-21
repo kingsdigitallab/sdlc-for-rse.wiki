@@ -18,8 +18,8 @@ Project name
 The purpose of this document is to gather information to help decide if the project should be stopped, if unlikely to be viable. The level of detail required is at outline level.
 <br/><br/>
 
-## BUSINESS CASE
-Vision and justification from a business perspective
+## RESEARCH CASE
+Vision and justification from a research perspective
 <br/><br/>
 
 ## REQUIREMENTS
