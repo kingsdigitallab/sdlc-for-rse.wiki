@@ -23,7 +23,7 @@ Unlike the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/
 
 ## 2. Completing the Feasibility
 
-### 2.1 BUSINESS CASE section
+### 2.1 RESEARCH CASE section
 
 This section requires a considered justification for the project from strategic perspective. This section must demonstrate that the project has research value and is in alignment with the strategic goals of the RSE team and the wider institutions involved. The content of this section might borrow considerably from the completed Terms of Reference document, in particular the Background Context section.
 
