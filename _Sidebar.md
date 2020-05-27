@@ -57,6 +57,7 @@
     * [FAIR Guiding Principles for scientific data management and stewardship][FAIR_principles]
     * [KDL HR Roles][KDL_HR_Roles]
     * [AHRC Data Management Plan (external)][AHRC_dmp_link]
+    * [UK Dataservice Data Management Checklist][UK_dataservice_checklist]
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
@@ -90,6 +91,7 @@
 [FAIR_principles]: https://www.nature.com/articles/sdata201618
 [KDL_HR_Roles]:https://zenodo.org/record/2559235#.XaXdAWbTVhE
 [AHRC_dmp_link]:https://ahrc.ukri.org/documents/guides/data-management-plan/
+[UK_dataservice_checklist]:https://www.ukdataservice.ac.uk/media/622368/costingtool.pdf
 
 [a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F1:-Feasibility
