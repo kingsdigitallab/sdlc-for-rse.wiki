@@ -37,7 +37,7 @@ The matrix below offers some prompts and key questions for completing this secti
 | What expectations are there for the project beyond the funded period?| | 
 | What sort of archiving should be planned for? | | 
 | **Prompts for further feedback after the meeting:** | | 
-| _Ask the team to describe a number of [user journeys](https://github.com/kingsdigitallab/sdlc-for-rse/blob/master/Glossary_of_terms.md/#user-journeys) through the project outputs_ | | 	 
+| _Ask the team to describe a number of [user journeys](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms#-user-journeys--1) through the project outputs_ | | 	 
 | _Encourage them to provide a 1 or 2 sentence elevator pitch to focus their vision_ | |
 
 <br/>
