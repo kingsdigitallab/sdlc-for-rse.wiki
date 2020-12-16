@@ -31,7 +31,7 @@ This section typically contains two lists, one which records and confirms what h
 This section is filled in during internal and partners-facing review meetings. It is typically focused on the process, practices employed, contributing roles and responsibilities, important changes to the solution architecture and design process. It also represents a record of decisions taken, reprioritisation of requirements when needed and any other important concise documentation on project development.
 <br/><br/>
 
-#### 2.3.5. Business benefits
+#### 2.3.5. Research benefits
 The benefits that should accrue incrementally from the solution delivered are listed here and summarised to the partner, if appropriate, during the review meeting when the increment is discussed.
 <br/><br/>
 
