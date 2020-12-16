@@ -48,7 +48,7 @@ Confirm what has been delivered and what has not.
 Focussed on the process, practices employed and contributing roles and responsibilities.
 <br/><br/>
 
-### Business benefits
+### Research benefits
 The benefits that should now accrue from the solution delivered.
 <br/><br/>
 
