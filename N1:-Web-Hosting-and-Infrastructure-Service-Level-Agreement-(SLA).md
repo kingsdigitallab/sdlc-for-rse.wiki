@@ -45,7 +45,7 @@ _**Note 2**: [RSE team] is responsible for the security of the applications usin
 | Domain | domain | ----- per GB/year | £ |
 | SUBTOTAL/YEAR | ----- | ----- | £ |
 | **Service - maintenance** | **Quantity per year** | **Unit cost** | **Item cost** |
-| Debian server upgrade | ----- days* | ----- per day | £ |
+| Server upgrade | ----- days* | ----- per day | £ |
 | Application maintenance | ----- days* | ----- per day | £ |
 | Project management | ----- days* | ----- per day | £ |
 | Break/fix | ----- days* | ----- per day | £ |
