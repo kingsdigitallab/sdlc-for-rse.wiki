@@ -5,7 +5,7 @@ NAME of RSE Team
 | **Author**      | ---------- | 
 | **Version**      | ---------- | 
 | **Last modified** | ---------- | 
-| **Review** | (make sure to get it reviewed by relevant stakeholders outside RSE team) | 
+| **Review** | (make sure to get the document is reviewed by relevant stakeholders outside RSE team) | 
 | **Related documents** | ---------- | 
 
 **_For more information on the purpose and objectives of this document please see the [KDL Mission and Activities blogpost](https://kdl.kcl.ac.uk/blog/snapshot-mission/). Some guidance is interspersed with this template text._** 
