@@ -3,12 +3,12 @@ PLACEHOLDER to be filled in
 |  |  |
 --- | --- 
 | **Author**      | ---------- | 
-| **Date**      | ---------- | 
-| **Contact(s)** | ---------- | 
-| **Participants** | ---------- | 
-| **Funding (W Dates)** | ---------- | 
+| **Version**      | ---------- | 
+| **Last modified** | ---------- | 
+| **Review** | (make sure to get it reviewed by relevant stakeholders outside RSE team) | 
+| **Related documents** | ---------- | 
 
-**_For guidance in completing this documentation stage please see the [ToR guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines)._** 
+**_For more information on the purpose and objectives of this document please see the [KDL Mission and Activities blogpost](https://kdl.kcl.ac.uk/blog/snapshot-mission/)._** 
 
 <br>
 
