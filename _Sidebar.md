@@ -25,6 +25,7 @@
     * [Q2: Decommissioning Authorisation guidance][q2_decom_auth_guidance]
 
 * Monitoring Methods - In progress <!--[admin]-->
+    * [Z1: RSE Team Mission and Activities][z1_mission_activities]
     * Meetings
         <!-- * [Project Planning][pp_meeting]-->
     * Peer review
@@ -106,6 +107,7 @@
 [b1_project_questionnaire]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B1:-Project-Approach-Questionnaire
 [e1_costings_table]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/E1:-Costings-Table
 [ahrc_dmp]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Data-Management-Plan-guidance-and-AHRC-template
+[z1_mission_activities]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Z1:-RSE-Team-Mission-and-Activities
 
 [a2_reference_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines
 [b2_feasibility_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance
