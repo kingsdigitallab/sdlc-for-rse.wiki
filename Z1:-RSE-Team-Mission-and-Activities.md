@@ -30,7 +30,8 @@ _In the case of KDL this is our current priority list:_
 1. _Research Services Catalogue Activities_
 1. _Funded projects with external partners_
 
-You might also outline what mechanisms and associated responsibilities are in place to define targets for allocation year on year outside of this document (e.g. planning rounds, KPIs).
+**References** to any relevant business and operations document with a summary overview of where the team's funding comes from can be a useful addition. You might also outline what mechanisms and associated responsibilities are in place to define targets for allocation year on year outside of this document (e.g. planning rounds, KPIs).
+
 ## PRIMARY VALUE
 Outline primary value of RSE team if mission text not succinct enough e.g. in the case of KDL: 
 _> primary value and market position lie in its contributions to high quality grant-funded projects with significant technical requirements_
