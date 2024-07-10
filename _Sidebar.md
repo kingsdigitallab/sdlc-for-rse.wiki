@@ -59,6 +59,7 @@
     * [KDL HR Roles][KDL_HR_Roles]
     * [AHRC Data Management Plan (external)][AHRC_dmp_link]
     * [UK Dataservice Data Management Checklist][UK_dataservice_checklist]
+    * [Tips on data collection]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Tips-on-data-collection
 
 [home]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki
 [templates]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Document-templates
