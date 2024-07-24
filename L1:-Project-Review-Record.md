@@ -24,13 +24,42 @@ _This document is updated incrementally at the end of each increment. It is used
 Link to your preferred project management platform here.
 <br/><br/>
 
-## RELATED RESOURCES
-If applicable, a list of links to other documents or resources.
+## USEFUL LINKS
+Add '/mention a page' link to all relevant notes
+Add link to folder
+Add '/attachment' if needed
 <br/><br/>
 
 ## INCREMENT `#`
-Deadline and outcomes.
+Meeting date: 
+Budget update: 
+Release log number: 
+Review of the Delivered Solution (Confirm what has been delivered and what has not)
+Discussion and Learning Points (Focused on the process, practices employed and contributing roles and responsibilities)
+Next Increment (Actions) 
 <br/><br/>
+
+## KICK OFF MEETING
+Meeting date: 
+Attending: 
+Agenda:
+> Intro and welcome
+> Team Processes
+> > Team roles
+> > Tasks, documentation and commmunication channel (EX: slack, Clickup )
+> > SDLC  and FAQ
+> > Design first approach
+> Project requirements overview/discussion
+> > MoSCoW
+> > Definition of increment 1 
+> > Date for first review meeting
+Key Discussion points:
+Actions:
+
+
+
+<br/><br/>
+
 
 ### Timebox Plan `#.#`
 Provides depth and detail for each timebox identified in the delivery plan.
@@ -75,3 +104,4 @@ Focussed on the process, practices employed and contributing roles and responsib
 ### Business benefits
 The benefits that should now accrue from the solution delivered.
 <br/><br/>
+
