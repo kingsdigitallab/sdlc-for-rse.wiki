@@ -21,7 +21,7 @@ _This document is updated incrementally at the end of each increment. It is used
 <br/><br/>
 
 ## REQUIREMENTS
-Link to your preferred project management platform here.
+Link to your preferred project management platform here to display the project requirements.
 <br/><br/>
 
 ## USEFUL LINKS
