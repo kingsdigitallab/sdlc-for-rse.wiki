@@ -9,11 +9,19 @@ The template can be shared with partners in its entirety and/or following each r
 In this section the prioritised high level requirements extracted from the [Product quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) and/or as modified at the kick off meeting are added as reference to guide the timebox and increment plans.
 <br/><br/>
 
-### 2.2. RELATED RESOURCES
+### 2.2. USEFUL LINKS
 If applicable, a list of links to other documents or resources such as [Product quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) or external sites of reference are added here.
 <br/><br/>
 
 ### 2.3. INCREMENT
+
+
+#### 2.3.1. Meeting date: 
+#### 2.3.2. Budget update: 
+#### 2.3.3. Release log number: 
+#### 2.3.4. Review of the Delivered Solution (Confirm what has been delivered and what has not):
+#### 2.3.5. Discussion and Learning Points (Focused on the process, practices employed and contributing roles and responsibilities):
+#### 2.3.6. Next Increment - Actions:
 
 #### 2.3.1. Timebox Plan
 For those cases where the development of an increment has been plotted in a defined timebox across the duration of the project, information on dates can be added here.
