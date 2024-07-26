@@ -47,7 +47,7 @@ Link here to any documents relevant to the project
 1. Intro and welcome
 2. Team Processes
 > * a. Team roles
-> * b. Tasks, documentation and commmunication channel (EX: slack, Clickup )
+> * b. Tasks, documentation and communication channel (eg.: slack, zoom, MS Teams)
 > * c. SDLC  and FAQ
 3. Project requirements overview/discussion
 > * a. MoSCoW
