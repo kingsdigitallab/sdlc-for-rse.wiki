@@ -35,8 +35,8 @@ Link here to any documents relevant to the project
 * Attending:
 * Budget update: 
 * Release log number: 
-* Review of the Delivered Solution (Confirm what has been delivered and what has not):
-* Discussion and Learning Points (Focused on the process, practices employed and contributing roles and responsibilities):
+* Review of the Delivered Solution
+* Discussion and Learning Points
 * Next Increment - Actions:
 <br/><br/>
 
