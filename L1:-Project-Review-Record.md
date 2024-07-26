@@ -13,6 +13,8 @@ Project name
 | Size of overall grant | ---------- |
 
 
+
+
 _This document is updated incrementally at the end of each increment. It is used to capture feedback from the review of the solution; to capture learning points; and, if appropriate, to describe benefits._
 <br/><br/>
 
@@ -44,14 +46,13 @@ Link here to any documents relevant to the project
 * Agenda:
 1. Intro and welcome
 2. Team Processes
-> * Team roles
-> * Tasks, documentation and commmunication channel (EX: slack, Clickup )
-> * SDLC  and FAQ
-> Design first approach
+> a. Team roles
+> b. Tasks, documentation and commmunication channel (EX: slack, Clickup )
+> c. SDLC  and FAQ
 3. Project requirements overview/discussion
-> * MoSCoW
-> * Definition of increment 1 
-> * Date for first review meeting
+> a. MoSCoW
+> b. Definition of increment 1 
+> c. Date for first review meeting
 * Key Discussion points:
 * Actions:
 
