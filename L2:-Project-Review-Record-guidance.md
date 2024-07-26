@@ -35,7 +35,7 @@ Focused on the process, practices employed and contributing roles and responsibi
 #### 2.4.3. Agenda:
 #### 2.4.4. 1. Intro and welcome
 #### 2.4.5. 2. Team Processes
-#### > 2.4.5. a. Team roles
+> #### 2.4.5. a. Team roles
 #### > 2.4.5. b. Tasks, documentation and communication channel (eg.: slack, zoom, MS Teams)
 #### > 2.4.5. c. SDLC  and FAQ
 #### 2.4.6. 3. Project requirements overview/discussion
