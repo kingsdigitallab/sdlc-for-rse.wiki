@@ -43,18 +43,18 @@ Team members attending the meeting
 #### 2.4.4. 1. Intro and welcome
 Opportunity for each member of the research team(s) to introduce themselves
 #### 2.4.5. 2. Team Processes
-> #### 2.4.5. a. Team roles
+> #### a. Team roles
 Explain the roles and responsibilities of each team member
-> #### 2.4.5. b. Tasks, documentation and communication channel (eg.: email, slack, zoom, MS Teams)
+> #### b. Tasks, documentation and communication channel (eg.: email, slack, zoom, MS Teams)
 Explain the organisation of project work by task, the type of documentation that is produced during the project, and decide on the best channel of communication for the team
-> #### 2.4.5. c. SDLC  and FAQ
+> #### c. SDLC  and FAQ
 Introduce the Software Development Life Cycle (SDLC) and address any Frequently Asked Questions (FAQ). If available, link to a source (e.g. a webpage)
 #### 2.4.6. 3. Project requirements overview/discussion
-> #### 2.4.6. a. MoSCoW
+> #### a. MoSCoW
 Explain the MoSCoW (Must, Should, Could, Wont) technique used to prioritise tasks
-> #### 2.4.6. b. Definition of increment 1
+> #### b. Definition of increment 1
 Identify the task(s) that is going to be delivered at the end of the first increment 
-> #### 2.4.6. c. Date for first review meeting
+> #### c. Date for first review meeting
 Decide on a date for the next meeting
 #### 2.4.7. 4. Key Discussion points
 Any discussion items raised by the other research team(s)
