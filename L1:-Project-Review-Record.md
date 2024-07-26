@@ -25,13 +25,12 @@ Link to your preferred project management platform here to display the project r
 <br/><br/>
 
 ## USEFUL LINKS
-* Add '/mention a page' link to all relevant notes
-* Add link to folder
-* Add '/attachment' if needed
+Link here to any documents relevant to the project
 <br/><br/>
 
 ## INCREMENT `#`
 * Meeting date: 
+* Attending:
 * Budget update: 
 * Release log number: 
 * Review of the Delivered Solution (Confirm what has been delivered and what has not):
@@ -43,7 +42,7 @@ Link to your preferred project management platform here to display the project r
 * Meeting date: 
 * Attending: 
 * Agenda:
-> 1. Intro and welcome
+1. Intro and welcome
 > 2. Team Processes
 > > * Team roles
 > > * Tasks, documentation and commmunication channel (EX: slack, Clickup )
