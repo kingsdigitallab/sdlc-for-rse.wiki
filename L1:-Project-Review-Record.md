@@ -53,55 +53,12 @@ Link here to any documents relevant to the project
 > * a. MoSCoW
 > * b. Definition of increment 1 
 > * c. Date for first review meeting
-* Key Discussion points:
-* Actions:
+4. Key Discussion points:
+5. Actions:
 
 
 
 <br/><br/>
 
 
-### Timebox Plan `#.#`
-Provides depth and detail for each timebox identified in the delivery plan.
-<br/>
-
-### Timebox Review Record `#.#`
-Record feedback from the reviews at the end of each timebox.
-<br/><br/>
-
-### Review of the delivered solution
-Confirm what has been delivered and what has not.
-<br/><br/>
-
-### Learning points
-Focussed on the process, practices employed and contributing roles and responsibilities.
-<br/><br/>
-
-### Research benefits
-The benefits that should now accrue from the solution delivered.
-<br/><br/>
-
-## INCREMENT `#`
-Deadline and outcomes.
-<br/><br/>
-
-### Timebox Plan `#.#`
-Provides depth and detail for each timebox identified in the delivery plan.
-<br/>
-
-### Timebox Review Record `#.#`
-Record feedback from the reviews at the end of each timebox.
-<br/><br/>
-
-### Review of the delivered solution
-Confirm what has been delivered and what has not.
-<br/><br/>
-
-### Learning points
-Focussed on the process, practices employed and contributing roles and responsibilities.
-<br/><br/>
-
-### Business benefits
-The benefits that should now accrue from the solution delivered.
-<br/><br/>
 
