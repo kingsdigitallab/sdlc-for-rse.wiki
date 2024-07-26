@@ -46,13 +46,13 @@ Link here to any documents relevant to the project
 * Agenda:
 1. Intro and welcome
 2. Team Processes
-> a. Team roles
-> b. Tasks, documentation and commmunication channel (EX: slack, Clickup )
-> c. SDLC  and FAQ
+> * a. Team roles
+> * b. Tasks, documentation and commmunication channel (EX: slack, Clickup )
+> * c. SDLC  and FAQ
 3. Project requirements overview/discussion
-> a. MoSCoW
-> b. Definition of increment 1 
-> c. Date for first review meeting
+> * a. MoSCoW
+> * b. Definition of increment 1 
+> * c. Date for first review meeting
 * Key Discussion points:
 * Actions:
 
