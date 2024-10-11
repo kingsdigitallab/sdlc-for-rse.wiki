@@ -24,7 +24,7 @@ Vision and justification from a research perspective
 
 ## REQUIREMENTS
 List of requirements (based on those in the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference) but updated to reflect subsequent discussions and clarifications), prioritised using MoSCoW. <br/>
-**Note:** for complex projects you may want to create separate lists for the various work areas or modules - see GPP, Conceptual Change docs for examples.  <br/>
+**Note:** for complex projects you may want to create separate lists for the various work areas or modules. <br/>
 
 **Default requirements**
 
