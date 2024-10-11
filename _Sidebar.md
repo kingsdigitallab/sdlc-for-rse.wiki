@@ -2,7 +2,7 @@
 * [Document templates][templates]
     * [A1: Terms of Reference][a1_reference]
     * [B1: Project Approach Questionnaire][b1_project_questionnaire]
-    * [F1: Feasibility][f1_feasibility]
+    * [F1: Feasibility and Requirements Table][f1_feasibility]
     <!--* [C1: Business Case][c1_business]-->
     * [I1: Product Quote][i1_product_quote]
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
