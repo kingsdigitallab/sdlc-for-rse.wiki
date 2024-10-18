@@ -97,7 +97,7 @@ _NB. give costings in two forms: (1) with a breakdown of roles, FTE percentages,
 ### Example 1 - with breakdown
 | | Year(s) | Role/Resource | FTE | Days | Total |
 |--|--|--|--|--|--|
-| Web application | 1 | Senior Analyst | | | | 			
+| Data Protection | 1 | Senior Analyst | | | | 			
 | | | UI/UX Developer | | | | 			
 | | | Senior Developer | | | |
 |  | 2- | Senior Analyst | | | |
