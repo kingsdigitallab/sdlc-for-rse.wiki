@@ -12,7 +12,7 @@ Feasibility [Project name]
 | **Size of overall grant** | ---------- |
 
 
-**_For guidance in completing this documentation stage please see the [Feasibility guidelines](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance)._** 
+**_For guidance in completing this documentation stage please see the [Feasibility guidelines][https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F2:-Feasibility-guidance]._** 
 <br/>
 
 The purpose of this document is to gather information to help decide if the project should be stopped, if unlikely to be viable. The level of detail required is at outline level.
@@ -23,14 +23,14 @@ Vision and justification from a research perspective
 <br/><br/>
 
 ## REQUIREMENTS
-List of requirements (based on those in the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference) but updated to reflect subsequent discussions and clarifications), prioritised using MoSCoW. <br/>
+List of requirements (based on those in the [Terms of Reference][https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference] but updated to reflect subsequent discussions and clarifications), prioritised using MoSCoW. <br/>
 **Note:** for complex projects you may want to create separate lists for the various work areas or modules. <br/>
 
 **Default requirements**
 
 | ID | Priority | Description | Days (est.) |
 |--|--|--|--|
-| D01 | M, S or W | **Data Protection** <br> Workflow and resource must comply with UK General Data Protection Regulation ( [UK GDPR]  (https://ico.org.uk/for-organisations/data-protection-and-the-eu/data-protection-and-the-eu-in-detail/the-uk-gdpr/). | <br> A xx <br> D xx <br> U xx <br> S xx |
+| D01 | M, S or W | **Data Protection** <br> Workflow and resource must comply with UK General Data Protection Regulation ([UK GDPR]  [https://ico.org.uk/for-organisations/data-protection-and-the-eu/data-protection-and-the-eu-in-detail/the-uk-gdpr/]). | <br> A xx <br> D xx <br> U xx <br> S xx |
 | D02 | M, S or W | **Digital accessibility and sustainability** <br> KDL will plan and implement a sustainable accessibility approach, including scoping, testing, assessment and drafting an accessibility statement as required. This is in addition to accessibility work which is incorporated directly throughout the other project requirements. | <br> A xx <br> D xx <br> U xx <br> S xx |
 | D03 | M, S or W | **Usability testing** <br> At a time decided jointly by partners and the RES Lab, but prior to Acceptance testing (see below), a group of potential users who are representative of the principal target audience is given access to a functional version of the resource and asked to perform a series of tasks designed to test whether the resource is intuitive and pleasing to use for people previously unfamiliar with it. <br> * Note: project partners are responsible for recruiting and organizing the test group (recommend 3-8 test participants) | A 0.25 <br> D 0.25 <br/> U 0.5 |
 | D04 | M or W | **Acceptance testing** <br> Late in the development phase and prior to Change Freeze (see below) project partners will test the resource to confirm that it meets all in-scope MUST HAVE requirements.<sup name="a1">[1](#f1)</sup> | | 
@@ -44,7 +44,7 @@ List of requirements (based on those in the [Terms of Reference](https://github.
 
 <br/>
 
-_<b name="f1">1</b> ‘In-scope’ is used here to allow for the possibility that one or more requirements which were MUST HAVE in the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) might subsequently have had their priority downgraded in agreement with the project partners. [↩](#a1)_ 
+_<b name="f1">1</b> ‘In-scope’ is used here to allow for the possibility that one or more requirements which were MUST HAVE in the [Product Quote][https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote] might subsequently have had their priority downgraded in agreement with the project partners. [↩](#a1)_ 
 
 <br/> 
 
@@ -85,7 +85,7 @@ Discussion options for the long-term sustainability of the project, e.g. SLA, Ar
 <br/><br/>
 
 ## ACCESSIBILITY
-While compliance with [UK government accessibility standards](http://www.legislation.gov.uk/uksi/2018/952/contents/made) is not required for research outputs, KDL regards a sustainable approach to accessibility as an essential consideration in our digital outputs. KDL integrates digital accessibility planning into new projects from the very start, connecting it with the sustainability planning outlined in the sections above, to embed both accessibility and sustainability considerations into digital resources. By keeping these considerations in mind, KDL aims to balance the accessibility needs of the project’s users with the need to ensure a resource remains sustainable long-term, alongside other factors such as project budget, technical solution and requirements. Rather than listing most accessibility work as a separate requirement, we have allowed for it within estimates for all relevant requirements. 
+While compliance with [UK government accessibility standards][http://www.legislation.gov.uk/uksi/2018/952/contents/made] is not required for research outputs, KDL regards a sustainable approach to accessibility as an essential consideration in our digital outputs. KDL integrates digital accessibility planning into new projects from the very start, connecting it with the sustainability planning outlined in the sections above, to embed both accessibility and sustainability considerations into digital resources. By keeping these considerations in mind, KDL aims to balance the accessibility needs of the project’s users with the need to ensure a resource remains sustainable long-term, alongside other factors such as project budget, technical solution and requirements. Rather than listing most accessibility work as a separate requirement, we have allowed for it within estimates for all relevant requirements. 
 <br/><br/>
 
 ## COSTINGS
