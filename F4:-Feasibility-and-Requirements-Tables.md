@@ -84,6 +84,10 @@ Describe the approach to the management of the project, and considers how the pr
 Discussion options for the long-term sustainability of the project, e.g. SLA, Archiving, etc.
 <br/><br/>
 
+## ACCESSIBILITY
+While compliance with [UK government accessibility standards](http://www.legislation.gov.uk/uksi/2018/952/contents/made) is not required for research outputs, KDL regards a sustainable approach to accessibility as an essential consideration in our digital outputs. KDL integrates digital accessibility planning into new projects from the very start, connecting it with the sustainability planning outlined in the sections above, to embed both accessibility and sustainability considerations into digital resources. By keeping these considerations in mind, KDL aims to balance the accessibility needs of the project’s users with the need to ensure a resource remains sustainable long-term, alongside other factors such as project budget, technical solution and requirements. Rather than listing most accessibility work as a separate requirement, we have allowed for it within estimates for all relevant requirements. 
+<br/><br/>
+
 ## COSTINGS
 High-level costings, possibly using a range
 
