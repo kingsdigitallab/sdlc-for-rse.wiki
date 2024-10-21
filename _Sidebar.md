@@ -100,7 +100,7 @@
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F4:-Feasibility-and-Requirements-Tables
 [c1_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C1:-Business-Case
 [i1_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote
-[l1_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L1:-Project-Review-Record
+[l1_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record
 [j1_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work
 [n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
