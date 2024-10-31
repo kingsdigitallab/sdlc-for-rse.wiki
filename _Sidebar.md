@@ -11,7 +11,7 @@
     * [N1: Web Hosting and Infrastructure Service Level Agreement (SLA)][n1_SLA]
     * [Q1: Decommissioning Authorisation][q1_decom_auth]
     * [L2: Project Review Record][l1_project_review]
-    * [E1: Costings table][e1_costings_table]
+    * [E5: Costings table][e5_costings_table]
 
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference_guidance]
@@ -107,7 +107,7 @@
 [q1_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation
 [p1_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment
 [b1_project_questionnaire]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B1:-Project-Approach-Questionnaire
-[e1_costings_table]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/E1:-Costings-Table
+[e5_costings_table]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/E5:-Costings-Table
 [ahrc_dmp]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Data-Management-Plan-guidance-and-AHRC-template
 [z1_mission_activities]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Z1:-RSE-Team-Mission-and-Activities
 
