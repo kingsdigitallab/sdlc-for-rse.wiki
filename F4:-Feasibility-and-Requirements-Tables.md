@@ -30,17 +30,17 @@ List of requirements (based on those in the [Terms of Reference](https://github.
 
 | ID | Priority | Description | Days (est.) |
 |--|--|--|--|
-| D01 | M, S or W | **Data Protection** <br> Workflow and resource must comply with [UK General Data Protection Regulation](https://ico.org.uk/for-organisations/data-protection-and-the-eu/data-protection-and-the-eu-in-detail/the-uk-gdpr/). | <br> A xx <br> D xx <br> U xx <br> S xx |
-| D02 | M, S or W | **Digital accessibility and sustainability** <br> KDL will plan and implement a sustainable accessibility approach, including scoping, testing, assessment and drafting an accessibility statement as required. This is in addition to accessibility work which is incorporated directly throughout the other project requirements. | <br> A xx <br> D xx <br> U xx <br> S xx |
-| D03 | M, S or W | **Usability testing** <br> At a time decided jointly by partners and the RES Lab, but prior to Acceptance testing (see below), a group of potential users who are representative of the principal target audience is given access to a functional version of the resource and asked to perform a series of tasks designed to test whether the resource is intuitive and pleasing to use for people previously unfamiliar with it. <br> * Note: project partners are responsible for recruiting and organizing the test group (recommend 3-8 test participants) | A 0.25 <br> D 0.25 <br/> U 0.5 |
+| D01 | M, S or W | **Data Protection** <br> Workflow and resource must comply with [UK General Data Protection Regulation](https://ico.org.uk/for-organisations/data-protection-and-the-eu/data-protection-and-the-eu-in-detail/the-uk-gdpr/). | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| D02 | M, S or W | **Digital accessibility and sustainability** <br> KDL will plan and implement a sustainable accessibility approach, including scoping, testing, assessment and drafting an accessibility statement as required. This is in addition to accessibility work which is incorporated directly throughout the other project requirements. | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| D03 | M, S or W | **Usability testing** <br> At a time decided jointly by partners and the RES Lab, but prior to Acceptance testing (see below), a group of potential users who are representative of the principal target audience is given access to a functional version of the resource and asked to perform a series of tasks designed to test whether the resource is intuitive and pleasing to use for people previously unfamiliar with it. <br> * Note: project partners are responsible for recruiting and organizing the test group (recommend 3-8 test participants) | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
 | D04 | M or W | **Acceptance testing** <br> Late in the development phase and prior to Change Freeze (see below) project partners will test the resource to confirm that it meets all in-scope MUST HAVE requirements.<sup name="a1">[1](#f1)</sup> | | 
-| D05 | M or W | **Change freeze** <br> Following Acceptance testing and any development effort that entails, no new feature development will be started. The purpose of this period is to prepare the resource for public launch. RS developer & UI/UX teams will focus on <br> - Bug fixes <br> - Minor design tweaks <br> - Digital accessibility final test & statement <br> - Security test <br> - Deployment <br> | A 0.6 <br> D 1.5 <br> U 1.1 |
-| D06 | M or W | **Documentation and planning** <br> Project workflow and review, evolving solution and dependencies are discussed and documented both in KDL management systems, code repositories and outfacing documents (e.g. technical overview on project website) or research outputs as appropriate. | |
-| D07 | M or W | **SLA sign-off or handover agreement sign off** <br> Agreement on who will be responsible for hosting & maintaining the live site. SLA will need to be signed before public release | D 1 <br> U 0.5 <br> S 0.5 |
-| D08 | M or S | **Data publication and deposit** <br> RSE team provides help and advice with respect to preparing and depositing the digital data appropriate for deposit e.g. in institutional Research Data Management service (RDMS). | A 0.5 <br> D 0.5 |
-| D09 | M or S | **Copyright clearance documentation** <br> Management of PI- or partner-provided documentation will be in line with the approach outlined in the "Copyright Clearance" section of this Product Quote. | A 0.5 <br> D 0.5 |
-| D10 | M or S | **Training** <br> KDL staff will undertake training when the project requires knowledge of specific technologies etc and that training cannot be justified outside the project.  | A 0.5 <br> D 0.5 |
-| | | Total estimated days | A xx <br> D xx <br> U xx <br> S xx <br> XX |
+| D05 | M or W | **Change freeze** <br> Following Acceptance testing and any development effort that entails, no new feature development will be started. The purpose of this period is to prepare the resource for public launch. RS developer & UI/UX teams will focus on <br> - Bug fixes <br> - Minor design tweaks <br> - Digital accessibility final test & statement <br> - Security test <br> - Deployment <br> | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| D06 | M or W | **Documentation and planning** <br> Project workflow and review, evolving solution and dependencies are discussed and documented both in KDL management systems, code repositories and outfacing documents (e.g. technical overview on project website) or research outputs as appropriate. | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| D07 | M or W | **SLA sign-off or handover agreement sign off** <br> Agreement on who will be responsible for hosting & maintaining the live site. SLA will need to be signed before public release | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| D08 | M or S | **Data publication and deposit** <br> RSE team provides help and advice with respect to preparing and depositing the digital data appropriate for deposit e.g. in institutional Research Data Management service (RDMS). | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| D09 | M or S | **Copyright clearance documentation** <br> Management of PI- or partner-provided documentation will be in line with the approach outlined in the "Copyright Clearance" section of this Product Quote. | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| D10 | M or S | **Training** <br> KDL staff will undertake training when the project requires knowledge of specific technologies etc and that training cannot be justified outside the project.  | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| | | Total estimated days | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx| <br> XX |
 
 <br/>
 
@@ -52,11 +52,11 @@ _<b name="f1">1</b> ‘In-scope’ is used here to allow for the possibility tha
 
 | ID | Priority | Description | Days (est.) |
 |--|--|--|--|
-| P01 | M |  | Eg: <br> A 5 <br> D 12 <br> U 10 <br> S 1 |
+| P01 | M |  | Eg: <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx| |
 | Pxx | S |  |  |
 | Pxx | C |  |  |
 | Pxx | W |  |  |
-|  |  | Total estimated days | A xx <br> D xx <br> U xx <br> S xx <br> XX |
+|  |  | Total estimated days | A xx <br> D xx <br> U xx <br> S xx <br> PM xx |
 
  <br/><br/>
 
