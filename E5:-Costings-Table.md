@@ -1,17 +1,9 @@
 ## High Level- Costings Table
 <br/>
 
-_Separate tables for reference. For context, please see [F4: Feasibility](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F4:-Feasibility-and-Requirements-Tables) and [I1: Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote)._
+_Separate tables for reference. For context, please see [F4: Feasibility and Requirements Tables](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F4:-Feasibility-and-Requirements-Tables) and [I1: Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote)._
 
-<br/>
-
-| | |
-|--|--|
-| Product | 1.  Year 1<br> * Analyst, - FTE, - days, - hours, - £<br> * UI/UX designer/developer, - FTE, - days, - £<br> * Senior Developer, - FTE, - days, - £<br><br> 2. Year 2<br> * Analyst, - FTE, - days, - hours, - £<br> * UI/UX designer/developer, - FTE, - days, - £<br> * Senior Developer, - FTE, - days, - £<br><br> 3. Total £ + 10% = £ |
-| Infrastructure | -GB, for x years (y years project proposal, z years post project maintenance): £ |
-
-<br/><br/>
-		
+<br/>	
 
 | ID | Priority | Description | Days (est. per role) |
 |--|--|--|--|
