@@ -15,10 +15,10 @@ _Separate tables for reference. For context, please see [F4: Feasibility](https:
 
 | ID | Priority | Description | Days (est. per role) |
 |--|--|--|--|
-| D01 | M, S or W | **Title** <br> Details | <br> A xx <br> D xx <br> U xx <br> S xx |
-| D02 | M, S or W | **Title** <br> Details | <br> A xx <br> D xx <br> U xx <br> S xx |
-| DXX | M, S or W | **Title** <br> Details | <br> A xx <br> D xx <br> U xx <br> S xx |
-| Total estimated days by role  |           |            | <br> A xx <br> D xx <br> U xx <br> S xx |
+| D01 | M, S or W | **Title** <br> Details | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| D02 | M, S or W | **Title** <br> Details | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| DXX | M, S or W | **Title** <br> Details | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
+| Total estimated days by role  |           |            | <br> A xx <br> D xx <br> U xx <br> S xx <br> PM xx|
 | Total estimated by days  |           |                 |  |
 |          |        |                |  |
 |  Breakdown by priority      |     #    |       Days             | % time |
