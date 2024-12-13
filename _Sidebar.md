@@ -7,7 +7,7 @@
     * [I4: Product Quote][i4_product_quote]
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
-    * [J1: Statement of Work][j1_statement_of_work]
+    * [J4: Statement of Work][j1_statement_of_work]
     * [N1: Web Hosting and Infrastructure Service Level Agreement (SLA)][n1_SLA]
     * [Q1: Decommissioning Authorisation][q1_decom_auth]
     * [L2: Project Review Record][l1_project_review]
@@ -101,7 +101,7 @@
 [c1_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C1:-Business-Case
 [i4_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I4:-Product-Quote
 [l1_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record
-[j1_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work
+[j4_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work
 [n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
 [q1_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation
