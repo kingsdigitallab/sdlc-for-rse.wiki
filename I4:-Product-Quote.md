@@ -76,7 +76,7 @@ During normal development time, [RSE Team] require that requests for feedback ar
 
 <br/>
 
-###Copyright Clearance 
+### Copyright Clearance 
 
 Partners are required to provide documentation that copyright clearance has been obtained &/or Orphan Work Licensing due diligence has been undertaken. This documentation must specify copyright status and permissions received for digital media objects published in the developed databases and website/s for the project. 
 
