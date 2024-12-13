@@ -7,7 +7,7 @@
     * [I4: Product Quote][i4_product_quote]
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
-    * [J4: Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work)[j1_statement_of_work][j4_statement_of_work]-->
+    * [J4: Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work)
     * [N1: Web Hosting and Infrastructure Service Level Agreement (SLA)][n1_SLA]
     * [Q1: Decommissioning Authorisation][q1_decom_auth]
     * [L2: Project Review Record][l1_project_review]
