@@ -9,7 +9,7 @@
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
     * [J4: Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work)
     * [N4: Web Hosting and Infrastructure Service Level Agreement (SLA)][n4_SLA]
-    * [Q1: Decommissioning Authorisation][q1_decom_auth]
+    * [Q4: Decommissioning Authorisation][q4_decom_auth]
     * [L2: Project Review Record][l1_project_review]
     * [E5: Costings table][e5_costings_table]
 
@@ -104,7 +104,7 @@
 [j4_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work
 [n4_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N4:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
-[q1_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q1:-Decommissioning-Authorisation
+[q4_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q4:-Decommissioning-Authorisation
 [p1_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment
 [b1_project_questionnaire]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B1:-Project-Approach-Questionnaire
 [e5_costings_table]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/E5:-Costings-Table
