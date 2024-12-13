@@ -4,7 +4,7 @@
     * [B1: Project Approach Questionnaire][b1_project_questionnaire]
     * [F4: Feasibility and Requirements Table][f1_feasibility]
     <!--* [C1: Business Case][c1_business]-->
-    * [I1: Product Quote][i1_product_quote]
+    * [I4: Product Quote][i4_product_quote]
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
     * [J1: Statement of Work][j1_statement_of_work]
@@ -99,7 +99,7 @@
 [a4_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A4:-Terms-of-Reference
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F4:-Feasibility-and-Requirements-Tables
 [c1_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C1:-Business-Case
-[i1_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote
+[i4_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I4:-Product-Quote
 [l1_project_review]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record
 [j1_statement_of_work]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J1:-Statement-of-work
 [n1_SLA]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)
