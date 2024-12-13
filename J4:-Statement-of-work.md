@@ -73,12 +73,20 @@ _**Please note:** [RSE team] commits to delivering the must have requirements.  
 |[RSE Director]||
 <br/>
 
-| | |
-|--|--|
-|SoW| £ |
-|VAT| £ |
-|TOTAL| £|
-|*TOTAL TO PAY*| £|
+## COSTINGS<sup name="a1">[1](#f1)</sup>
+
+| | | |
+|--|--|--|
+| Roles/Resources | Amount | Rate [currency] | Total [currency] | Cost |
+| [Development task(s)] | x days over y months | £ |
+| Administration | x days over y months | £ |
+| Infrastructure | x years | £ |
+| Maintenance | x years | £ |
+| Total Net |  | £ |
+| VAT| Charged on non-research work at [local rate]| £ |
+| TOTAL (note the set up/development of a website is not included) | £ |
+
+<br/><br/>
 
 <br/>
 
@@ -96,6 +104,7 @@ _**Sample boilerplate text, edit as necessary:** <br/>
 | Signature | | |
 | Date | ||
 <br/><br/>
+
 
 ## TERMS & CONDITIONS
 _**Sample boilerplate text, please edit as appropriate:**_
