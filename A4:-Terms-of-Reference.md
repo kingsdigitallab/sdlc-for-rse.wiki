@@ -17,6 +17,7 @@ Project name
 <br/><br/>
 
 ## BACKGROUND CONTEXT
+<br/><br/>
 ### REQUIREMENTS
 
 List of requirements (functionalities, software and infrastructure)
@@ -42,7 +43,7 @@ Risks identified at this point, including identified issues
 <br/><br/>
 
 ## IMPACT
-Likely impact of the research project on the relevant research community as well as the reach and significance of the project for other beneficiaries (e.g. museums and archives, schools, indigenous communities, particular groups of stakeholders, the public etc.).
+Intended impact of the research project on the relevant research community as well as the reach and significance of the project for other beneficiaries (e.g. museums and archives, schools, indigenous communities, particular groups of stakeholders, the public etc.).
 <br/><br/>
   
 ## RELATED RESOURCES
