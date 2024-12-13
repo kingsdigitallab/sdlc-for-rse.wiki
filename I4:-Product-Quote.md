@@ -75,7 +75,6 @@ During normal development time, [RSE Team] require that requests for feedback ar
 ## LICENSING APPROACH
 
 <br/>
-
 ### Copyright Clearance 
 
 Partners are required to provide documentation that copyright clearance has been obtained &/or Orphan Work Licensing due diligence has been undertaken. This documentation must specify copyright status and permissions received for digital media objects published in the developed databases and website/s for the project. 
@@ -140,10 +139,13 @@ While compliance with UK government accessibility standards (http://www.legislat
 
 | | | |
 |--|--|--|
+| Roles/Resources | Amount | Rate [currency] | Total [currency] | Cost |
 | [Development task(s)] | x days over y months | £ |
 | Administration | x days over y months | £ |
-| Infrastructure | Post-project archival strategy (0.5 day assistance with RDMS deposit and Internet Archive snapshot) | £ |
-| VAT| To be charged on non-research work at [local rate]| £ |
+| Infrastructure | x years | £ |
+| Maintenance | x years | £ |
+| Total Net | £ |
+| VAT| Charged on non-research work at [local rate]| £ |
 | | TOTAL (note the set up/development of a website is not included) | £ |
 
 <br/><br/>
