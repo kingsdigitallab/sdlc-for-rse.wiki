@@ -35,21 +35,26 @@ _**Please note:** [institution-name-here] commits to delivering the must have re
 
 <br/><br/>
 
-## SOLUTION ARCHITECTURE
-High level design framework for the solution
+## RESEARCH CLASSIFICATION
+[institution-name-here] Research contribution (if relevant)
 <br/><br/>
 
-## ALTERNATIVE SOLUTIONS
-Other options considered for the technical solution should be briefly covered and a rationale for rejecting them in favour of the solution outlined in the section above should be given.
+## SOLUTION ARCHITECTURE
+High level design framework for the solution
 <br/><br/>
 
 ## DEVELOPMENT APPROACH 
 _**Sample boilerplate text, please edit as appropriate:**_
 <p><p/>
-The project will make use of the server infrastructure available at [RSE Team] for storing the data, and hosting and publishing the resources mentioned above, for the duration of the project and any inclusive period of hosting and maintenance (normally a period of five years, if the project is funded by one of the main research funding bodies). At the end of the support period [institution-name-here] will discuss options for ongoing archiving, maintenance and/or preservation, as outlined in the ‘Forward Planning’ section, below, and develop a Service Level Agreement (SLA) to define ongoing management of the website. The infrastructure is based on [name-your] virtualisation technology and is current, and is regularly upgraded to ensure sustained levels of performance and reliability. A dedicated full time member of staff is responsible for the management of server infrastructure, backed up by [RSE Team]'s institutional Information Technology Services department. Daily backup procedures are in place, with each backup being retained for 30 days. Backups can be used not only for data recovery but also to fully recover a virtual server into an operational state.
+The project will make use of the server infrastructure available at [RSE Team] for storing the data, and hosting and publishing the resources mentioned above, for the duration of the project and any inclusive period of hosting and maintenance (normally a period of five years, if the project is funded by one of the main research funding bodies). Prior to the end of the support period, [RSE Team] will discuss options for ongoing archiving, maintenance and/or preservation, as outlined in the ‘Forward Planning’ section, below, and develop a Service Level Agreement (SLA) to define ongoing management of the website. The infrastructure is based on virtualisation technology, and is regularly upgraded to ensure sustained levels of security, performance, and reliability. A dedicated full time team is responsible for the management of the server infrastructure, backed up by [institution-name-here]’s [Relevant] Department. Regular (daily) backup procedures are in place, with each backup being retained for 30 days. Backups can be used not only for data recovery but also to fully recover a virtual server into an operational state. 
+
+_IF APPLICABLE ADD:_ [RSE Team]s work on the project will not require any collection or processing of personally identifiable information. 
+
+_OTHERWISE, IF APPLICABLE ADD:_ [RSE Team]’s work on the project will require collection and/or processing of personally identifiable information, which will be held in compliance with the UK Data Protection Act 2018 and/or EU GDPR 2016/679 where there is a legitimate interest or consent to do so. 
 <br/><br/>
 
 ## DELIVERY PLAN
+High-level schedule of project increments 
 <br/><br/>
 
 ## MANAGEMENT APPROACH
@@ -71,6 +76,14 @@ During normal development time, [RSE Team] require that requests for feedback ar
 
 <br/>
 
+###Copyright Clearance 
+
+Partners are required to provide documentation that copyright clearance has been obtained &/or Orphan Work Licensing due diligence has been undertaken. This documentation must specify copyright status and permissions received for digital media objects published in the developed databases and website/s for the project. 
+
+Digital media objects created in the course of the project or belonging to Principal Investigators or other Partners will require, at minimum, a copyright, Creative Commons or other appropriate Licensing statement as well as a statement detailing conditions for allowed re-use of digital media objects, where applicable. 
+
+A copy of the copyright clearance documentation provided by Principal Investigators or other Partners will be stored with other technical documentation related to the project held by [RSE Team], in order to more easily respond to questions that might arise and demonstrate due diligence if required. However, the Principal Investigators or other Partners should retain their own copies of these documents, as [RSE Team] cannot be responsible for being the sole source of this documentation. 
+
 ### Software
 Unless otherwise specified or agreed with commissioning partners, legal copyright for software developed by [RSE Team] lies with [institution-name-here]. [RSE Team] makes any project application source code freely accessible at [[RSE Team]’s GitHub repository](https://github.com/RSE_Team_repository/). Unless otherwise specified, users can download this material and reuse it under the terms of the [MIT License](https://opensource.org/licenses/MIT).
 <br/>
@@ -81,7 +94,7 @@ _**Sample boilerplate text, please edit as appropriate:**_
 With respect to project datasets and other research content, project data are usually released gradually over the course of the project period under a licence agreed with partners. [RSE Team] can offer advice and recommends an open attribution licence (such as https://creativecommons.org/licenses/by-nc/4.0/) whenever possible; however, it is the Principal Investigator’s responsibilities to comply with funding schemes requirements as appropriate. 
 <br/>
 
-If agreed as part of archiving and sustainability planning for a project, [RSE Team] can assist partners to deposit datasets with project metadata and associated resources in a Catalogue e.g. CKAN or similar where standard open licences can be selected as needed.
+For further information regarding research data management, please refer to section [Research Data Management](bookmark://_Research_Data_Management) below.
 <br/><br/>
 
 ## CREDITS, CITATION AND IDENTIFIERS
@@ -89,7 +102,7 @@ _**Sample boilerplate text, please edit as appropriate:**_
 <p><p/>
 [RSE Team] contribution to scholarly outputs and other research products should be credited appropriately. Here are [RSE Team] recommendations and practices:
 
-* Responsibility of the PI: ‘About’ page with names of [RSE Team] team members and roles in the project’; ‘How to cite this website’ section.
+* Partner’s responsibility: ‘About’ page with names of [RSE Team] team members and roles in the project’; ‘How to cite this website’ section.
 * Responsibility of [RSE Team]: Website footer; ‘Technical overview’ page describing the technical development and design processes; project description page with [RSE Team] roles on [RSE Team] website; humans.txt file integrated with project website templates.
 * All: credit partner/relevant [RSE Team] team members in publications connected to the project; include partner/relevant [RSE Team] team members as co-authors when their contribution is substantial (e.g. [RSE Team] team members should be included as co-authors in conference paper, poster or article describing the technical development or other aspects of the project they contributed to conceptualise)
 <br/><br/>
@@ -97,7 +110,7 @@ _**Sample boilerplate text, please edit as appropriate:**_
 ## FORWARD PLANNING
 _**Sample boilerplate text, please edit as appropriate:**_
 <p><p/>
-If outputs from the work quoted for here will include an online resource and/or digital data, then [RSE Team] will contact the partner(s) in good time before completion of the work to discuss available post-completion options. These options are summarized below. <br/><br/>
+Where outputs from the work quoted for here will include an online resource and/or digital data, [RSE Team] aims to embed sustainability planning from the start of the project process. This allows for consideration of long-term sustainability when planning and implementing different technical solutions, as well as incorporating sustainability into the project requirements. Typically, an initial post-completion option will be planned in advance – however, considerations may change and KDL will contact the partner(s) in good time before completion of the work to discuss available options further. These options are summarised below.  <br/><br/>
 
 ### Web Hosting and Infrastructure Service Level Agreement (SLA) ([link](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N1:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)))
 _**Sample boilerplate text, please edit as appropriate:**_
@@ -112,10 +125,16 @@ If the output is an online resource and either [RSE Team] hosting is not require
 ### Research Data Management
 _**Sample boilerplate text, please edit as appropriate:**_
 <p><p/>
-As a major research institution [institution-name-here] treats preserving and promulgating research data as a high priority. It has an official Research Data Management Policy and to support the policy the [institution-name-here] library service has established a comprehensive Research Data Management service (RDMS) including facilities for depositing project-generated data and metadata. If outputs from the work quoted for here include digital data appropriate for deposit in the [institutional] RDMS and the partner wishes to use that service, then [RSE Team] can provide help and advice with respect to preparing and depositing the data. Please note that if the work quoted for here is to be carried out under a grant from a major funding agency, then the costings include one day of [RSE Team] assistance with RDMS work by default. <br/>
+As a major research institution [institution-name-here] treats preserving and promulgating research data as a high priority. It has an official Research Data Management Policy and to support the policy the [institution-name-here] library service has established a comprehensive Research Data Management service (RDMS) including facilities for depositing project-generated data and metadata. 
 
-At the end of the project, data which supports published research and/or has long term value will be deposited via the Library with the [institution-name-here] RDM System to ensure long term preservation and accessibility. [institution-name-here] is committed to preserving research data for a minimum of five years after the end of the project. Where there are no restrictions on data sharing, datasets deposited with King’s will be issued with a DOI. A metadata record for the dataset will also be published in the university’s data catalogue to further increase discoverability and impact.
-<br/><br/>
+If outputs from the work quoted for here include digital data appropriate for deposit in the [institutional] RDMS and the partner wishes to use that service, then [RSE Team] can provide help and advice with respect to preparing and depositing the data. Please note that if the work quoted for here is to be carried out under a grant from a major funding agency, then the costings include one day of [RSE Team] assistance with RDMS work by default. <br/>
+
+[RSE team] can provide help and advice with respect to preparing and depositing the digital data appropriate for deposit in partners' preferred data repository. <br/>
+
+## ACCESSIBILITY 
+_**Sample boilerplate text, please edit as appropriate:**_
+<p><p/>
+While compliance with UK government accessibility standards (http://www.legislation.gov.uk/uksi/2018/952/contents/made) is not required for research outputs, [RSE team] regards a sustainable approach to accessibility as an essential consideration in our digital outputs. [RSE team] integrates digital accessibility planning into new projects from the very start, connecting it with the sustainability planning outlined in the sections above, to embed both accessibility and sustainability considerations into digital resources.  By keeping these considerations in mind, [RSE team] aims to balance the accessibility needs of the project’s users with the need to ensure a resource remains sustainable long-term, alongside other factors such as project budget, technical solution and requirements. Rather than listing most accessibility work as a separate requirement, we have allowed for it within estimates for all relevant requirements.<br/>
 
 ## COSTINGS<sup name="a1">[1](#f1)</sup>
 
