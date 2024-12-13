@@ -147,7 +147,7 @@ While compliance with UK government accessibility standards (http://www.legislat
 | Maintenance | x years | £ |
 | Total Net |  | £ |
 | VAT| Charged on non-research work at [local rate]| £ |
-| | | |TOTAL (note the set up/development of a website is not included) | £ |
+| TOTAL (note the set up/development of a website is not included) | £ |
 
 <br/><br/>
 
