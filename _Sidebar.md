@@ -1,6 +1,6 @@
 * [Home][home]
 * [Document templates][templates]
-    * [A1: Terms of Reference][a1_reference]
+    * [A4: Terms of Reference][a4_reference]
     * [B1: Project Approach Questionnaire][b1_project_questionnaire]
     * [F4: Feasibility and Requirements Table][f1_feasibility]
     <!--* [C1: Business Case][c1_business]-->
@@ -96,7 +96,7 @@
 [UK_dataservice_checklist]:https://www.ukdataservice.ac.uk/media/622368/costingtool.pdf
 [Tips on data collection]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Tips-on-data-collection
 
-[a1_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference
+[a4_reference]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A4:-Terms-of-Reference
 [f1_feasibility]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/F4:-Feasibility-and-Requirements-Tables
 [c1_business]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/C1:-Business-Case
 [i1_product_quote]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote
