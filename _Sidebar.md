@@ -12,6 +12,7 @@
     * [Q4: Decommissioning Authorisation][q4_decom_auth]
     * [L2: Project Review Record][l1_project_review]
     * [E5: Costings table][e5_costings_table]
+    * [P1: Project Release Document][p1_project_release-document]
 
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference_guidance]
@@ -119,3 +120,4 @@
 [q2_decom_auth_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance
 [l2_project_review_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record-guidance
 [b2_project_questionnaire_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2:-Project-Approach-Questionnaire-guidance
+[p1_project_release-document]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1.0_Project-Release-Document-Template
