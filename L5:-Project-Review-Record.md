@@ -48,7 +48,8 @@ Link here to any documents relevant to the project
 2. Team Processes
 > * a. Team roles
 > * b. Tasks, documentation and communication channel (eg.: slack, zoom, MS Teams)
-> * c. SDLC  and FAQ
+> * c. SDLC and FAQ
+> * d. User-centred approach
 3. Project requirements overview/discussion
 > * a. MoSCoW
 > * b. Definition of increment 1 
