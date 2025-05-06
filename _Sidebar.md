@@ -2,17 +2,17 @@
 * [Document templates][templates]
     * [A4: Terms of Reference][a4_reference]
     * [B1: Project Approach Questionnaire][b1_project_questionnaire]
+    * [E5: Costings table][e5_costings_table]
     * [F4: Feasibility and Requirements Table][f1_feasibility]
     <!--* [C1: Business Case][c1_business]-->
     * [I4: Product Quote][i4_product_quote]
     <!--* [O1: Budget Overrun][o1_budget_overrun]-->
     <!--* [P1: Benefits Assessment][p1_benefits_assessment]-->
     * [J4: Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work)
-    * [N4: Web Hosting and Infrastructure Service Level Agreement (SLA)][n4_SLA]
-    * [Q4: Decommissioning Authorisation][q4_decom_auth]
     * [L5: Project Review Record][l5_project_review]
-    * [E5: Costings table][e5_costings_table]
+    * [N4: Web Hosting and Infrastructure Service Level Agreement (SLA)][n4_SLA]
     * [P1: Project Release Document][p1_project_release-document]
+    * [Q4: Decommissioning Authorisation][q4_decom_auth]
 
 * [Document guidance][guidance]
     * [A2: Terms of Reference guidance][a2_reference_guidance]
