@@ -20,3 +20,6 @@ In addition to the core position duties, RS analysts are also likely to contribu
 * Tester
 * Team Leader
 * Research Software Developer
+
+Reference:
+[How do we approach analysis when a project is funded?](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/How-do-we-approach-analysis-when-a-project-is-funded%3F)
