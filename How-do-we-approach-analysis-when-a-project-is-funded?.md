@@ -17,13 +17,10 @@ When no other roles are mentioned, the assumption is that actions are on the Ana
 
 > a. Ensure requirements, rates, time estimates, and team/assignees are added (if known) by PM and review as needed
 
-3. Set up desired shared spaces, e.g.
-> a. SharePoint folder <br>
-> b. shared Miro board <br>
-> c. dedicated Slack channel <br>
+3. Set up desired shared spaces (e.g. SharePoint folder, shared Miro board, dedicated Slack channel)
 
 4. Organise kick-off meeting
-> a. Update default [Project Review Record](https://app.clickup.com/26475560/v/dc/t7z18-57268/t7z18-208488) - ensure research team is able to access and give access to partners as needed
+> a. Update default [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) - ensure research team is able to access and give access to partners as needed
 > b. Set up kick-off meeting agenda
 
 # 2. Kick off meeting
