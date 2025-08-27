@@ -31,15 +31,12 @@ Please tick the box(es) that are related to the change requested for the project
 Please note whether the change request has been initiated by the partner and confirm whether the proposed change has been discussed and agreed with the relevant researcher partners and stakeholders. If so, please include the names of those who have been contacted, including any project administrators. 
 
 ## Change in project/SLA dates 
-
 If a change in time is required, please fill in the details below.  
 
 |   |   |   |   |   
 |---|---|---|---|
 | Original Start Date: | ------------------------------ | New Start Date:  | ------------------------------ |
 | Original End Date:   | ------------------------------ | New End Date:    | ------------------------------ |
-
-<br/><br/>
 
 ## Change in project/SLA budget 
 If a change in costs is required, please fill in the details below. Approval for a change in project budget is advisable when the project is expected to have an overspend of more than [insert amount]. It is required if the overspend is more than [insert amount], or if it is more than [insert amount] and more than [insert percentage] of the total budget.  SLA budget changes will require discussion/approval with Lab Support and possibly SLA committee depending whether the SLA is supported through internal funding or not. 
