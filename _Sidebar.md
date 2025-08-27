@@ -53,7 +53,7 @@
 * [Glossary of terms][glossary_terms]
 
 * Other useful documents
-    * [KDL Guidance to project partners] [KDL_guidance_partners]
+    * [KDL Guidance to project partners][KDL_guidance_partners]
     * [SUP Amenability to archiving assessment][SUP_Archives]
     * [KDL Checklist for Digital Outputs Assessment in the REF][KDL_REF]
     * [DSDM Agile Project Framework Handbook][Agile_handbook]
