@@ -1,6 +1,6 @@
 This questionnaire helps initiate a collaboration with [team name]. 
 Depending on whether you are exploring the opportunity to include digital outputs as part of your research or have already a developed idea to do so, and at what stage you are of the funding process, answering the following set of questions will inform the [team name] on how to better assess our involvement. 
-The more information you are able to provide, the better. This will allow KDL to move more quickly from initial contact to producing a quote. 
+The more information you are able to provide, the better. This will allow [team name] to move more quickly from initial contact to producing a quote. 
 We welcome early conversations about potential projects and [team name] can assist in exploring answers to questions you leave blank.
 [Team name] can also be involved with research projects in other ways, e.g. providing expert advice or running workshops on digital methods.
 
@@ -18,7 +18,7 @@ We welcome early conversations about potential projects and [team name] can assi
 (a project title, even if provisional)
 
 2. Provide a summary of your project and a description of the digital output (even if generic).
-Please tell us as much as you can about your project. Provide an overview of your core idea stressing in particular the main research question/s, and how you foresee KDL's contribution to the project.
+Please tell us as much as you can about your project. Provide an overview of your core idea stressing in particular the main research question/s, and how you foresee [team name]'s contribution to the project.
 
 3. Who are the other partners institutions on this project (if applicable)?
 
@@ -38,7 +38,7 @@ Please tell us as much as you can about your project. Provide an overview of you
 
 ## Funding 
 
-1. Has the funding already been secured? (i.e. are you planning to submit a funding application or are you hoping to add KDL involvement to a previously-funded project?)
+1. Has the funding already been secured? (i.e. are you planning to submit a funding application or are you hoping to add [team name] involvement to a previously-funded project?)
 
 ### (if Project already funded) 
 
