@@ -30,7 +30,7 @@ Please tick the box(es) that are related to the change requested for the project
 ## COMMUNICATION WITH STAKEHOLDERS 
 Please note whether the change request has been initiated by the partner and confirm whether the proposed change has been discussed and agreed with the relevant researcher partners and stakeholders. If so, please include the names of those who have been contacted, including any project administrators. 
 
-### Change in project/SLA dates 
+## Change in project/SLA dates 
 
 If a change in time is required, please fill in the details below.  
 
