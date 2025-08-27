@@ -26,74 +26,83 @@ When no other roles are mentioned, the assumption is that actions are on the Ana
 # 2. Kick off meeting
 1. Chair the meeting following the default agenda
 > a. Intro and welcome <br>
+
 > b. KDL Process <br>
 > > i. Team roles (introduce sub-team and main responsibilities; clarifies analyst is the first point of contact for anything in relation to the project) <br>
 > > ii. Tasks, documentation and comms channel <br>
 > > iii. Software Development Life Cycle, for [an example of SDLC see](https://kdl.kcl.ac.uk/faqs/) (PM does this at kick off) <br>
 > > iv. Point to an FAQ document, if applicable, [for an example of FAQ page](https://kdl.kcl.ac.uk/faqs/). <br>
 > > v. [Team name]'s approach (explain what it is at high level). <br>
-> c. Project requirements overview/discussion (review table from [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I4:-Product-Quote) and/or [Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work) as applicable). 
-> > i. Check whether any of the requirements since the partners' received and signed off on the Product Quote/Statement of Work have changed and also whether any new requirements have emerged. 
-> > ii. Check if prioritisation defined during feasibility still relevant. 
-> >  - Provide reminder of how MoSCoW prioritisation is intended to work, noting especially that a change to the priority of one requirement will very likely involve a change to the priorities of other requirements. This is particularly important if the partners come to kick-off with new requirements.  
-> > iii. Definition of increment 1 (agree with research team what to focus on as first increment; discuss and agree delivery date of any data and/or information required for increment 1). 
-> > iv. Date for first review meeting (schedule dates of first review meeting with research team and ideally set series e.g. monthly for projects lasting 3-5 years; always invite research team and [Team name] sub-team; PM can be invited if needed at important milestones or moments when escalation is needed).  
+
+> c. Project requirements overview/discussion (review table from [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I4:-Product-Quote) and/or [Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work) as applicable). <br> 
+> > i. Check whether any of the requirements since the partners' received and signed off on the Product Quote/Statement of Work have changed and also whether any new requirements have emerged.<br> 
+> > ii. Check if prioritisation defined during feasibility still relevant. <br> 
+> > >  - Provide reminder of how MoSCoW prioritisation is intended to work, noting especially that a change to the priority of one requirement will very likely involve a change to the priorities of other requirements. This is particularly important if the partners come to kick-off with new requirements. <br>  
+
+> > iii. Definition of increment 1 (agree with research team what to focus on as first increment; discuss and agree delivery date of any data and/or information required for increment 1). <br> 
+> > iv. Date for first review meeting (schedule dates of first review meeting with research team and ideally set series e.g. monthly for projects lasting 3-5 years; always invite research team and [Team name] sub-team; PM can be invited if needed at important milestones or moments when escalation is needed). <br>  
+
 > d. Ask partners for known significant events/dates during the funded period and how (ideally) project progress would relate to them. Examples of significant events/dates include conferences, advisory board meetings, public exhibitions, and scheduled reports to funders.
+
 2. Record agreed actions (e.g. tasks, dates, etc. to refer to at next review meeting)
+
 3. Add project information to [team name]'s website ideally when project starts (basic information will soon be extracted from CU but analyst will need to review/integrate prior to publication)
 
 
-3. Evolutionary development (increments spread over one or more timeboxes)
+# 3. Evolutionary development (increments spread over one or more timeboxes)
 Iterate over:
-1. Set up internal review meeting in advance of review meeting with partners
-> a. Ensure design review meeting (either integrated with the above or not) is set up
-> b. Record any decisions/points for discussion in the Project Review Record relevant increment section so they can be brought back to review meeting with partners (e.g. as part of delivered solution or as point for discussion/where feedback is needed etc.)
-> c. Record any actions in the Project Review Record so you can monitor progress at the next internal review and / or review with partners as applicable
-> d. Check with sub-teams if actions are clear and they can create own sub-tasks or whether you need to do it based on recorded actions
-> e. Review with sub-team what will be discussed at meeting with partners if unsure
+
+1. Set up internal review meeting in advance of review meeting with partners <br>
+> a. Ensure design review meeting (either integrated with the above or not) is set up <br>
+> b. Record any decisions/points for discussion in the Project Review Record relevant increment section so they can be brought back to review meeting with partners (e.g. as part of delivered solution or as point for discussion/where feedback is needed etc.) <br>
+> c. Record any actions in the Project Review Record so you can monitor progress at the next internal review and / or review with partners as applicable <br>
+> d. Check with sub-teams if actions are clear and they can create own sub-tasks or whether you need to do it based on recorded actions <br>
+> e. Review with sub-team what will be discussed at meeting with partners if unsure <br>
 
 2. Prepare and set up research team review meeting
-> a. Set up meeting agenda in Project Review Record (remember to update status on % budget spent)
-> b. Double check if tasks in progress need to be reviewed, functionalities tested etc. as needed with sub-team in preparation for the meeting (note the analyst is usually the first tester prior to research team as this helps identify bugs early)
-> c. Double check there is something to review at the next meeting with partners or propose to postpone as needed
+> a. Set up meeting agenda in Project Review Record (remember to update status on % budget spent) <br>
+> b. Double check if tasks in progress need to be reviewed, functionalities tested etc. as needed with sub-team in preparation for the meeting (note the analyst is usually the first tester prior to research team as this helps identify bugs early) <br>
+> c. Double check there is something to review at the next meeting with partners or propose to postpone as needed <br>
 
 3. Host research team review meeting (note ideally PL or WP leader should always attend unless others were delegated with decisions on budget and objectives of the project)
-> a. Chair the meeting
-> b. Involve sub-team in review of delivered solution and assist with any new functionality and/or design demonstrations if needed
-> c. Record feedback
-> > i. Discuss and agree actions in relation to current increment for next increment
-> > ii. Negotiate delivery dates as needed; if uncertain convey to partners that you will get back to them after having discussed with PM at Timebox (TB) or Quarter Planning (QP) meetings as applicable
-> d. Discuss and agree any changes to / new requirements (including MoSCoW changes; variations of estimates, allocation of resources etc.) to be worked on in the next increment
-> e. Schedule next project meeting if not already scheduled via series
-> f. (after the meeting, usually via Slack) Check with sub-teams if actions are clear and they can create own tasks or whether you need to do it based on recorded actions
+> a. Chair the meeting <br>
+> b. Involve sub-team in review of delivered solution and assist with any new functionality and/or design demonstrations if needed <br>
+> c. Record feedback <br>
+
+> > i. Discuss and agree actions in relation to current increment for next increment <br>
+> > ii. Negotiate delivery dates as needed; if uncertain convey to partners that you will get back to them after having discussed with PM at Timebox (TB) or Quarter Planning (QP) meetings as applicable <br>
+
+> d. Discuss and agree any changes to / new requirements (including MoSCoW changes; variations of estimates, allocation of resources etc.) to be worked on in the next increment <br>
+> e. Schedule next project meeting if not already scheduled via series <br>
+> f. (after the meeting, usually via Slack) Check with sub-teams if actions are clear and they can create own tasks or whether you need to do it based on recorded actions <br>
 
 4. Undertake any analysis work assigned to you within requirements and set up extra meetings as needed (e.g. design workshops to support initial user research); record progress in tasks assigned to you and anything you'd like to discuss at internal or research review meetings; review estimates and amend due dates as needed
 
 5. Contribute to project technical documentation as needed (e.g. project technical overview on project website, github or on readthedocs)
 
 6. Monitor requirements and associated increments making sure they are scheduled within timeboxes (TB meeting) and quarter plans as needed (QP meetings) paying attention to priorities, estimates, progress and any criticality (e.g. lack of resources and/or time; confusion over requirements to be delivered), discuss with sub-team (at internal review meetings and/or via slack project channel and escalate to PM if needed (ideally using TB and QP meetings)
-> a. Act as first point of contact with research team noting any feedback/issues in relevant tasks or creating new task/s as needed, acting as first tester when applicable, copying everyone in the sub-team by default unless otherwise agreed
+> a. Act as first point of contact with research team noting any feedback/issues in relevant tasks or creating new task/s as needed, acting as first tester when applicable, copying everyone in the sub-team by default unless otherwise agreed <br>
 > b. Alert PM about any major changes in project as per project change request process and provide information for the form if needed ([PCR template](https://emckclac.sharepoint.com/:w:/r/sites/AHkdlfa/_layouts/15/Doc.aspx?sourcedoc=%7B07F054FC-AD28-4F58-ADE9-7965C4D368E4%7D&file=S4.1_Project%20Change%20Request.docx&action=default&mobileredirect=true&DefaultItemOpen=1%3Fweb%3D1))
 
 7. If publicly available site is launched during funded period, check that web stats recording is in place and tell partners how to access them.
 
 8. Mid-project updates and celebrations
-> a. Review information on KDL website if needed
+> a. Review information on KDL website if needed <br>
 > b. Add any relevant news (releases, innovative elements etc.) to social media slack channel for publicity and/or PP agenda and/or other Faculty/College reporting as needed
 
 # 4. Change freeze
 1. Alert of 80% budget spent (PM notifies sub-team at TB or QP meetings)
-> a. Liaise with PM on any pre-change freeze communication (part of release process which is responsibility of PM - PM will notify project partner/s of when change freeze is expected to kick in but they need to check with the analyst about timing and wording). 
-> b. Note requirements that are still to be met and their prioritisations; pay attention to any criticality (e.g. lack resources and/or time; confusion over requirements to be delivered) and escalate to PM if needed (via TB and QP meetings); use the project review meetings to agree with partners what will be left out
-> c. At next project review meeting, discuss remaining requirements, whether they need reprioritisation, what requirements may be realistically begun prior to change freeze
-> > i. Agree on final requirement/s that may be started / abandoned prior to change freeze
-> > ii. Re-iterate that no other requirements will be begun from this point (depending on when project meeting takes place)
+> a. Liaise with PM on any pre-change freeze communication (part of release process which is responsibility of PM - PM will notify project partner/s of when change freeze is expected to kick in but they need to check with the analyst about timing and wording). <br>
+> b. Note requirements that are still to be met and their prioritisations; pay attention to any criticality (e.g. lack resources and/or time; confusion over requirements to be delivered) and escalate to PM if needed (via TB and QP meetings); use the project review meetings to agree with partners what will be left out <br>
+> c. At next project review meeting, discuss remaining requirements, whether they need reprioritisation, what requirements may be realistically begun prior to change freeze <br>
+> > i. Agree on final requirement/s that may be started / abandoned prior to change freeze <br>
+> > ii. Re-iterate that no other requirements will be begun from this point (depending on when project meeting takes place) <br>
 
 2. (Note it is the PM responsibility to notify project partners when change freeze does kick in)
 
 3. Facilitate and undertake analysis work as needed to support requirement completion
-> a. Undertake testing, facilitate user testing
-> b. Record acceptance in project review record and/or via email as needed
+> a. Undertake testing, facilitate user testing <br>
+> b. Record acceptance in project review record and/or via email as needed <br>
 
 4. Review information about the project on KDL website and make/assign any updates if needed
 
