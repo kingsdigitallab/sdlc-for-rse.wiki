@@ -82,7 +82,7 @@ Iterate over:
 
 6. Monitor requirements and associated increments making sure they are scheduled within timeboxes (TB meeting) and quarter plans as needed (QP meetings) paying attention to priorities, estimates, progress and any criticality (e.g. lack of resources and/or time; confusion over requirements to be delivered), discuss with sub-team (at internal review meetings and/or via slack project channel and escalate to PM if needed (ideally using TB and QP meetings)
 > a. Act as first point of contact with research team noting any feedback/issues in relevant tasks or creating new task/s as needed, acting as first tester when applicable, copying everyone in the sub-team by default unless otherwise agreed <br>
-> b. Alert PM about any major changes in project as per project change request process and provide information for the form if needed ([PCR template](https://emckclac.sharepoint.com/:w:/r/sites/AHkdlfa/_layouts/15/Doc.aspx?sourcedoc=%7B07F054FC-AD28-4F58-ADE9-7965C4D368E4%7D&file=S4.1_Project%20Change%20Request.docx&action=default&mobileredirect=true&DefaultItemOpen=1%3Fweb%3D1))
+> b. Alert PM about any major changes in project as per project change request process and provide information for the form if needed ([Project Change Request template](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/S4:-Project-Change-Request))
 
 7. If publicly available site is launched during funded period, check that web stats recording is in place and tell partners how to access them.
 
