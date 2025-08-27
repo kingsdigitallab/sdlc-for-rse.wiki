@@ -12,6 +12,7 @@
     * [L5: Project Review Record][l5_project_review]
     * [N4: Web Hosting and Infrastructure Service Level Agreement (SLA)][n4_SLA]
     * [P1: Project Release Document][p1_project_release-document]
+    * [S4: Project Change Request][s4_project_change_request]
     * [Q4: Decommissioning Authorisation][q4_decom_auth]
 
 * [Document guidance][guidance]
@@ -110,6 +111,7 @@
 [o1_budget_overrun]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/O1:-Budget-Overrun
 [q4_decom_auth]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q4:-Decommissioning-Authorisation
 [p1_benefits_assessment]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1:-Benefits-Assessment
+[s4_project_change_request]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/S4:-Project-Change-Request
 [b1_project_questionnaire]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B1:-Project-Approach-Questionnaire
 [e5_costings_table]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/E5:-Costings-Table
 [ahrc_dmp]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Data-Management-Plan-guidance-and-AHRC-template
