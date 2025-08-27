@@ -53,6 +53,7 @@
 * [Glossary of terms][glossary_terms]
 
 * Other useful documents
+    * [KDL Guidance to project partners] [KDL_guidance_partners]
     * [SUP Amenability to archiving assessment][SUP_Archives]
     * [KDL Checklist for Digital Outputs Assessment in the REF][KDL_REF]
     * [DSDM Agile Project Framework Handbook][Agile_handbook]
@@ -88,6 +89,7 @@
 
 [glossary_terms]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Glossary-of-terms
 
+[KDL_guidance_partners]:https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Guidance-for-Project-Partners-–-Questionnaire
 [SUP_Archives]:https://www.sup.org/digital/authors/current/docs/Archivability.pdf
 [KDL_REF]: https://www.kdl.kcl.ac.uk/blog/checklist-digitaloutputs-ref/
 [Agile_handbook]: https://www.agilebusiness.org/page/ProjectFramework_00_welcome
