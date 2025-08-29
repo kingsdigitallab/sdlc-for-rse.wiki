@@ -43,14 +43,14 @@ When no other roles are mentioned, the assumption is that actions are on the Ana
 # 3. Evolutionary development (increments spread over one or more timeboxes)
 Iterate over:
 
-1. Set up internal to RSE team review meeting in advance of review meeting with partners
+1. Set up **internal** to RSE sub-team **review meeting** in advance of review meeting with partners
    1. Ensure design review meeting (either integrated with the above or not) is set up
-   1. Record any decisions/points for discussion in the [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) relevant increment section so they can be brought back to review meeting with partners (e.g. as part of delivered solution or as point for discussion/where feedback is needed etc.)
-   1. Record any actions in the [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) so you can monitor progress at the next internal review and / or review with partners as applicable
+   1. Record any **decisions/points for discussion** in the [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) relevant increment section so they can be brought back to review meeting with partners (e.g. as part of delivered solution or as point for discussion/where feedback is needed etc.)
+   1. Record any **actions** in the [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) so you can monitor progress at the next internal review and / or review with partners as applicable
    1. Check with sub-teams if actions are clear and they can create own sub-tasks or whether you need to do it based on recorded actions
    1. Review with sub-team what will be discussed at meeting with partners if unsure
-2. Prepare and set up research team review meeting
-   1. Set up meeting agenda in [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) (remember to update status on % budget spent)
+2. Prepare and set up **partners/overall research team review meeting**
+   1. Set up meeting agenda in [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) (remember to update status on % **budget** spent)
    1. Double check if tasks in progress need to be reviewed, functionalities tested etc. as needed with sub-team in preparation for the meeting (note when feasible the analyst is usually the first tester prior to research team as this helps identify bugs early)
    1. Double check there is something to review at the next meeting with partners or propose to postpone as needed
 3. Host research team review meeting (note ideally PL or WP leader should always attend unless others were delegated with decisions on budget and objectives of the project)
@@ -62,10 +62,10 @@ Iterate over:
    1. Discuss and agree any changes to / new requirements (including [MoSCoW](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines#231-moscow-prioritisation) changes; variations of estimates, allocation of resources etc.) to be worked on in the next increment
    1. Schedule next project meeting if not already scheduled via series
    1. (after the meeting, usually via Slack) Check with sub-teams if actions are clear and they can create own tasks or whether you need to do it based on recorded actions <br>
-4. Undertake any analysis work assigned to you within requirements and set up extra meetings as needed (e.g. design workshops to support initial user research); record progress in tasks assigned to you and anything you'd like to discuss at internal or research review meetings; review estimates and amend due dates as needed
-5. Contribute to project technical documentation as needed (e.g. project technical overview on project website, github or on readthedocs)
-6. Monitor requirements and associated increments making sure they are scheduled within timeboxes (TB meeting) and quarter plans as needed (QP meetings) paying attention to priorities, estimates, progress and any criticality (e.g. lack of resources and/or time; confusion over requirements to be delivered), discuss with sub-team (at internal review meetings and/or via slack project channel and escalate to PM if needed (ideally using TB and QP meetings).
-   1. Act as first point of contact with partners/research team noting any feedback/issues in relevant tasks or creating new task/s as needed, acting as first tester when applicable, copying everyone in the sub-team by default unless otherwise agreed
+4. Undertake any **analysis work** assigned to you within requirements and set up extra meetings as needed (e.g. design workshops to support initial user research); record progress in tasks assigned to you and anything you'd like to discuss at internal or research review meetings; review estimates and amend due dates as needed
+5. Contribute to project **technical documentation** as needed (e.g. project technical overview on project website, github or on readthedocs)
+6. **Monitor** requirements and associated increments making sure they are scheduled within timeboxes (TB meeting) and quarter plans as needed (QP meetings) paying attention to priorities, estimates, progress and any criticality (e.g. lack of resources and/or time; confusion over requirements to be delivered), discuss with sub-team (at internal review meetings and/or via slack project channel and escalate to PM if needed (ideally using TB and QP meetings).
+   1. Act as **first point of contact** with partners/research team noting any feedback/issues in relevant tasks or creating new task/s as needed, acting as first tester when applicable, copying everyone in the sub-team by default unless otherwise agreed
    1. Alert PM about any major changes in project as per project change request process and provide information for the [Project Change Request form](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/S4:-Project-Change-Request) if needed 
 7. If publicly available site is launched during funded period, check that web stats recording is in place and tell partners how to access them.
 8. Mid-project updates and celebrations
