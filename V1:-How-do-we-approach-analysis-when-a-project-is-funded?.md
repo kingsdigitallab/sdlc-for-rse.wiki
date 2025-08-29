@@ -89,7 +89,7 @@ Iterate over:
 # 5. Project launch / final release
 
 1. Assist with / review data deposit if applicable and if not already undertaken during evolutionary development
-2. Assist with SLA drafting (LM initiates this 6 months prior to project end date for projects lasting 3-5 years)
+2. Assist with [SLA](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N4:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)) drafting (LM initiates this 6 months prior to project end date for projects lasting 3-5 years)
 3. Confirm date/time of final release at project review meetings, any launch events
    1. Circulate information to LS and SysAdmin
 4. Liaise between SDT and research team for final work/testing to be completed
@@ -101,7 +101,7 @@ Iterate over:
 Post project responsibilities can include:
 
 1. Contribute to project review (usually initiated by PM)
-2. Review renewal SLA draft (initiated by LM)
+2. Review renewal [SLA](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/N4:-Web-Hosting-and-Infrastructure-Service-Level-Agreement-(SLA)) draft (initiated by LM)
 3. Facilitate any post-project communication that may come in via the project and LM to appropriate people
 4. Take part in discussions around decommission when appropriate
 5. Review [decommissioning documentation](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q4:-Decommissioning-Authorisation) (LM creates task - draft done by Decom Analyst) and creating a static SLA when appropriate
