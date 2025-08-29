@@ -74,55 +74,34 @@ Iterate over:
 
 # 4. Change freeze
 
-1. Alert of 80% budget spent (PM notifies sub-team at TB or QP meetings) <br>
-
-     a. Liaise with PM on any pre-change freeze communication (part of release process which is responsibility of PM - PM will notify project partner/s of when change freeze is expected to kick in but they need to check with the analyst about timing and wording). <br>
-
-     b. Note requirements that are still to be met and their prioritisations; pay attention to any criticality (e.g. lack resources and/or time; confusion over requirements to be delivered) and escalate to PM if needed (via TB and QP meetings); use the project review meetings to agree with partners what will be left out <br>
-
-     c. At next project review meeting, discuss remaining requirements, whether they need reprioritisation, what requirements may be realistically begun prior to change freeze <br>
-
-        i. Agree on final requirement/s that may be started / abandoned prior to change freeze <br>
-
-        ii. Re-iterate that no other requirements will be begun from this point (depending on when project meeting takes place) <br>
-
+1. Alert of 80% budget spent (PM notifies sub-team at TB or QP meetings)
+   1. Liaise with PM on any pre-change freeze communication (part of release process which is responsibility of PM - PM will notify project partner/s of when change freeze is expected to kick in but they need to check with the analyst about timing and wording)
+   1. Note requirements that are still to be met and their prioritisations; pay attention to any criticality (e.g. lack resources and/or time; confusion over requirements to be delivered) and escalate to PM if needed (via TB and QP meetings); use the project review meetings to agree with partners what will be left out
+   1. At next project review meeting, discuss remaining requirements, whether they need reprioritisation, what requirements may be realistically begun prior to change freeze
+      1. Agree on final requirement/s that may be started / abandoned prior to change freeze
+      1. Re-iterate that no other requirements will be begun from this point (depending on when project meeting takes place)
 2. (Note it is the PM responsibility to notify project partners when change freeze does kick in)
-
-3. Facilitate and undertake analysis work as needed to support requirement completion <br>
-
-     a. Undertake testing, facilitate user testing <br>
-
-     b. Record acceptance in project review record and/or via email as needed <br>
-
+3. Facilitate and undertake analysis work as needed to support requirement completion
+   1. Undertake testing, facilitate user testing if applicable
+   1. Record acceptance in project review record and/or via email as needed
 4. Review information about the project on KDL website and make/assign any updates if needed
 
+# 5. Project launch / final release
 
-# 5. Project launch / final release<br>
-
-1. Assist with / review data deposit if applicable and if not already undertaken during evolutionary development. <br>
-
-2. Assist with SLA drafting (LM initiates this 6 months prior to project end date for projects lasting 3-5 years). <br>
-
-3. Confirm date/time of final release at project review meetings, any launch events. <br>
-
-     a. Circulate information to LS and SysAdmin. <br>
-
-4. Liaise between SDT and research team for final work/testing to be completed. <br>
-
-5. Launch project (final release) <br>
-
-     a. Attend any launch events scheduled<br>
+1. Assist with / review data deposit if applicable and if not already undertaken during evolutionary development
+2. Assist with SLA drafting (LM initiates this 6 months prior to project end date for projects lasting 3-5 years)
+3. Confirm date/time of final release at project review meetings, any launch events
+   1. Circulate information to LS and SysAdmin
+4. Liaise between SDT and research team for final work/testing to be completed
+5. Launch project (final release)
+   1. Attend any launch events scheduled
 
 
 # 6. Post-project
-Post project responsibilities can include: <br>
+Post project responsibilities can include:
 
-     1. Contribute to project review (usually initiated by PM). <br>
-
-     2. Review renewal SLA draft (initiated by LM). <br>
-
-     3. Facilitate any post-project comms that may come in via the project and LM to appropriate people. <br>
-
-     4. Take part in discussions around decommission when appropriate. <br>
-
-     5. Review decommissioning documentation (LM creates task - draft done by Decom Analyst) and creating a static SLA when appropriate. <br>
+1. Contribute to project review (usually initiated by PM)
+2. Review renewal SLA draft (initiated by LM)
+3. Facilitate any post-project communication that may come in via the project and LM to appropriate people
+4. Take part in discussions around decommission when appropriate
+5. Review decommissioning documentation (LM creates task - draft done by Decom Analyst) and creating a static SLA when appropriate
