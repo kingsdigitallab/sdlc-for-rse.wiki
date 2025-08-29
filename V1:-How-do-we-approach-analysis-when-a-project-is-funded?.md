@@ -104,4 +104,4 @@ Post project responsibilities can include:
 2. Review renewal SLA draft (initiated by LM)
 3. Facilitate any post-project communication that may come in via the project and LM to appropriate people
 4. Take part in discussions around decommission when appropriate
-5. Review decommissioning documentation (LM creates task - draft done by Decom Analyst) and creating a static SLA when appropriate
+5. Review [decommissioning documentation](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q4:-Decommissioning-Authorisation) (LM creates task - draft done by Decom Analyst) and creating a static SLA when appropriate
