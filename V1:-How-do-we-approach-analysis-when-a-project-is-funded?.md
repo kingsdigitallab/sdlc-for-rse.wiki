@@ -12,54 +12,32 @@ When no other roles are mentioned, the assumption is that actions are on the Ana
 # 1. Notification grant was successful
 
 1. Once notified that grant application was successful at minimum notify - LM, PM
-
-2. Ensure that project folder is moved from Submitted to funder space to Foundations or Evolutionary Development as appropriate by PM
-
-    a. Ensure requirements, rates, time estimates, and team/assignees are added (if known) by PM and review as needed
-
+2. Ensure that project is recorded as moving from _Submitted to funder space_ to _Foundations or Evolutionary Development_ as appropriate by PM
+   1. Ensure requirements, rates, time estimates, and team/assignees are added (if known) by PM and review as needed
 3. Set up desired shared spaces (e.g. SharePoint folder, shared Miro board, dedicated Slack channel)
-
 4. Organise kick-off meeting
-
-    a. Update default [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) - ensure research team is able to access and give access to partners as needed
-
-    b. Set up kick-off meeting agenda
+   1. Update default [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) - ensure research team is able to access and give access to partners as needed
+   1. Set up kick-off meeting agenda
 
 # 2. Kick off meeting
 
-1. Chair the meeting following the default agenda <br>
-
-     a. Intro and welcome <br>
-
-     b. KDL Process <br>
-
-         i. Team roles (introduce sub-team and main responsibilities; clarifies analyst is the first point of contact for anything in relation to the project) <br>
-
-         ii. Tasks, documentation and comms channel <br>
-
-         iii. Software Development Life Cycle, for [an example of SDLC see](https://kdl.kcl.ac.uk/faqs/) (PM does this at kick off) <br>
-
-         iv. Point to an FAQ document, if applicable, [for an example of FAQ page](https://kdl.kcl.ac.uk/faqs/). <br>
-
-         v. [Team name]'s approach (explain what it is at high level). <br>
-
-     c. Project requirements overview/discussion (review table from [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I4:-Product-Quote) and/or [Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work) as applicable). <br> 
-
-          i. Check whether any of the requirements since the partners' received and signed off on the Product Quote/Statement of Work have changed and also whether any new requirements have emerged.<br> 
-
-          ii. Check if prioritisation defined during feasibility still relevant. <br> 
-
-              - Provide reminder of how MoSCoW prioritisation is intended to work, noting especially that a change to the priority of one requirement will very likely involve a change to the priorities of other requirements. This is particularly important if the partners come to kick-off with new requirements. <br>  
-
-          iii. Definition of increment 1 (agree with research team what to focus on as first increment; discuss and agree delivery date of any data and/or information required for increment 1). <br> 
-
-          iv. Date for first review meeting (schedule dates of first review meeting with research team and ideally set series e.g. monthly for projects lasting 3-5 years; always invite research team and [Team name] sub-team; PM can be invited if needed at important milestones or moments when escalation is needed). <br>  
-
-     d. Ask partners for known significant events/dates during the funded period and how (ideally) project progress would relate to them. Examples of significant events/dates include conferences, advisory board meetings, public exhibitions, and scheduled reports to funders.
-
-2. Record agreed actions (e.g. tasks, dates, etc. to refer to at next review meeting)
-
-3. Add project information to [team name]'s website ideally when project starts (basic information will soon be extracted from CU but analyst will need to review/integrate prior to publication)
+1. Chair the meeting following the [default agenda](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record)
+   1. Intro and welcome
+   1. KDL Process
+      1. Team roles (introduce sub-team and main responsibilities; clarifies analyst is the first point of contact for anything in relation to the project)
+      1. Tasks, documentation and comms channel 
+      1. [Software Development Life Cycle](https://kdl.kcl.ac.uk/faqs/) (PM can cover this at kick off)
+      1. Point to an FAQ document, if applicable ([KDL FAQ page](https://kdl.kcl.ac.uk/faqs/) for reference)
+      1. [Team name]'s approach (e.g. design-led approach - explain what it is at high level)
+   1. Project requirements overview/discussion (review table from [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I4:-Product-Quote) and/or [Statement of Work](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/J4:-Statement-of-work) as applicable)
+      1. Check whether any of the requirements since the partners' received and signed off on the Product Quote/Statement of Work have changed and also whether any new requirements have emerged
+      1. Check if prioritisation defined during feasibility still relevant
+          1. Provide reminder of how MoSCoW prioritisation is intended to work, noting especially that a change to the priority of one requirement will very likely involve a change to the priorities of other requirements. This is particularly important if the partners come to kick-off with new requirements. 
+      1. Definition of increment 1 (agree with partners what to focus on as first increment; discuss and agree delivery date of any data and/or information required for increment 1)
+   1. Date for first review meeting (schedule dates of first review meeting with partners and ideally set series e.g. monthly for projects lasting 3-5 years; always invite domain experts/research team and [Team name] sub-team; PM can be invited if needed at important milestones or moments when escalation is needed)
+   1. Ask partners for known significant events/dates during the funded period and how (ideally) project progress would relate to them. Examples of significant events/dates include conferences, advisory board meetings, public exhibitions, and scheduled reports to funders
+1. Record agreed actions (e.g. tasks, dates, etc. to refer to at next review meeting)
+1. Add project information to [team name]'s website ideally when project starts (this can happen automatically via project management tool metadata extraction but analyst might need to review/integrate prior to publication)
 
 
 # 3. Evolutionary development (increments spread over one or more timeboxes)
