@@ -43,61 +43,34 @@ When no other roles are mentioned, the assumption is that actions are on the Ana
 # 3. Evolutionary development (increments spread over one or more timeboxes)
 Iterate over:
 
-1. Set up internal review meeting in advance of review meeting with partners <br>
-
-     a. Ensure design review meeting (either integrated with the above or not) is set up <br>
-
-     b. Record any decisions/points for discussion in the Project Review Record relevant increment section so they can be brought back to review meeting with partners (e.g. as part of delivered solution or as point for discussion/where feedback is needed etc.) <br>
-
-     c. Record any actions in the Project Review Record so you can monitor progress at the next internal review and / or review with partners as applicable <br>
-
-     d. Check with sub-teams if actions are clear and they can create own sub-tasks or whether you need to do it based on recorded actions <br>
-
-     e. Review with sub-team what will be discussed at meeting with partners if unsure <br>
-
-2. Prepare and set up research team review meeting <br>
-
-     a. Set up meeting agenda in Project Review Record (remember to update status on % budget spent) <br>
-
-     b. Double check if tasks in progress need to be reviewed, functionalities tested etc. as needed with sub-team in preparation for the meeting (note the analyst is usually the first tester prior to research team as this helps identify bugs early) <br>
-
-     c. Double check there is something to review at the next meeting with partners or propose to postpone as needed <br>
-
-3. Host research team review meeting (note ideally PL or WP leader should always attend unless others were delegated with decisions on budget and objectives of the project) <br>
-
-     a. Chair the meeting <br>
-
-     b. Involve sub-team in review of delivered solution and assist with any new functionality and/or design demonstrations if needed <br>
-
-     c. Record feedback <br>
-
-          i. Discuss and agree actions in relation to current increment for next increment <br>
-
-          ii. Negotiate delivery dates as needed; if uncertain convey to partners that you will get back to them after having discussed with PM at Timebox (TB) or Quarter Planning (QP) meetings as applicable <br>
-
-     d. Discuss and agree any changes to / new requirements (including MoSCoW changes; variations of estimates, allocation of resources etc.) to be worked on in the next increment <br>
-
-     e. Schedule next project meeting if not already scheduled via series <br>
-
-     f. (after the meeting, usually via Slack) Check with sub-teams if actions are clear and they can create own tasks or whether you need to do it based on recorded actions <br>
-
+1. Set up internal to RSE team review meeting in advance of review meeting with partners
+   1. Ensure design review meeting (either integrated with the above or not) is set up
+   1. Record any decisions/points for discussion in the [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) relevant increment section so they can be brought back to review meeting with partners (e.g. as part of delivered solution or as point for discussion/where feedback is needed etc.)
+   1. Record any actions in the [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) so you can monitor progress at the next internal review and / or review with partners as applicable
+   1. Check with sub-teams if actions are clear and they can create own sub-tasks or whether you need to do it based on recorded actions
+   1. Review with sub-team what will be discussed at meeting with partners if unsure
+2. Prepare and set up research team review meeting
+   1. Set up meeting agenda in [Project Review Record](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L5:-Project-Review-Record) (remember to update status on % budget spent)
+   1. Double check if tasks in progress need to be reviewed, functionalities tested etc. as needed with sub-team in preparation for the meeting (note when feasible the analyst is usually the first tester prior to research team as this helps identify bugs early)
+   1. Double check there is something to review at the next meeting with partners or propose to postpone as needed
+3. Host research team review meeting (note ideally PL or WP leader should always attend unless others were delegated with decisions on budget and objectives of the project)
+   1. Chair the meeting 
+   1. Involve sub-team in review of delivered solution and assist with any new functionality and/or design demonstrations if needed
+   1. Record feedback
+      1. Discuss and agree actions in relation to current increment for next increment
+      1. Negotiate delivery dates as needed; if uncertain convey to partners that you will get back to them after having discussed with PM at Timebox (TB) or Quarter Planning (QP) meetings as applicable
+   1. Discuss and agree any changes to / new requirements (including [MoSCoW](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A2:-Terms-of-Reference-Guidelines#231-moscow-prioritisation) changes; variations of estimates, allocation of resources etc.) to be worked on in the next increment
+   1. Schedule next project meeting if not already scheduled via series
+   1. (after the meeting, usually via Slack) Check with sub-teams if actions are clear and they can create own tasks or whether you need to do it based on recorded actions <br>
 4. Undertake any analysis work assigned to you within requirements and set up extra meetings as needed (e.g. design workshops to support initial user research); record progress in tasks assigned to you and anything you'd like to discuss at internal or research review meetings; review estimates and amend due dates as needed
-
 5. Contribute to project technical documentation as needed (e.g. project technical overview on project website, github or on readthedocs)
-
-6. Monitor requirements and associated increments making sure they are scheduled within timeboxes (TB meeting) and quarter plans as needed (QP meetings) paying attention to priorities, estimates, progress and any criticality (e.g. lack of resources and/or time; confusion over requirements to be delivered), discuss with sub-team (at internal review meetings and/or via slack project channel and escalate to PM if needed (ideally using TB and QP meetings). <br>
-
-     a. Act as first point of contact with research team noting any feedback/issues in relevant tasks or creating new task/s as needed, acting as first tester when applicable, copying everyone in the sub-team by default unless otherwise agreed <br>
-
-     b. Alert PM about any major changes in project as per project change request process and provide information for the form if needed ([Project Change Request template](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/S4:-Project-Change-Request))
-
+6. Monitor requirements and associated increments making sure they are scheduled within timeboxes (TB meeting) and quarter plans as needed (QP meetings) paying attention to priorities, estimates, progress and any criticality (e.g. lack of resources and/or time; confusion over requirements to be delivered), discuss with sub-team (at internal review meetings and/or via slack project channel and escalate to PM if needed (ideally using TB and QP meetings).
+   1. Act as first point of contact with partners/research team noting any feedback/issues in relevant tasks or creating new task/s as needed, acting as first tester when applicable, copying everyone in the sub-team by default unless otherwise agreed
+   1. Alert PM about any major changes in project as per project change request process and provide information for the [Project Change Request form](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/S4:-Project-Change-Request) if needed 
 7. If publicly available site is launched during funded period, check that web stats recording is in place and tell partners how to access them.
-
 8. Mid-project updates and celebrations
-
-     a. Review information on KDL website if needed <br>
-
-     b. Add any relevant news (releases, innovative elements etc.) to social media slack channel for publicity and/or PP agenda and/or other Faculty/College reporting as needed <br>
+   1. Review information on KDL website if needed
+   1. Add any relevant news (releases, innovative elements etc.) to social media slack channel for publicity and/or PP agenda and/or other Faculty/College reporting as needed
 
 # 4. Change freeze
 
