@@ -28,7 +28,7 @@
 
 * Monitoring Methods - In progress <!--[admin]-->
     * [Z1: RSE Team Mission and Activities][z1_mission_activities]
-    * [How do we approach analysis when a project is funded][analysis_approach_funded]
+    * [V1: How do we approach analysis when a project is funded][v1_analysis_approach_funded]
     * Meetings
         <!-- * [Project Planning][pp_meeting]-->
     * Peer review
@@ -126,4 +126,4 @@
 [l2_project_review_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record-guidance
 [b2_project_questionnaire_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2:-Project-Approach-Questionnaire-guidance
 [p1_project_release-document]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1.0_Project-Release-Document-Template
-[analysis_approach_funded]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/How-do-we-approach-analysis-when-a-project-is-funded%3F
+[v1_analysis_approach_funded]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/V1:-How-do-we-approach-analysis-when-a-project-is-funded%3F
