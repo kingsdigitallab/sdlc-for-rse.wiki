@@ -125,5 +125,5 @@
 [q2_decom_auth_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/Q2:-Decommissioning-Authorisation-guidance
 [l2_project_review_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/L2:-Project-Review-Record-guidance
 [b2_project_questionnaire_guidance]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/B2:-Project-Approach-Questionnaire-guidance
-[p1_project_release-document]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1.0_Project-Release-Document-Template
+[p1_project_release-document]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/P1.-Project-Release-Document
 [v1_analysis_approach_funded]: https://github.com/kingsdigitallab/sdlc-for-rse/wiki/V1:-How-do-we-approach-analysis-when-a-project-is-funded%3F
