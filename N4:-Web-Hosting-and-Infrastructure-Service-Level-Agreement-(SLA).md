@@ -50,7 +50,7 @@ _**Note 2**: [RSE team] is responsible for the security of the applications usin
 <br/><br/>
 
 | **Roles/Resources** | **Amount** | **Rate ([currency])** | **Total ([currency])** | **Cost** |
-|--|--|--|--|
+|--|--|--|--|--|
 |Hosting (x of years), to include:
 | RAM | RAM, Disk Space (Storage and back up), CPUs, Domains | £ |
 |Maintenance (x of years), to include:
