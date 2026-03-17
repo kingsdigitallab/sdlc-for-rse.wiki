@@ -9,7 +9,7 @@ The Feasibility document is the product of a scoping and investigation stage, wh
 - Make accurate projections for the specifications of the infrastructure that will be needed to address the project requirements
 - Use these time and resource calculations to determine development and maintenance costs
 - Identify a suitable forward planning strategy
-- Ensure that all appropriate RSE team members peer review these recommendations and suggest amendments prior to proceeding to the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) document.
+- Ensure that all appropriate RSE team members peer review these recommendations and suggest amendments prior to proceeding to the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I4:-Product-Quote) document.
 
 The Feasibility document will be the product of collaborative efforts from within the RSE team to assess how practical the proposed project is and to ensure that proper consideration is given to the likelihood of a successful outcome. At a minimum, a successful outcome would be considered achieved if all Must Have requirements are completed at the end of the project. The most effective assessment will be ensured if opinions are sought from all RSE team members who will be involved in producing the requirements and from those with specialist experience.
 
@@ -19,7 +19,7 @@ In discussing the Feasibility as a team it is necessary to suggest suitable time
 
 It is intended as an internal facing document, though considerable portions of this document may be reused in the creation of a Product Quote and may be used in technical appendices to a funding application.
 
-Unlike the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference) document, the Feasibility must be peer reviewed internally and approved before progressing to the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I1:-Product-Quote) stage.
+Unlike the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A4:-Terms-of-Reference) document, the Feasibility must be peer reviewed internally and approved before progressing to the [Product Quote](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/I4:-Product-Quote) stage.
 
 ## 2. Completing the Feasibility
 
@@ -38,7 +38,7 @@ This section requires a considered justification for the project from strategic 
 
 ### 2.2 REQUIREMENTS section
 
-This section builds upon and refines the project requirements identified in the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A1:-Terms-of-Reference). High level requirements might be broken down into more specific tasks and new requirements may emerge after consultation with Developers and UI/UX Developers that are pre-requisites for other requirements. As before, all requirements should be considered from infrastructure upwards, and it may be helpful to apply the same tests as before:
+This section builds upon and refines the project requirements identified in the [Terms of Reference](https://github.com/kingsdigitallab/sdlc-for-rse/wiki/A4:-Terms-of-Reference). High level requirements might be broken down into more specific tasks and new requirements may emerge after consultation with Developers and UI/UX Developers that are pre-requisites for other requirements. As before, all requirements should be considered from infrastructure upwards, and it may be helpful to apply the same tests as before:
 * Must Have requirements  (M) are those that would compromise the rationale of the project if not delivered. Test whether the core goals of the research can still be met, even at considerable inconvenience, if this requirement were not fulfilled.
 * Should Have requirements (S) are those that would significantly improve workflow and reduce inconvenience for users attempting to achieve a core goal of the research. Additionally, these requirements, if not directly applicable to a particular M requirement, may be of secondary importance to the core research goals.
 * Could Have requirements (C) are those that provide marginal improvements in workflow and may be aesthetic or of tertiary importance to the core research goals.
